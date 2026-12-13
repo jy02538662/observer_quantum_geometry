@@ -1,0 +1,148 @@
+{
+ "step1_pairwise_acc": {
+  "D0_orig vs D1_bright": 0.488,
+  "D0_orig vs D2_contsat": 0.444,
+  "D0_orig vs D3_hue": 0.623,
+  "D0_orig vs D4_noise05": 0.999,
+  "D0_orig vs D5_noise15": 1.0,
+  "D0_orig vs D6_blur": 0.996,
+  "D0_orig vs D7_rot10": 0.831,
+  "D1_bright vs D2_contsat": 0.475,
+  "D1_bright vs D3_hue": 0.647,
+  "D1_bright vs D4_noise05": 1.0,
+  "D1_bright vs D5_noise15": 1.0,
+  "D1_bright vs D6_blur": 0.99,
+  "D1_bright vs D7_rot10": 0.828,
+  "D2_contsat vs D3_hue": 0.623,
+  "D2_contsat vs D4_noise05": 1.0,
+  "D2_contsat vs D5_noise15": 1.0,
+  "D2_contsat vs D6_blur": 0.993,
+  "D2_contsat vs D7_rot10": 0.819,
+  "D3_hue vs D4_noise05": 1.0,
+  "D3_hue vs D5_noise15": 1.0,
+  "D3_hue vs D6_blur": 0.996,
+  "D3_hue vs D7_rot10": 0.854,
+  "D4_noise05 vs D5_noise15": 0.999,
+  "D4_noise05 vs D6_blur": 1.0,
+  "D4_noise05 vs D7_rot10": 1.0,
+  "D5_noise15 vs D6_blur": 1.0,
+  "D5_noise15 vs D7_rot10": 1.0,
+  "D6_blur vs D7_rot10": 0.992
+ },
+ "step2_clustering": {
+  "0.6": {
+   "N": 6,
+   "clusters": [
+    [
+     "D0_orig",
+     "D1_bright",
+     "D2_contsat"
+    ],
+    [
+     "D3_hue"
+    ],
+    [
+     "D4_noise05"
+    ],
+    [
+     "D5_noise15"
+    ],
+    [
+     "D6_blur"
+    ],
+    [
+     "D7_rot10"
+    ]
+   ]
+  },
+  "0.7": {
+   "N": 5,
+   "clusters": [
+    [
+     "D0_orig",
+     "D1_bright",
+     "D2_contsat",
+     "D3_hue"
+    ],
+    [
+     "D4_noise05"
+    ],
+    [
+     "D5_noise15"
+    ],
+    [
+     "D6_blur"
+    ],
+    [
+     "D7_rot10"
+    ]
+   ]
+  },
+  "0.8": {
+   "N": 5,
+   "clusters": [
+    [
+     "D0_orig",
+     "D1_bright",
+     "D2_contsat",
+     "D3_hue"
+    ],
+    [
+     "D4_noise05"
+    ],
+    [
+     "D5_noise15"
+    ],
+    [
+     "D6_blur"
+    ],
+    [
+     "D7_rot10"
+    ]
+   ]
+  }
+ },
+ "step3_RvsN": {
+  "1": {
+   "cnt_0.6": 14.6,
+   "cov_0.6": 0.487,
+   "cnt_0.7": 12.2,
+   "cov_0.7": 0.407,
+   "avg": 0.57
+  },
+  "2": {
+   "cnt_0.6": 18.4,
+   "cov_0.6": 0.613,
+   "cnt_0.7": 14.9,
+   "cov_0.7": 0.497,
+   "avg": 0.677
+  },
+  "3": {
+   "cnt_0.6": 20.2,
+   "cov_0.6": 0.673,
+   "cnt_0.7": 16.4,
+   "cov_0.7": 0.547,
+   "avg": 0.714
+  },
+  "4": {
+   "cnt_0.6": 21.4,
+   "cov_0.6": 0.713,
+   "cnt_0.7": 16.6,
+   "cov_0.7": 0.553,
+   "avg": 0.735
+  },
+  "5": {
+   "cnt_0.6": 22.0,
+   "cov_0.6": 0.733,
+   "cnt_0.7": 17.0,
+   "cov_0.7": 0.567,
+   "avg": 0.751
+  }
+ },
+ "slope": {
+  "log cnt(0.6) ~ log N 斜率": 0.26,
+  "框架候选斜率": 2.0,
+  "读法": "簇数档位下初步读数 0.2–0.3；按有效维度重排后降至 ≈0（见 exp_cifar_effN）——受『簇数高估 N』伪影影响，不构成对框架候选的判决也不构成支持；图像侧无法给出可靠 R–N 幂律"
+ },
+ "备注": "完整参数真跑（per_class=300、8 变换域），2026-12-13"
+}

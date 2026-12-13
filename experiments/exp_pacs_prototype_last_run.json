@@ -1,0 +1,138 @@
+{
+ "step1_pairwise_acc": {
+  "art_painting vs cartoon": {
+   "acc": 0.985,
+   "std": 0.002
+  },
+  "art_painting vs photo": {
+   "acc": 0.966,
+   "std": 0.003
+  },
+  "art_painting vs sketch": {
+   "acc": 1.0,
+   "std": 0.0
+  },
+  "cartoon vs photo": {
+   "acc": 0.987,
+   "std": 0.004
+  },
+  "cartoon vs sketch": {
+   "acc": 0.999,
+   "std": 0.001
+  },
+  "photo vs sketch": {
+   "acc": 1.0,
+   "std": 0.0
+  }
+ },
+ "step2_clustering": {
+  "0.6": {
+   "N": 4,
+   "clusters": [
+    [
+     "art_painting"
+    ],
+    [
+     "cartoon"
+    ],
+    [
+     "photo"
+    ],
+    [
+     "sketch"
+    ]
+   ]
+  },
+  "0.65": {
+   "N": 4,
+   "clusters": [
+    [
+     "art_painting"
+    ],
+    [
+     "cartoon"
+    ],
+    [
+     "photo"
+    ],
+    [
+     "sketch"
+    ]
+   ]
+  },
+  "0.7": {
+   "N": 4,
+   "clusters": [
+    [
+     "art_painting"
+    ],
+    [
+     "cartoon"
+    ],
+    [
+     "photo"
+    ],
+    [
+     "sketch"
+    ]
+   ]
+  },
+  "0.75": {
+   "N": 4,
+   "clusters": [
+    [
+     "art_painting"
+    ],
+    [
+     "cartoon"
+    ],
+    [
+     "photo"
+    ],
+    [
+     "sketch"
+    ]
+   ]
+  },
+  "0.8": {
+   "N": 4,
+   "clusters": [
+    [
+     "art_painting"
+    ],
+    [
+     "cartoon"
+    ],
+    [
+     "photo"
+    ],
+    [
+     "sketch"
+    ]
+   ]
+  },
+  "0.85": {
+   "N": 4,
+   "clusters": [
+    [
+     "art_painting"
+    ],
+    [
+     "cartoon"
+    ],
+    [
+     "photo"
+    ],
+    [
+     "sketch"
+    ]
+   ]
+  }
+ },
+ "verdict": {
+  "N（τ=0.70）": 4,
+  "读法": "PACS 4 域全部两两可区分（acc ≥ 0.97）⟹ N=4 与直觉一致（流程验证）；压缩不发生（域差异太大）——压缩演示见 exp_cifar_domains（8→5）",
+  "τ 稳定性": "τ ∈ [0.60, 0.85] 全区间 N=4 不变"
+ },
+ "备注": "完整参数真跑（trials=5、per_class=400），2026-12-13"
+}

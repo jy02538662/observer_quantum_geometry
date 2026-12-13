@@ -1,0 +1,13 @@
+{
+  "1_riemann_scalar_curvature": {
+    "独立算出的 R（d=4 共形度规 g=e^{2φ}δ）": "6*(sinh(2*phi(x0, x1, x2, x3)) - cosh(2*phi(x0, x1, x2, x3)))*(Derivative(phi(x0, x1, x2, x3), x0)**2 + Derivative(phi(x0, x1, x2, x3), (x0, 2)) + Derivative(phi(x0, x1, x2, x3), x1)**2 + Derivative(phi(x0, x1, x2, x3), (x1, 2)) + Derivative(phi(x0, x1, x2, x3), x2)**2 + Derivative(phi(x0, x1, x2, x3), (x2, 2)) + Derivative(phi(x0, x1, x2, x3), x3)**2 + Derivative(phi(x0, x1, x2, x3), (x3, 2)))",
+    "Wald 附录 D 标准结果": "6*(sinh(2*phi(x0, x1, x2, x3)) - cosh(2*phi(x0, x1, x2, x3)))*(Derivative(phi(x0, x1, x2, x3), x0)**2 + Derivative(phi(x0, x1, x2, x3), (x0, 2)) + Derivative(phi(x0, x1, x2, x3), x1)**2 + Derivative(phi(x0, x1, x2, x3), (x1, 2)) + Derivative(phi(x0, x1, x2, x3), x2)**2 + Derivative(phi(x0, x1, x2, x3), (x2, 2)) + Derivative(phi(x0, x1, x2, x3), x3)**2 + Derivative(phi(x0, x1, x2, x3), (x3, 2)))",
+    "独立算 == Wald（系数无错）": true
+  },
+  "verdict": {
+    "独立坐实了什么": "从 g=e^{2φ}δ 独立算 Christoffel→Ricci，标量曲率 R 与 Wald 附录 D 完全一致（系数无错）",
+    "结构等式": "R = −e^{−2φ}[2(d−1)∇²φ + (d−1)(d−2)|∇φ|²]，即「标量曲率 = 伸缩子 φ 的二阶结构（∇²φ + |∇φ|²）」",
+    "对「黎曼=伸缩子」的意义": "坐实了「标量曲率 R 结构上由伸缩子 φ 决定」这个【结构等式】——「黎曼 = 伸缩子」从「识别」升级成「结构等式」（R 是 φ 的泛函），但「伸缩子恰好 = 2−δ_N」仍是【识别】（命名，需另一步：证明伸缩子 = 尺度破缺）",
+    "诚实边界": "本步坐实「R 是 φ 的泛函」（结构等式，独立推导），但「φ = 2−δ_N」的对应（伸缩子=尺度破缺）是【识别】，需下一步「角亏：φ 含奇点时 R 的 δ 函数强度 = 2−δ_N」的结构论证"
+  }
+}
