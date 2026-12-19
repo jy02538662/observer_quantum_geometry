@@ -1,0 +1,181 @@
+{
+  "A2_Delta_equals_ChebyshevU": {
+    "claim": "Δ_N(δ) = U_N(δ/2)，递推 Δ_0=1,Δ_1=δ,Δ_{n+1}=δΔ_n−Δ_{n-1} 与第二类 Chebyshev U 的递推相同 ⟹ 逐项符号相等",
+    "all_n_0..12_match": true,
+    "detail": {
+      "n=0": {
+        "Delta_n_poly": "1",
+        "equals_chebyshevu(n,δ/2)": true
+      },
+      "n=1": {
+        "Delta_n_poly": "delta",
+        "equals_chebyshevu(n,δ/2)": true
+      },
+      "n=2": {
+        "Delta_n_poly": "delta**2 - 1",
+        "equals_chebyshevu(n,δ/2)": true
+      },
+      "n=3": {
+        "Delta_n_poly": "delta**3 - 2*delta",
+        "equals_chebyshevu(n,δ/2)": true
+      },
+      "n=4": {
+        "Delta_n_poly": "delta**4 - 3*delta**2 + 1",
+        "equals_chebyshevu(n,δ/2)": true
+      },
+      "n=5": {
+        "Delta_n_poly": "delta**5 - 4*delta**3 + 3*delta",
+        "equals_chebyshevu(n,δ/2)": true
+      },
+      "n=6": {
+        "Delta_n_poly": "delta**6 - 5*delta**4 + 6*delta**2 - 1",
+        "equals_chebyshevu(n,δ/2)": true
+      },
+      "n=7": {
+        "Delta_n_poly": "delta**7 - 6*delta**5 + 10*delta**3 - 4*delta",
+        "equals_chebyshevu(n,δ/2)": true
+      },
+      "n=8": {
+        "Delta_n_poly": "delta**8 - 7*delta**6 + 15*delta**4 - 10*delta**2 + 1",
+        "equals_chebyshevu(n,δ/2)": true
+      },
+      "n=9": {
+        "Delta_n_poly": "delta**9 - 8*delta**7 + 21*delta**5 - 20*delta**3 + 5*delta",
+        "equals_chebyshevu(n,δ/2)": true
+      },
+      "n=10": {
+        "Delta_n_poly": "delta**10 - 9*delta**8 + 28*delta**6 - 35*delta**4 + 15*delta**2 - 1",
+        "equals_chebyshevu(n,δ/2)": true
+      },
+      "n=11": {
+        "Delta_n_poly": "delta**11 - 10*delta**9 + 36*delta**7 - 56*delta**5 + 35*delta**3 - 6*delta",
+        "equals_chebyshevu(n,δ/2)": true
+      },
+      "n=12": {
+        "Delta_n_poly": "delta**12 - 11*delta**10 + 45*delta**8 - 84*delta**6 + 70*delta**4 - 21*delta**2 + 1",
+        "equals_chebyshevu(n,δ/2)": true
+      }
+    }
+  },
+  "A3_Chebyshev_trig_form": {
+    "claim": "U_n(cosθ) = sin((n+1)θ)/sinθ（标准三角形式）⟹ U_n(δ/2)=0 ⟺ sin((n+1)θ)=0 且 sinθ≠0",
+    "all_n_1..12_trig_match": true,
+    "detail": {
+      "n=1": {
+        "sinθ·U_n(cosθ) = sin((n+1)θ)": true
+      },
+      "n=2": {
+        "sinθ·U_n(cosθ) = sin((n+1)θ)": true
+      },
+      "n=3": {
+        "sinθ·U_n(cosθ) = sin((n+1)θ)": true
+      },
+      "n=4": {
+        "sinθ·U_n(cosθ) = sin((n+1)θ)": true
+      },
+      "n=5": {
+        "sinθ·U_n(cosθ) = sin((n+1)θ)": true
+      },
+      "n=6": {
+        "sinθ·U_n(cosθ) = sin((n+1)θ)": true
+      },
+      "n=7": {
+        "sinθ·U_n(cosθ) = sin((n+1)θ)": true
+      },
+      "n=8": {
+        "sinθ·U_n(cosθ) = sin((n+1)θ)": true
+      },
+      "n=9": {
+        "sinθ·U_n(cosθ) = sin((n+1)θ)": true
+      },
+      "n=10": {
+        "sinθ·U_n(cosθ) = sin((n+1)θ)": true
+      },
+      "n=11": {
+        "sinθ·U_n(cosθ) = sin((n+1)θ)": true
+      },
+      "n=12": {
+        "sinθ·U_n(cosθ) = sin((n+1)θ)": true
+      }
+    },
+    "zeros": "sin((n+1)θ)=0 ⟹ θ=kπ/(n+1)；排除 sinθ=0（k=0, n+1）⟹ k=1..n ⟹ δ/2=cos(kπ/(n+1)) ⟹ δ=2cos(kπ/(n+1))"
+  },
+  "A3p_zero_verification": {
+    "claim": "Δ_n(δ)=0 在 δ=2cos(kπ/(n+1))（k=1..n）处全部为 0（精确求值）",
+    "detail": {
+      "n=3": {
+        "max_|Δ_n(2cos(kπ/(n+1)))|": 5.345529420184391e-51,
+        "all_zeros": true
+      },
+      "n=4": {
+        "max_|Δ_n(2cos(kπ/(n+1)))|": 1.0691058840368783e-50,
+        "all_zeros": true
+      },
+      "n=5": {
+        "max_|Δ_n(2cos(kπ/(n+1)))|": 1.0691058840368783e-50,
+        "all_zeros": true
+      },
+      "n=6": {
+        "max_|Δ_n(2cos(kπ/(n+1)))|": 2.1382117680737565e-50,
+        "all_zeros": true
+      },
+      "n=8": {
+        "max_|Δ_n(2cos(kπ/(n+1)))|": 3.4211388289180104e-49,
+        "all_zeros": true
+      },
+      "n=12": {
+        "max_|Δ_n(2cos(kπ/(n+1)))|": 1.7789921910373654e-47,
+        "all_zeros": true
+      }
+    }
+  },
+  "A4_zeros_distinct": {
+    "claim": "N 个零点 2cos(kπ/(N+1))（k=1..N）互异、∈(-2,2)、严格递减（cos 在 (0,π) 严格单调 ⟹ 单射）",
+    "detail": {
+      "n=4": {
+        "distinct": true,
+        "in(-2,2)": true,
+        "strictly_decreasing": true
+      },
+      "n=8": {
+        "distinct": true,
+        "in(-2,2)": true,
+        "strictly_decreasing": true
+      },
+      "n=16": {
+        "distinct": true,
+        "in(-2,2)": true,
+        "strictly_decreasing": true
+      },
+      "n=64": {
+        "distinct": true,
+        "in(-2,2)": true,
+        "strictly_decreasing": true
+      },
+      "n=128": {
+        "distinct": true,
+        "in(-2,2)": true,
+        "strictly_decreasing": true
+      }
+    }
+  },
+  "B_spectrum_to_MN": {
+    "claim": "N 个互异谱值 ⟹ N 个谱投影 P_k ⟹ {P_k}∪{E_ij} 张成 M_N（唯一的最小 *-代数）",
+    "EijEkl_eq_delta_jk_Eil": true,
+    "Pi_eq_EijEji": true,
+    "sum_Pi_eq_I": true,
+    "dim_count_N+N(N-1)=N^2": true,
+    "note": "与 exp_fiverings_gap4_construction 一致；此处作为切割唯一性引理的 B 半"
+  },
+  "cutting_uniqueness_theorem": {
+    "statement": "设量子化条件为「第 N+1 个 JW 幂等元消失」（引用标准定理 ⟺ Δ_N=0）。则 Δ_N=0 的 N 个根 = {2cos(kπ/(N+1)): k=1..N}（A2+A3+A4，互异、∈(-2,2)）。这 N 个互异谱值唯一确定 N 个谱投影 P_k ⟹ 唯一张成 M_N（B）。故量子化唯一确定切割子代数 M_N。",
+    "lean_ready": "A1(引用 JW) ∧ A2(Δ_N=U_N) ∧ A3(零点=2cos(kπ/(N+1))) ∧ A4(互异) ∧ B2({P_k,E_ij}⟹M_N) ⟹ cutting_uniqueness",
+    "升级": "切割唯一性从「数值核对 N=3..6」升级为「严格引理」——量子化定理唯一确定 Chebyshev 截断谱，从而唯一确定 M_N。"
+  },
+  "honest_conclusion": {
+    "严格（符号坐实）": "A2（Δ_N=U_N(δ/2)，递推唯一）、A3（U_n 三角形式 ⟹ 零点 2cos(kπ/(N+1))）、A4（零点互异/∈(-2,2)/严格递减）、B（谱⟹M_N 代数恒等式）——全部符号验证",
+    "引用标准定理（不可符号化）": "A1（JW 幂等元 f_{N+1}=0 ⟺ Δ_N=0，Jones 1983/Wenzl 1987）",
+    "缺口一状态": "从「数值核对」升级为「严格引理」。剩余真实开放 = 缺口三（N 的数值，即「量子化到底取哪个 N」，不在此引理内）",
+    "下一步": "第 2 步：把这个「切割谱 = Chebyshev 零点」接到离散谱和 S_2/S_4（β 修正的原料），并钉死 N 偶奇偶依赖"
+  }
+}

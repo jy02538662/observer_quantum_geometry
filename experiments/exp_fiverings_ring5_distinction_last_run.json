@@ -1,0 +1,86 @@
+{
+  "hole_confirmed": {
+    "block_label_Z": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "f_of_rho": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "Z_equals_f_rho": true,
+    "conclusion": "块标签 Z = 1_{λ<1}(ρ) ∈ MASA(ρ) ⟹ 第一稿判据「中心 ⊆ MASA(ρ)」排除不了直和——洞坐实，判据太弱"
+  },
+  "blockdiag_lacks_cross_edges": {
+    "lambda_1": 0.5,
+    "lambda_3": 1.5,
+    "distinct_on_scale": true,
+    "E_13_nonzero_offdiag": 1.0,
+    "E_13_absent_in_block_diag_D": true,
+    "conclusion": "λ₁≠λ₃ 尺度可区分，但 E_13 ∉ D（跨块，块对角支撑为 0）——「可区分却不可操作」= 区分不完备"
+  },
+  "span_fact": {
+    "any_A_equals_sum_aij_Eij": true,
+    "meaning": "P_i = E_ii 与 E_ij(i≠j) 张成全部 N×N 矩阵 ⟹ 区分完备性 P2 ⟹ D ⊇ M_N"
+  },
+  "center_trivial": {
+    "commute_with_all_Eij_offdiag_zero": true,
+    "diagonal_entries": [
+      "Symbol('x_22')",
+      "Symbol('x_22')",
+      "Symbol('x_22')"
+    ],
+    "diagonal_equal": true,
+    "assert_center_is_scalar": true,
+    "conclusion": "M_N 中心 = ℂ·I（因子）——直和 ⊕M_{n_k} 中心非平凡（块标签），区分完备性排除直和"
+  },
+  "honest_conclusion": {
+    "洞坐实": "「中心 ⊆ MASA(ρ)」排除不了直和（块=尺度分箱时块标签就是 ρ 的函数）——第一稿判据太弱，已弃用",
+    "修正咬合点": "区分完备性：∀i≠j（尺度可区分）⟹ E_ij ∈ D。其代数内容 = span 事实（平凡），其物理内容 = 「观察=有向区分」公设在尺度轴上的翻译——与环三同档（公设翻译，非推导）",
+    "Lean-ready": "P1,P2 ⟹ C 已显式；反例（块对角）违反 P2 已坐实"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "S3_from_three_Z2": {
+    "Aut(Z2xZ2) = GL(2,F2)": "三个 Z₂ 的自同构 = 3 个非平凡元素的置换 = S₃",
+    "|GL(2,F2)| = (2²-1)(2²-2)": 6,
+    "|S3|": 6,
+    "match": true
+  },
+  "Rep_S3_irreps": {
+    "3_irreps": "平凡(1维) / 符号(1维) / 标准(2维) —— 3 个简单对象",
+    "char_table": {
+      "trivial": [
+        1,
+        1,
+        1
+      ],
+      "sign": [
+        1,
+        -1,
+        1
+      ],
+      "standard2": [
+        2,
+        0,
+        -1
+      ]
+    },
+    "orthogonality": {
+      "trivial_trivial": 1,
+      "sign_sign": 1,
+      "std_std": 1,
+      "trivial_sign": 0,
+      "trivial_std": 0
+    },
+    "orthogonal": true
+  },
+  "fusion_rule": {
+    "std_sq": [
+      4,
+      0,
+      1
+    ],
+    "1_plus_sign_plus_std": [
+      4,
+      0,
+      1
+    ],
+    "fusion_rule_2x2_equals_1_oplus_sign_oplus_2": true
+  },
+  "dimension_check": {
+    "1²+1²+2²": 6,
+    "|S3|": 6,
+    "match": true
+  },
+  "three_generations": {
+    "Rep_S3_simple_objects": 3,
+    "S3_conjugacy_classes": "阶 1,2,3（3 个共轭类）",
+    "generations = S3_conjugacy_classes": "框架已坐实（1.16 族维度、1.21 质量谱）：代 = S₃ 共轭类",
+    "conclusion": "DD 自反的 fusion category = Rep(S₃)，N 的角色 = 3（代），结构确定"
+  },
+  "honest_stuck_point": {
+    "推出来": "Rep(S₃) 的 3 个简单对象 = 3 代（结构确定，不是数值巧合）",
+    "推不出": "128（2⁷=错误计数，7 个自由度审计已判错）vs 96（3×2⁵=费米子维数）的「绝对值」——无大无小（无绝对尺度）下 N 无绝对值，128/96 是候选计数不是结构",
+    "卡点定位": "不是「推不动 fusion category」（Rep(S₃) 现成、已推），而是「N 的绝对值在无大无小下本来就不该有」——3 代是角色（可推），128/96 是候选（不可推、不该推）",
+    "不设限的边界": "这条线能推到的尽头 = 「3 代 = Rep(S₃) 简单对象」；再往下的「128 还是 96」是候选计数，不是结构边界，是公设（无绝对尺度）边界"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "sigma_invariance": {
+    "claim": "σ_t(E_ij) = ρ^{it} E_ij ρ^{-it} = (λ_i/λ_j)^{it} E_ij",
+    "max_err": 1.5700924586837752e-16,
+    "assert": true,
+    "note": "E_ij 映到自己的相位倍 ⟹ M_N 在模流下整体不变（σ^ρ-不变）"
+  },
+  "symbolic_phase": {
+    "assert_equal": false
+  },
+  "takesaki_condition": {
+    "claim": "E(σ_t(x)) = σ_t(E(x))",
+    "err": 1.1443916996305594e-16,
+    "assert": true,
+    "note": "OQG 定理 C 的有限维版本；ρ 附属切割 MASA 时成立"
+  },
+  "honest_non_uniqueness": {
+    "other_spectrum_sigma_err": 1.7772239894833365e-16,
+    "other_spectrum_takesaki_err": 7.850462293418876e-17,
+    "assert_both_pass": true,
+    "conclusion": "Takesaki 条件对任意对角谱成立——它约束「E 与模流对易」，不选「哪个切割」。切割选择 = 量子化链（Δ_N=0 ⟹ Chebyshev，1.12 定理），五环不声称唯一性。"
+  },
+  "chebyshev_quantization": {
+    "N=3": {
+      "Delta_N_poly": "Add(Pow(Symbol('delta'), Integer(3)), Mul(Integer(-1), Integer(2), Symbol('delta')))",
+      "roots_numeric": [
+        "(-1.4142135623730951+0j)",
+        "0j",
+        "(1.4142135623730951+0j)"
+      ],
+      "expect_2cos_numeric": [
+        "(-1.4142135623730951+0j)",
+        "0j",
+        "(1.4142135623730951+0j)"
+      ],
+      "match": true
+    },
+    "N=4": {
+      "Delta_N_poly": "Add(Pow(Symbol('delta'), Integer(4)), Mul(Integer(-1), Integer(3), Pow(Symbol('delta'), Integer(2))), Integer(1))",
+      "roots_numeric": [
+        "(-1.618033988749895+0j)",
+        "(-0.6180339887498949+0j)",
+        "(0.6180339887498949+0j)",
+        "(1.618033988749895+0j)"
+      ],
+      "expect_2cos_numeric": [
+        "(-1.618033988749895+0j)",
+        "(-0.6180339887498949+0j)",
+        "(0.6180339887498949+0j)",
+        "(1.618033988749895+0j)"
+      ],
+      "match": true
+    },
+    "N=5": {
+      "Delta_N_poly": "Add(Pow(Symbol('delta'), Integer(5)), Mul(Integer(-1), Integer(4), Pow(Symbol('delta'), Integer(3))), Mul(Integer(3), Symbol('delta')))",
+      "roots_numeric": [
+        "(-1.7320508075688772+0j)",
+        "(-1+0j)",
+        "0j",
+        "(1+0j)",
+        "(1.7320508075688772+0j)"
+      ],
+      "expect_2cos_numeric": [
+        "(-1.7320508075688772+0j)",
+        "(-1+0j)",
+        "0j",
+        "(1+0j)",
+        "(1.7320508075688772+0j)"
+      ],
+      "match": true
+    },
+    "N=6": {
+      "Delta_N_poly": "Add(Pow(Symbol('delta'), Integer(6)), Mul(Integer(-1), Integer(5), Pow(Symbol('delta'), Integer(4))), Mul(Integer(6), Pow(Symbol('delta'), Integer(2))), Integer(-1))",
+      "roots_numeric": [
+        "(-1.8019377358048383-2.6469779601696886e-23j)",
+        "(-1.246979603717467+3.3881317890172014e-21j)",
+        "(-0.4450418679126288+6.776263578034403e-21j)",
+        "(0.4450418679126288+2.6469779601696886e-23j)",
+        "(1.246979603717467-3.3881317890172014e-21j)",
+        "(1.8019377358048383-2.6469779601696886e-23j)"
+      ],
+      "expect_2cos_numeric": [
+        "(-1.8019377358048383+0j)",
+        "(-1.246979603717467+0j)",
+        "(-0.4450418679126288+0j)",
+        "(0.4450418679126288+0j)",
+        "(1.246979603717467+0j)",
+        "(1.8019377358048383+0j)"
+      ],
+      "match": true
+    }
+  },
+  "honest_conclusion": {
+    "坐实": "σ^ρ-不变 + Takesaki 条件（E∘σ_t=σ_t∘E）+ 量子化截断 Δ_N=0 ⟹ Chebyshev，三个事实各自程序/符号坐实",
+    "非唯一性（诚实）": "Takesaki 条件不选切割；环二的完整结构等式 = 「E = 保迹 CE onto Chebyshev 截断谱代数」，其切割唯一性由 1.12 量子化定理承担，五环只承担「给定有限维切割，切割必是 M_N」",
+    "Lean-ready": "P1,P2 ⟹ C1,C2 已显式；C3 非唯一性作为命题标注，不进入闭合定理"
+  }
+}

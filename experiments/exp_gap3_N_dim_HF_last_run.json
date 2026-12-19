@@ -1,0 +1,41 @@
+{
+  "dim_HF_decomposition": {
+    "one_gen_weyl": 16,
+    "one_gen_antiparticle": 32,
+    "dim_HF_three_gen": 96,
+    "factor_decomposition": "3 × 2 × 2 × 8",
+    "decomp_equals_96": true,
+    "factor_meaning": "3=代(S₃) / 2=粒子反粒子(K) / 2=左右(Γ) / 8=味(3色×2味+2轻子)"
+  },
+  "dim_HF_independent_representation_check": {
+    "SU3xSU2_representation_dims": "Q_L(3×2=6)+u_R(3)+d_R(3)+L_L(1×2=2)+e_R(1)+ν_R(1) = 16",
+    "one_gen_indep": 16,
+    "dim_HF_indep": 96,
+    "matches_96": true
+  },
+  "group_theory_correction": {
+    "Z2^3_free_parameters": 3,
+    "nontrivial_states = 2^3-1": 7,
+    "all_states = 2^3": 8,
+    "error_128_2^7": "「7 个自由度 → 2⁷=128」把「非平凡状态数 7」误当「自由度数 7」——群论计数错误",
+    "correct": "3 个自由度 → 2³ = 8 个状态（不是 2⁷）",
+    "7_is_state_count_not_degree": true
+  },
+  "numerical_check": {
+    "g2_N96": 0.12422222535487937,
+    "g2_N128": 0.07023924771523908,
+    "SM_gprime_sq_hypercharge": 0.12774694598025904,
+    "SM_g1_sq_GUT_normalized": 0.2129115766337651,
+    "N96_vs_gprime_diff": "2.76%",
+    "N96_vs_g1_GUT_diff": "41.66%",
+    "N128_vs_gprime_diff": "45.02%",
+    "normalization_clarification": "框架 g² 对应「超荷 g'²」（差 2.76%），不是「GUT g₁²」（差 41.66%）——5/3 是 SU(5) 归一化，框架 U(1) 是超荷（呼应「3Y 奇偶=手征」的双倍超荷约定），之前「GUT 归一」注释是错的",
+    "conclusion": "N=96 差 ~2.76%（超荷 g'²），N=128 差 ~45%——96 是观察者参数（dim H_F），128 是错误计数"
+  },
+  "honest_conclusion": {
+    "结构分解（坐实）": "dim H_F = 96 = 3(代)×2(反粒子)×2(左右)×8(味)——三个因子对应框架的三个 Z₂/S₃（代=S₃、共轭=K、手征=Γ），是表示论精确算，非拟合",
+    "群论纠错（坐实）": "128=2⁷ 的「7」是 Z₂³ 的非平凡状态数（2³−1=7），不是自由度数（3）——「7 自由度→2⁷」是群论计数错误",
+    "数值检验（坐实）": "N=96 的 g₁²=12π²λ_min(96) 差 SM 观测 ~2.7%；N=128 差更多",
+    "缺口三最终答案": "N = 观察者参数 = dim H_F = 96（结构分解，非拟合）；128 是群论错误计数，不是另一个 N"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "numeric_bending_1d": {
     "flat_is_linear": 0.0,
-    "defect_curvature_residual": 0.020055514479899967,
+    "defect_curvature_residual": 0.020055514479899953,
     "assert_flat_linear": true,
     "assert_defect_bent": true
   },

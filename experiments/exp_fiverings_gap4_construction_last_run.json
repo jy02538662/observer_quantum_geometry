@@ -1,0 +1,132 @@
+{
+  "spectrum_identification": {
+    "N=3": {
+      "path_vs_2cos_err": 2.220446049250313e-16,
+      "antisym_mu_distinct": [
+        1.4142
+      ],
+      "parity_formula": [
+        1.4142
+      ],
+      "antisym_formula_match": true,
+      "parity": "odd",
+      "mu_min_squared": 2.000000000000004,
+      "2_minus_delta_N": 0.5857864376269049,
+      "scale_breaking_identity": false
+    },
+    "N=4": {
+      "path_vs_2cos_err": 2.220446049250313e-16,
+      "antisym_mu_distinct": [
+        0.618,
+        1.618
+      ],
+      "parity_formula": [
+        0.618,
+        1.618
+      ],
+      "antisym_formula_match": true,
+      "parity": "even",
+      "mu_min_squared": 0.38196601125010493,
+      "2_minus_delta_N": 0.3819660112501051,
+      "scale_breaking_identity": true
+    },
+    "N=5": {
+      "path_vs_2cos_err": 6.661338147750939e-16,
+      "antisym_mu_distinct": [
+        1.0,
+        1.7321
+      ],
+      "parity_formula": [
+        1.0,
+        1.7321
+      ],
+      "antisym_formula_match": true,
+      "parity": "odd",
+      "mu_min_squared": 0.9999999999999996,
+      "2_minus_delta_N": 0.2679491924311226,
+      "scale_breaking_identity": false
+    },
+    "N=6": {
+      "path_vs_2cos_err": 1.3322676295501878e-15,
+      "antisym_mu_distinct": [
+        0.445,
+        1.247,
+        1.8019
+      ],
+      "parity_formula": [
+        0.445,
+        1.247,
+        1.8019
+      ],
+      "antisym_formula_match": true,
+      "parity": "even",
+      "mu_min_squared": 0.19806226419516154,
+      "2_minus_delta_N": 0.1980622641951617,
+      "scale_breaking_identity": true
+    },
+    "N=7": {
+      "path_vs_2cos_err": 4.440892098500626e-16,
+      "antisym_mu_distinct": [
+        0.7654,
+        1.4142,
+        1.8478
+      ],
+      "parity_formula": [
+        0.7654,
+        1.4142,
+        1.8478
+      ],
+      "antisym_formula_match": true,
+      "parity": "odd",
+      "mu_min_squared": 0.585786437626905,
+      "2_minus_delta_N": 0.15224093497742652,
+      "scale_breaking_identity": false
+    },
+    "N=8": {
+      "path_vs_2cos_err": 6.661338147750939e-16,
+      "antisym_mu_distinct": [
+        0.3473,
+        1.0,
+        1.5321,
+        1.8794
+      ],
+      "parity_formula": [
+        0.3473,
+        1.0,
+        1.5321,
+        1.8794
+      ],
+      "antisym_formula_match": true,
+      "parity": "even",
+      "mu_min_squared": 0.12061475842818317,
+      "2_minus_delta_N": 0.12061475842818314,
+      "scale_breaking_identity": true
+    }
+  },
+  "algebra_identities": {
+    "EijEkl_eq_delta_jk_Eil": true,
+    "Pi_eq_EijEji": true,
+    "sum_Pi_eq_I": true,
+    "Eij_squared_zero_offdiag": true
+  },
+  "modular_flow_on_edges": {
+    "N": 8,
+    "num_positive_scale_values": 4,
+    "max_err": 1.2412670766236366e-16,
+    "assert": true
+  },
+  "E_and_takesaki": {
+    "trace_preserving_err": 5.551115123125783e-17,
+    "takesaki_err": 1.6653345369377348e-16,
+    "assert": true
+  },
+  "arcsine_density": {
+    "max_relative_deviation": 0.0964605623782457,
+    "assert_under_10pct": true
+  },
+  "honest_conclusion": {
+    "坐实": "构造链 λ_k → P_k → E_ij → M_N 显式完成；代数恒等式符号全绿；模流、E 保迹、Takesaki 条件数值全绿；arcsine 密度复验通过",
+    "独立验证发现（谱）": "A_N 的 |谱| 有奇偶依赖（N 奇 2sin(kπ/(N+1))、N 偶 2sin((2k−1)π/(2(N+1))) 前 N/2 个）；尺度破缺恒等式 μ_min² = 2−δ_N 仅 N 偶精确成立、N 奇差 4 倍——从矩阵侧独立坐实 1.29「N 偶」caveat，并钉死谱公式的真实矩阵来源",
+    "五环意义": "缺口四的「谱值→子空间→矩阵代数」显式构造完成，E_ij 的标准基在谱基中；Lean-ready：构造 + 恒等式全部显式"
+  }
+}
