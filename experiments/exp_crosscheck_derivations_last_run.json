@@ -1,0 +1,38 @@
+{
+  "(1)_trace_unique_independent": {
+    "constraint": "δ_jk t_il = δ_li t_kj",
+    "diagonal_equal": "k=j,l=i ⟹ t_ii=t_jj（对角全相等）",
+    "offdiag_zero": "k=j,l≠i ⟹ t_il=0（非对角全零）",
+    "solution_dim": "1 维（唯一 up to 标量 τ(1)=1 ⟹ c=1/N）",
+    "conclusion": "独立重推与脚本一致：迹态唯一 = 标准迹 τ(x)=tr(x)/N ✅"
+  },
+  "(2)_comm_log_rho_sigma_x": {
+    "computed": "Matrix([[0, log(lambda1/lambda2)], [log(lambda2/lambda1), 0]])",
+    "expected": "Matrix([[0, log(lambda1/lambda2)], [-log(lambda1/lambda2), 0]])",
+    "assert": true,
+    "conclusion": "独立重算与脚本一致：[log ρ, σ_x] = ln(λ₁/λ₂)·i·σ_y ✅"
+  },
+  "(3)_J_identity": {
+    "J_equals_i_sigma_y": true,
+    "TxTy": "Matrix([[0, -1], [1, 0]])",
+    "minus_TxTy": "Matrix([[0, 1], [-1, 0]])",
+    "J_equals_minus_TxTy": true,
+    "conclusion": "独立重算与脚本一致：J = iσ_y = −T_xT_y ✅"
+  },
+  "(4)_exact_factor_check": {
+    "partial_theta_n": "Matrix([[0, (I*n_x + n_y)*exp(I*theta)], [(-I*n_x + n_y)*exp(-I*theta), 0]])",
+    "generator_i_sigma_z_over_2": "Matrix([[0, (I*n_x + n_y)*exp(I*theta)], [(-I*n_x + n_y)*exp(-I*theta), 0]])",
+    "assert_partial_theta_eq_generator": true,
+    "sigma_z_commutator": "[σ_z, n] = (2/i)·∂_θ n = −2i·∂_θ n",
+    "log_rho_traceless": "log ρ 的 traceless 部分 = (ln(λ₁/λ₂)/2)·σ_z",
+    "log_rho_comm": "[log ρ, n] = (ln(λ₁/λ₂)/2)[σ_z, n] = −i·ln(λ₁/λ₂)·∂_θ n",
+    "exact_relation": "∂_λ n = (i/(λ·ln(λ₁/λ₂)))·[log ρ, n]（精确因子含 i 和 ln，非简单的 1/λ）",
+    "note_impression": "笔记/脚本写「∂_λ n = (1/λ)[log ρ, n]」是【定性正确（比例关系），定量因子不精确】——精确因子是 i/(λ·ln(λ₁/λ₂))，笔记漏了 i/ln(λ₁/λ₂) 这一部分"
+  },
+  "crosscheck_conclusion": {
+    "verified": "(1) 迹态唯一、(2) [log ρ,σ_x]、(3) J=iσ_y=−T_xT_y —— 独立重算全部与脚本一致 ✅",
+    "found_imprecision": "(4) 「∂_λ n = (1/λ)[log ρ,n]」—— 定性对（径向梯度 ∝ 模流对易子），但定量因子不精确：正确是 ∂_λ n = (i/(λ·ln(λ₁/λ₂)))·[log ρ, n]",
+    "impact": "核心结论「观察者-系统耦合（径向梯度）= 模流」的【定性】不受影响（比例关系成立）；但【定量】等式需修正因子——这是「符号验证自洽但公式本身不精确」的一例（AGENTS.md 教训）",
+    "fix_needed": "笔记五·九/五·八/五·七 的「∂_λ n = (1/λ)[log ρ,n]」应改为「∂_λ n ∝ (1/λ)[log ρ,n]（比例，精确因子 i/ln(λ₁/λ₂)）」"
+  }
+}

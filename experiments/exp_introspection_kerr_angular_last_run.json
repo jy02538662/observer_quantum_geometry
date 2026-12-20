@@ -1,0 +1,27 @@
+{
+  "(1)_single_rotation": {
+    "J_equals_i_sigma_y": true,
+    "J_squared": "Matrix([[-1, 0], [0, -1]])",
+    "spin_half": "断裂 SU(2) 基本表示 = 自旋 1/2（家底 7：SU(2)→自旋 1/2）",
+    "meaning": "单一缺陷的旋转 = 有向区分 J=iσ_y（号差=旋转）；自旋 1/2 是 SU(2) 基本表示"
+  },
+  "(2)(3)_total_angular_momentum": {
+    "single_spin": "1/2",
+    "defect_number": 64,
+    "total_angular_momentum": "32",
+    "assert_J_total_equals_32": true,
+    "meaning": "总角动量 J = 缺陷数 × 单一自旋 = 64 × 1/2 = 32（量子化整数，类比总质量）"
+  },
+  "(4)_kerr_parameter": {
+    "a = J/M": "32 / (64φ⁻¹)",
+    "a_simplified": "1/4 + sqrt(5)/4",
+    "assert_a_equals_phi_over_2": true,
+    "a_numeric": 0.8090169943749475,
+    "meaning": "Kerr 参数 a/M = φ/2 ≈ 0.809（无量纲比角动量，接近极端 Kerr 的 80.9%）"
+  },
+  "conclusion": {
+    "kerr_angular_source": "总角动量 J = 32（缺陷数 64 × 自旋 1/2），Kerr 参数 a/M = φ/2 ≈ 0.809",
+    "bridgeC_candidate": "a/M = φ/2 是「框架逼出的唯一值」——标准 GR 的 Kerr 允许任意 a/M∈[0,1]，框架给「唯一值 φ/2」⟹ 这是「标准理论给不出、框架能给的特定预言」（桥 C 黑洞候选）",
+    "honest_boundary": "「单一角动量=1/2」是「自旋 1/2」（断裂 SU(2) 基本表示）的识别；「总角动量=缺陷数×1/2」是「计数」（类比总质量，识别档）；「a/M=φ/2」是「比值」（无量纲，唯一）——链条是「识别+计数」，但一旦成立，「Kerr 旋转参数 a/M=φ/2」就是一个可观测的独有预言"
+  }
+}

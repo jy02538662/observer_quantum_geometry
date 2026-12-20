@@ -1,0 +1,39 @@
+{
+  "(1)_3p1d_split": {
+    "time_scale_direction": "log λ（Connes 距离 |logλ−logλ'|，对数，= 模流/尺度方向）",
+    "spatial_radial": "λ（谱值，线性，径向距离 |λ−λ'|，对应 Coulomb 1/r=1/λ 尺度不变）",
+    "spatial_angular": "S²（断裂 SU(2)/U(1)，(θ,φ)）",
+    "decomposition": "3 空间（λ 径向 × S² 角向）+ 1 时间（log λ）= 3+1D",
+    "note": "呼应 exp_why_3p1d：1 观察者态（径向）+ 2 断裂 S²（角向）= 3；时间 = 模流 log λ"
+  },
+  "(2)_r2_factor": {
+    "球面弧长": "弧长 = r·Δθ（半径 r 的球面上，角向角度 Δθ 的弧长 = r·Δθ）",
+    "角向距离²": "= r² dθ²（弧长平方）",
+    "S² 单位球面度规": "dΩ² = dθ² + sin²θ dφ²（标准 S²）",
+    "半径 λ 球面度规": "= λ² dΩ² = λ²(dθ² + sin²θ dφ²)",
+    "r² 因子 = λ²": "来自「角向弧长 = r×角向」的球坐标几何，不是额外假设",
+    "assert_arc_len_formula": "Delta_theta*r"
+  },
+  "(3)_spatial_metric_assembly": {
+    "spatial_metric": "ds²_空间 = dλ² + λ²(dθ² + sin²θ dφ²)  （球坐标，r=λ）",
+    "radial_term": "dλ²（径向，λ 线性）",
+    "angular_term": "λ²(dθ² + sin²θ dφ²)（角向，S² 乘 r²=λ² 因子）",
+    "r2_factor_meaning": "角向弧长 = λ·(角向)，所以角向距离² 乘 λ²——球坐标标准结果",
+    "volume_element": "√g = λ² sinθ（标准球坐标体积元）",
+    "assert_standard_spherical": "ds²=dλ²+λ²dΩ² 是标准球坐标度规（r=λ）"
+  },
+  "(4)_true_wall": {
+    "what_assembled": "3 空间度规 dλ²+λ²dΩ² 的「几何组装」坐实（r²=λ² 是球坐标，非墙）",
+    "true_wall": "「径向梯度 ∂_λ n」（序参量 n 依赖 λ）= 需要「观察者-系统耦合」（n 是 λ 的函数）",
+    "coupling_status": "耦合 t_p 是自由输入（1.29 §4.5）+ 原则 V=0 解耦（exp_radial_angular_split 已判）",
+    "wall_position": "「谱距离→物理 3 维度规」真正的墙不是 r² 因子，是「观察者-系统耦合」（n 依赖 λ）",
+    "converge_back_to": "付费桥 2 = 观察者-系统耦合（D-D 自反 t_p）——同一个墙"
+  },
+  "conclusion": {
+    "assembled": "空间 3 维度规 ds²_空间 = dλ² + λ² dΩ²（球坐标，r=λ）组装坐实；r² 因子 = λ² 是球坐标标准几何",
+    "key_clarification": "「谱距离 |logλ|」是「时间/尺度方向」，不是「空间径向」；空间径向 = λ（线性），对应 Coulomb 1/r=1/λ",
+    "3p1d": "3 空间（λ 径向 × S² 角向）+ 1 时间（log λ 尺度）= 3+1D（呼应 exp_why_3p1d）",
+    "true_wall": "「径向梯度 ∂_λ n」需要「观察者-系统耦合」（n 依赖 λ），耦合 t_p 自由输入 + V=0 解耦——真正的墙，不是 r² 因子",
+    "honest_boundary": "几何组装（球坐标 r² 因子）坐实；「序参量依赖尺度」（观察者-系统耦合）是「R→度规」真正的墙，收敛回付费桥 2；「无之无偏好」能否让耦合内生（而非自由输入）是下一步要判的问题"
+  }
+}

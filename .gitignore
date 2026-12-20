@@ -1,2 +1,9 @@
-__pycache__/
+﻿__pycache__/
 *.pyc
+# 大数据（已移至 D:\OQG_data\，勿入库）
+experiments/robotN_work/
+experiments/*_hf/
+experiments/*_feat/
+experiments/cifar_domains/
+*.part
+

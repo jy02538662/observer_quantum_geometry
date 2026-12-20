@@ -15,8 +15,9 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
 from experiments._common import report
 
-CACHE = os.environ.get("HF_CACHE", r"C:\Users\11863\AppData\Local\Temp\opencode\pacs_hf")
-FEAT = os.environ.get("FEAT_CACHE", r"C:\Users\11863\AppData\Local\Temp\opencode\pacs_feat")
+_SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+CACHE = os.environ.get("HF_CACHE", os.path.join(_SCRIPT_DIR, "pacs_hf") if not os.path.isdir(r"D:\OQG_data\pacs_hf") else r"D:\OQG_data\pacs_hf")
+FEAT = os.environ.get("FEAT_CACHE", os.path.join(_SCRIPT_DIR, "pacs_feat") if not os.path.isdir(r"D:\OQG_data\pacs_feat") else r"D:\OQG_data\pacs_feat")
 np.random.seed(42)
 
 R = {}

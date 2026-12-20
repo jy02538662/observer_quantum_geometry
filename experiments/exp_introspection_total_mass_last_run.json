@@ -1,0 +1,43 @@
+{
+  "(1)_defect_equals_2_qubit": {
+    "实测 k=1": "近零模 4、qubit 2、|⟨a|J|b⟩|=1.0、重叠 0.0",
+    "结论": "1 对称化缺陷 = 2 qubit = 2 Kramers 对 = 2 观察者（1 缺陷 = 2 观察者坐实）",
+    "note": "脚本「预期 qubit 数=缺陷数」是错的，实际 = 2×缺陷数（对称化把 1 质量点变 2 质量点：强点+J 像）"
+  },
+  "(2)_defect_number": {
+    "N_observers": 128,
+    "observers_per_defect": 2,
+    "defect_number": 64,
+    "meaning": "观察者数 N=128 = 2×缺陷数 ⟹ 缺陷数（对称化）= N/2 = 64"
+  },
+  "(3)(4)_single_defect_mass": {
+    "m_single_occupy": "-1/4 + sqrt(5)/4",
+    "m_single_occupy_numeric": 0.30901699437494745,
+    "m_defect": "-1/2 + sqrt(5)/2",
+    "m_defect_numeric": 0.6180339887498949,
+    "assert_m_defect_equals_phi_inv": true,
+    "meaning": "单一质量点 m=φ⁻¹/2；单一对称化缺陷=2 质量点=2m=φ⁻¹"
+  },
+  "(5)_total_mass": {
+    "M = 缺陷数 × 单一缺陷质量": "64 × φ⁻¹",
+    "M_numeric": 39.554175279993274,
+    "M_formula": "64φ⁻¹ = 64/φ ≈ 39.5",
+    "meaning": "总质量 M 的无量纲值 = 64φ⁻¹ ≈ 39.5"
+  },
+  "(6)_hopf_charge_alignment": {
+    "Q_single": "-1/2",
+    "n_points": 128,
+    "Q_total": "-64",
+    "assert_Q_total_equals_minus_64": true,
+    "unit_charge_mass": "-1/2 + sqrt(5)/2",
+    "M_from_charge": "-32 + 32*sqrt(5)",
+    "assert_M_consistent": true,
+    "meaning": "总 Hopf 荷 = 128×(−1/2) = −64；单位荷质量 = φ⁻¹；M = |总荷|×单位荷质量 = 64φ⁻¹（与 (5) 一致）"
+  },
+  "conclusion": {
+    "total_mass_dimensionless": "总质量 M 的无量纲值 = 64φ⁻¹ ≈ 39.5，由「缺陷计数（N/2=64）+ 单一质量（m=φ⁻¹/2）+ 互补守恒律」唯一确定",
+    "chain": "1缺陷=2qubit ⟹ 缺陷数=64 ⟹ 单一缺陷质量=2m=φ⁻¹ ⟹ M=64φ⁻¹ ≈ 39.5（与 Hopf 荷 128×(−1/2)=−64 × 单位荷质量 φ⁻¹ 一致）",
+    "anchor_downgraded_total": "「绝对锚」从「数值」降到「单位」在「总质量」层面也坐实：M=64φ⁻¹ 无量纲值唯一，量纲锚 Λ 是观察层选的",
+    "honest_boundary": "「缺陷数=N/2=64」依赖「观察者层级 N=128」（有向区分推导链）+「1缺陷=2观察者」（脚本实测）；「单位荷质量=2m=φ⁻¹」依赖「Hopf 荷 −1/2 是半单位荷」（标准 Hopf 映射归一化）——这两个对齐是「识别」档（有据但非纯推导），但一旦对齐，「总质量 M 的无量纲值唯一」就坐实了"
+  }
+}

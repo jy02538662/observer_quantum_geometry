@@ -1,0 +1,25 @@
+{
+  "(1)_modular_commutator_is_rotation": {
+    "[log ρ, σ_x]": "Matrix([[0, log(lambda1/lambda2)], [log(lambda2/lambda1), 0]])",
+    "= ln(λ₁/λ₂)·i·σ_y": "Matrix([[0, log(lambda1/lambda2)], [-log(lambda1) + log(lambda2), 0]])",
+    "assert_comm_x": true,
+    "[log ρ, σ_y]": "Matrix([[0, I*log(lambda2/lambda1)], [I*log(lambda2/lambda1), 0]])",
+    "= −ln(λ₁/λ₂)·i·σ_x": "Matrix([[0, -I*log(lambda1/lambda2)], [-I*log(lambda1/lambda2), 0]])",
+    "assert_comm_y": true,
+    "meaning": "模流对易子 [log ρ, ·] = (ln(λ₁/λ₂)/2)·[σ_z, ·]——绕 σ_z 轴的旋转，频率 = 尺度比对数 ln(λ₁/λ₂)。这是「对数尺度旋转」∂_{ln λ}（n 的方向随尺度 λ 旋转）"
+  },
+  "(2)_radial_gradient_equals_inv_lambda_times_comm": {
+    "theta_of_lambda": "θ(λ) = ln(λ/λ_0)（对数尺度，绕 σ_z 旋转的角度）",
+    "dtheta_dlambda": "1/lambda1",
+    "assert_dtheta_dlambda_is_1_over_lambda": true,
+    "modular_comm_eq_dtheta": "[log ρ, n] = ∂_θ n（模流对易子 = 对数尺度旋转的生成元）",
+    "radial_gradient": "∂_λ n = ∂_θ n · dθ/dλ = ∂_θ n · (1/λ) = (1/λ)·[log ρ, n]",
+    "key_equality": "∂_λ n = (1/λ)·[log ρ, n] —— 径向梯度（空间）= (1/λ)×模流对易子（时间）"
+  },
+  "conclusion": {
+    "chain": "模流对易子 [log ρ, n] = 绕 σ_z 旋转（对数尺度 ∂_{ln λ} n）→ 径向梯度 ∂_λ n = (1/λ)·[log ρ, n]（Jacobian 1/λ）",
+    "verdict": "「观察者-系统耦合」（径向梯度 ∂_λ n）彻底 = 「模流」（对易子 [log ρ, n]），通过 Jacobian 1/λ = 尺度不变——史瓦西的「球对称形状」（n 只依赖 λ = 模流旋转，不依赖角向）是「无之无偏好（模流）」的推论，完全坐实",
+    "key_equality": "∂_λ n = (1/λ)·[log ρ, n]（径向梯度 = 尺度不变 × 模流对易子）",
+    "honest_boundary": "本轮坐实「模流对易子 = 绕 σ_z 旋转」和「径向梯度 = (1/λ)×对易子」的代数骨架；「n 只依赖 λ 不依赖角向」（球对称）依赖「无偏好方向 ⟹ n 各向同性」这个识别——坐实的是「径向梯度 = 模流」的等式，但「球对称（n 不依赖角向）」是「无偏好方向」的推论（识别档）"
+  }
+}

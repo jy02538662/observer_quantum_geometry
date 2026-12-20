@@ -1,0 +1,24 @@
+{
+  "(1)_rotation_preserves_S2": {
+    "n0_S2_direction": "n_0·σ = n_x σ_x + n_y σ_y + n_z σ_z（断裂 SU(2) 的 S² 方向，|n_0|=1）",
+    "rotation": "R(θ) = e^{iθσ_z/2} = cos(θ/2)I + i sin(θ/2)σ_z（模流绕 σ_z 旋转）",
+    "n_theta_squared": "Matrix([[n_x**2 + n_y**2 + n_z**2, 0], [0, n_x**2 + n_y**2 + n_z**2]])",
+    "expected": "|n_0|²·I（泡利恒等式 (n·σ)²=|n|²I）",
+    "assert_rotation_preserves_S2": true,
+    "meaning": "旋转保 S²：|n(θ)|² = |n_0|² = 1，n(θ) 仍是 S² 方向（模流旋转不破坏 S²）"
+  },
+  "(2)_radial_gradient_equals_modular_full": {
+    "theta_of_lambda": "θ(λ) = ln(λ/λ_0)（模流绕 σ_z 的角度，径向 λ 依赖）",
+    "partial_theta_n": "Matrix([[0, (I*n_x + n_y)*exp(I*theta)], [(-I*n_x + n_y)*exp(-I*theta), 0]])",
+    "commutator_generator": "[iσ_z/2, n]（旋转生成元）",
+    "assert_partial_theta_eq_generator": true,
+    "radial_gradient": "∂_λ n = ∂_θ n · (1/λ) = (1/λ)·[iσ_z/2, n]（Jacobian 1/λ）",
+    "meaning": "完整 n(λ) 的径向梯度 = (1/λ)×模流旋转生成元——S² 场的径向依赖 = 模流旋转（付费桥 2 破解）"
+  },
+  "conclusion": {
+    "bridge2_broken": "付费桥 2 的「实空间 S² 场」=「断裂 SU(2)（角向 S²，n_0）× 模流（径向旋转，θ(λ)=ln(λ/λ_0)）」",
+    "no_wannier_needed": "不需要 Wannier 局域化（动量 → 实空间的拓扑障碍）——S² 场的径向依赖就是模流旋转本身",
+    "three_parts": "径向（模流绕 σ_z）+ 角向（断裂 SU(2) S²）+ 联合（旋转作用在 S² 方向）= 完整实空间 S² 场",
+    "honest_boundary": "坐实的是「模流旋转 × 断裂 SU(2) S² = 完整 S² 场」的代数骨架（旋转保 S² + 径向梯度=模流）；但「断裂 SU(2) 的 S²」是否精确 = 「付费桥 2 的动量 SU(2)」仍差一步（断裂 SU(2) 是内部，付费桥 2 的 SU(2) 是动量空间磁平移——两者是否同一个 SU(2) 结构需进一步坐实）"
+  }
+}

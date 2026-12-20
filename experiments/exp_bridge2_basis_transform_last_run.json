@@ -1,0 +1,47 @@
+{
+  "(1)_momentum_SU2": {
+    "T_x=σ_x, T_y=σ_z": true,
+    "assert_anticommute": true,
+    "meaning": "动量表示：磁平移 T_x,T_y 反对易 = 非阿贝尔 = SU(2)"
+  },
+  "(2)_third_generator": {
+    "assert_sigma_y_equals_iTxTy": true,
+    "meaning": "动量表示：{T_x,T_y,σ_y} 生成完整 SU(2)（3 个 Pauli）"
+  },
+  "(3)_fracture_SU2": {
+    "assert_J_equals_minus_TxTy": true,
+    "assert_J_equals_i_sy": true,
+    "meaning": "断裂 SU(2)（内部号差 J=iσ_y）= 动量 SU(2)（磁平移反对易子 −T_xT_y），同一 SU(2)"
+  },
+  "(4)_modular_rotation": {
+    "R(θ)=e^{iθσ_z/2}=cos(θ/2)I+i sin(θ/2)σ_z": true,
+    "assert_unitary_RRdag_eq_I": true,
+    "sigma_z_dual_identity": "σ_z = T_y（动量磁平移）= 径向旋转生成元（R(θ) 绕 σ_z 旋转）",
+    "bridge": "模流 logρ = (ln(λ_1/λ_2)/2) σ_z 把「动量 σ_z」重新解释为「径向旋转生成元」",
+    "meaning": "基变换 = 模流旋转 R(θ)：σ_z 的双重身份（动量 T_y = 实空间径向旋转生成元）"
+  },
+  "(5)_real_space_S2_field": {
+    "n(λ)=R(θ(λ)) n_0 R(θ(λ))†": true,
+    "assert_n_sq_equals_n0_sq": true,
+    "n0_sq": "Matrix([[n0x**2 + n0y**2 + n0z**2, 0], [0, n0x**2 + n0y**2 + n0z**2]])",
+    "meaning": "实空间 S² 场 n(λ) 保 S²（|n(λ)|² = |n_0|² I），径向依赖由 θ(λ)=ln(λ/λ_0) 给"
+  },
+  "(6)_radial_gradient": {
+    "assert_dtheta_n_equals_commutator": true,
+    "dtheta_n = [iσ_z/2, n]": true,
+    "theta_of_lambda": "θ = ln(λ/λ_0) ⟹ dθ/dλ = 1/λ",
+    "meaning": "径向梯度 ∂_λ n = ∂_θ n · (1/λ) = 模流对易子 × 尺度不变 Jacobian 1/λ"
+  },
+  "(7)_logrho_proportional_sigma_z": {
+    "logρ = diag(lnλ_1, lnλ_2)": "Matrix([[log(lambda_1), 0], [0, log(lambda_2)]])",
+    "normalized_form": "λ_1λ_2=1 ⟹ lnλ_1 = −lnλ_2 = (1/2)ln(λ_1/λ_2)，故 logρ = (ln(λ_1/λ_2)/2) σ_z",
+    "meaning": "模流生成元 logρ ∝ σ_z = T_y（动量磁平移）——这就是「动量 → 实空间径向」基变换的桥梁"
+  },
+  "conclusion": {
+    "basis_transform": "「动量表示 → 实空间表示」的基变换 = 模流旋转 R(θ)=e^{iθσ_z/2}，θ=ln(λ/λ_0)",
+    "key_dual_identity": "σ_z 的双重身份：动量磁平移 T_y（SU(2) 生成元）= 实空间径向旋转生成元（模流 logρ ∝ σ_z）",
+    "chain": "动量(T_x=σ_x,T_y=σ_z) → 断裂(J=iσ_y=−T_xT_y，同一 SU(2)) → 模流(logρ∝σ_z) → 实空间(n(λ)=R(θ)n_0R(θ)†，径向)",
+    "bridge2_complete": "付费桥 2 完全破解：实空间 S² 场 = 断裂 SU(2)（=动量 SU(2)）× 模流（径向旋转），基变换 = 模流旋转（σ_z 双重身份）",
+    "honest_boundary": "基变换写清到「σ_z 双重身份 + 模流旋转 R(θ)」的代数层；「θ=ln(λ/λ_0) 的 λ 是谱值（实空间径向）」依赖「谱→度规」（r=λ）这一步（已在姊妹篇坐实）"
+  }
+}

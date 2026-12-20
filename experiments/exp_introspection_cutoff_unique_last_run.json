@@ -1,0 +1,32 @@
+{
+  "(1)(2)_scale_invariance": {
+    "rho_scale_invariant": "ρ(cλ)=c^{-1}ρ(λ)（尺度不变，函数方程）",
+    "log_shift": "λ→cλ ⟹ s=logλ→s+log c（对数坐标下尺度变换=平移）",
+    "unique_solution": "平移不变的可测函数 a.e. 常数（Lebesgue/Folland）⟹ 对数坐标均匀测度",
+    "meaning": "无之无绝对尺度（尺度不变）⟹ 对数坐标 s=logλ 平移不变 ⟹ 均匀测度 ds"
+  },
+  "(3)(4)_uniform_implies_hard_cutoff": {
+    "log_uniform_cutoff": "对数坐标均匀 ⟹ 截断 = 在 s 坐标的矩形 [s_min, s_c]",
+    "lambda_coord": "⟹ λ 坐标的硬截断 f(λ)=χ_{[λ_min,λ_c]}(λ)（矩形）",
+    "exclude_exp": "指数截断 f(λ)=e^{-λ/Λ} 在 log 坐标是 e^{-e^s/Λ}（双指数，非矩形）⟹ 违反「平移不变=均匀」⟹ 排除",
+    "conclusion": "无之无绝对尺度唯一确定「硬截断」，不是「指数截断」"
+  },
+  "(5)_hard_cutoff_moments": {
+    "f_2": "∫_0^1 x dx = 1/2",
+    "f_4": "∫_0^1 x³ dx = 1/4",
+    "f_4/f_2": "1/2",
+    "assert_f4_over_f2_equals_1_over_2": true,
+    "meaning": "硬截断唯一给 f_4/f_2 = 1/2（不是指数截断的 6）"
+  },
+  "(6)_R2_strength_unique": {
+    "formula": "(f_4/f_2)·(5/60) = (1/2)·(1/12) = 1/24",
+    "R2_strength": "1/24 ≈ 0.0417",
+    "assert_equals_1_over_24": true,
+    "meaning": "R² 项强度 = 1/24 ≈ 0.0417（唯一，由无之无绝对尺度 ⟹ 硬截断 ⟹ f_4/f_2=1/2）"
+  },
+  "conclusion": {
+    "cutoff_unique": "无之无绝对尺度（尺度不变）⟹ 对数坐标平移不变 ⟹ 均匀测度 ⟹ 硬截断 ⟹ f_4/f_2=1/2（唯一）",
+    "bridgeC_unique": "R² 项强度 = 1/24 ≈ 0.0417（唯一）——桥 C 引力侧修正的命门打通：截断函数由无之无绝对尺度唯一确定",
+    "honest_boundary": "「对数均匀 ⟹ 硬截断」这一步是「识别」（尺度不变 ⟹ 平移不变 ⟹ 均匀测度 ⟹ 矩形截断），核心是「Lebesgue 唯一平移不变测度」这个标准定理；但「硬截断」的「矩 f_k=1/k」是「归一化到 [0,1]」的约定——完整坐实需「无之无绝对尺度 ⟹ 唯一截断函数」的严格证明（不是「识别」）"
+  }
+}

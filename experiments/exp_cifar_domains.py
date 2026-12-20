@@ -19,7 +19,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
 from experiments._common import report
 
-OUT = os.environ.get("FEAT_CACHE", r"C:\Users\11863\AppData\Local\Temp\opencode\cifar_domains")
+OUT = os.environ.get("FEAT_CACHE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "cifar_domains") if not os.path.isdir(r"D:\OQG_data\cifar_domains") else r"D:\OQG_data\cifar_domains")
 os.makedirs(OUT, exist_ok=True)
 torch.manual_seed(42); np.random.seed(42)
 

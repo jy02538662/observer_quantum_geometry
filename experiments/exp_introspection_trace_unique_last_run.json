@@ -1,0 +1,95 @@
+{
+  "prop1_trace_state_unique": {
+    "statement": "M_N 上满足迹性质 τ(xy)=τ(yx) 的线性泛函构成 1 维空间，唯一解 = 标准迹 τ(x)=tr(x)/N",
+    "meaning": "「无之无偏好 = 迹态」不是「给族」，是「唯一」——迹态空间 1 维，没有「选哪个」的余地",
+    "detail": {
+      "N=2": {
+        "N": 2,
+        "constraint_rows": 16,
+        "rank": 3,
+        "solution_dim": 1,
+        "standard_trace_residual": 0.0
+      },
+      "N=3": {
+        "N": 3,
+        "constraint_rows": 81,
+        "rank": 8,
+        "solution_dim": 1,
+        "standard_trace_residual": 0.0
+      },
+      "N=4": {
+        "N": 4,
+        "constraint_rows": 256,
+        "rank": 15,
+        "solution_dim": 1,
+        "standard_trace_residual": 0.0
+      },
+      "N=5": {
+        "N": 5,
+        "constraint_rows": 625,
+        "rank": 24,
+        "solution_dim": 1,
+        "standard_trace_residual": 0.0
+      }
+    },
+    "check": "solution_dim == 1 且 standard_trace_residual ≈ 0 即坐实"
+  },
+  "prop2_conditional_expectation": {
+    "statement": "M_m ⊂ M_m⊗M_k 的条件期望 E(x0⊗x1)=x0·tr(x1)/k 满足幂等/保迹/单位/正性四性质；保迹约束把 E(I⊗E_kl) 的迹唯一固定为 m·δ_kl/k",
+    "meaning": "条件期望由迹态唯一确定（有限维 Takesaki）——E 没有「选哪个」的自由度",
+    "detail": {
+      "m=2,k=3": {
+        "idempotent_E2_minus_E": 4.301554595806075e-16,
+        "trace_preserving": 2.7755575615628914e-17,
+        "unit_preserving": 0.0,
+        "positivity_min_eig": 0.2369934854210637,
+        "trace_of_E_I_times_Ekl_fixed": {
+          "(0, 0)": {
+            "tr_E(I⊗E_kl)": 0.6666666666666666,
+            "expected_m·δ_kl/k": 0.6666666666666666
+          },
+          "(0, 1)": {
+            "tr_E(I⊗E_kl)": 0.0,
+            "expected_m·δ_kl/k": 0.0
+          },
+          "(1, 1)": {
+            "tr_E(I⊗E_kl)": 0.6666666666666666,
+            "expected_m·δ_kl/k": 0.6666666666666666
+          }
+        }
+      },
+      "m=3,k=4": {
+        "idempotent_E2_minus_E": 0.0,
+        "trace_preserving": 1.1102230246251565e-16,
+        "unit_preserving": 0.0,
+        "positivity_min_eig": 0.8189260199862174,
+        "trace_of_E_I_times_Ekl_fixed": {
+          "(0, 0)": {
+            "tr_E(I⊗E_kl)": 0.75,
+            "expected_m·δ_kl/k": 0.75
+          },
+          "(0, 1)": {
+            "tr_E(I⊗E_kl)": 0.0,
+            "expected_m·δ_kl/k": 0.0
+          },
+          "(1, 1)": {
+            "tr_E(I⊗E_kl)": 0.75,
+            "expected_m·δ_kl/k": 0.75
+          }
+        }
+      }
+    },
+    "note": "完整唯一性（正性 + 保迹 + 双线性 ⟹ 唯一）是有限维 Takesaki 定理；本脚本坐实构造满足四性质 + 迹唯一固定"
+  },
+  "prop3_jones_projection": {
+    "orthogonal_projection_unique": true,
+    "statement": "到子空间 M_m 的正交投影在 L²(τ) 内积下唯一；e_M = E_M 由命题 2 的条件期望唯一确定",
+    "meaning": "Jones 投影 e_M 由条件期望 E_M 唯一确定，而 E_M 由迹态唯一确定 ⟹ e_M 唯一"
+  },
+  "conclusion": {
+    "chain": "迹态唯一（命题1，解空间1维）⟹ 条件期望唯一（命题2，Takesaki）⟹ Jones 投影唯一（命题3，正交投影）",
+    "verdict": "若三条全过，则「内省选哪个 Jones 投影 e_k 没定」不是真卡点——「无之无偏好 = 迹态」自动唯一确定整条塔，D 内省回到「唯一的 R」，不是「一族 R」",
+    "what_to_check": "命题 1 的 solution_dim 必须 = 1（迹态空间 1 维）；若 ≠1，则「选投影」确是真卡点",
+    "honest_boundary": "本脚本坐实「迹态唯一」与「条件期望/投影由迹态确定」的代数骨架；「塔极限 = 超有限 II₁ 因子 R」是标准归纳极限（另见 exp_C1_jones_tower_no_selection 的 index 数据）；「R → 度规 → 史瓦西」仍是后续层（本脚本不触及）"
+  }
+}

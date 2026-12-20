@@ -1,0 +1,37 @@
+{
+  "(1)_directed_distinction_J": {
+    "J": "Matrix([[0, 1], [-1, 0]])",
+    "i_sigma_y": "Matrix([[0, 1], [-1, 0]])",
+    "assert_J_equals_i_sigma_y": true,
+    "J_squared": "Matrix([[-1, 0], [0, -1]])",
+    "assert_J2_equals_minus_I": true,
+    "period_2pi": "e^{2πJ} = cos(2π)I + sin(2π)J = I（J²=−I ⟹ 周期 2π，号差 = 旋转）",
+    "meaning": "有向区分 J = iσ_y：号差（时间方向 γ⁰）与 SU(2)（旋转 J₀）统一到同一对象（家底 11）"
+  },
+  "(2)_pi_flux_anticommute": {
+    "T_x = σ_x": "Matrix([[0, 1], [1, 0]])",
+    "T_y = σ_z": "Matrix([[1, 0], [0, -1]])",
+    "T_x T_y": "Matrix([[0, -1], [1, 0]])",
+    "T_y T_x": "Matrix([[0, 1], [-1, 0]])",
+    "assert_anticommute": true,
+    "meaning": "π 磁通磁平移 T_xT_y = −T_yT_x（反对易 = 非阿贝尔 = SU(2)）"
+  },
+  "(3)_third_generator": {
+    "sigma_y = i·T_x·T_y": "Matrix([[0, -I], [I, 0]])",
+    "sigma_y": "Matrix([[0, -I], [I, 0]])",
+    "assert_sigma_y_equals_i_Tx_Ty": true,
+    "meaning": "第三个生成元 σ_y = i·T_x·T_y —— 磁平移 T_x,T_y 生成完整 SU(2)（3 个 Pauli）"
+  },
+  "(4)_J_equals_anticommutator_of_T": {
+    "J = i·σ_y": "Matrix([[0, 1], [-1, 0]])",
+    "−T_x·T_y": "Matrix([[0, 1], [-1, 0]])",
+    "assert_J_equals_minus_TxTy": true,
+    "meaning": "有向区分 J = iσ_y = −T_xT_y —— J 就是磁平移的反对易子（断裂 SU(2) 和动量 SU(2) 是同一个 SU(2)）"
+  },
+  "conclusion": {
+    "same_SU2": "断裂 SU(2)（J = iσ_y，内部号差）和 π 磁通 SU(2)（T_x=σ_x, T_y=σ_z, σ_y=iT_xT_y，动量磁平移）是同一个 SU(2)（3 个 Pauli σ_x,σ_y,σ_z），只是表示不同（内部 vs 动量）",
+    "bridge2_broken": "付费桥 2 的「断裂 SU(2) ≠ 动量 SU(2)」是伪区分——J = −T_xT_y 把它们焊成同一个 SU(2)。付费桥 2 完全破解：实空间 S² 场 = 断裂 SU(2)（=动量 SU(2)）× 模流（径向旋转）",
+    "key_identity": "J = iσ_y = −T_x·T_y（有向区分 = 磁平移反对易子）——号差、旋转、π 磁通三者统一",
+    "honest_boundary": "坐实的是「断裂 SU(2) 和动量 SU(2) 是同一个 SU(2)（3 个 Pauli，J=iσ_y=−T_xT_y）」的代数骨架；「内部 vs 动量」是「表示」的区别（同一个 SU(2) 在不同基下的表示），完整坐实「实空间 S² 场 = 断裂 SU(2) × 模流」还需把「动量表示」→「实空间表示」的基变换写清（这是最后一小步）"
+  }
+}

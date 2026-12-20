@@ -1,0 +1,40 @@
+{
+  "(1)_golden_ratio": {
+    "phi": "1/2 + sqrt(5)/2",
+    "phi_squared": "sqrt(5)/2 + 3/2",
+    "assert_phi2_equals_phi_plus_1": true,
+    "phi_inverse_squared": "3/2 - sqrt(5)/2",
+    "assert_phi_inv2_equals_2_minus_phi": true
+  },
+  "(2)_delta4_golden": {
+    "delta4": "1/2 + sqrt(5)/2",
+    "phi": "1/2 + sqrt(5)/2",
+    "assert_delta4_equals_phi": true,
+    "meaning": "N=4 时 Chebyshev 截断 δ_4=2cos(π/5)=φ（黄金比）——尺度破缺 2−δ_4 的 N=4 值"
+  },
+  "(3)_mode_capacity": {
+    "E_2_3": "sqrt(sqrt(5) + 5)/sqrt(5 - sqrt(5))",
+    "phi": "1/2 + sqrt(5)/2",
+    "assert_E_equals_phi": true,
+    "meaning": "模式容量 E = SU(2)₃ 量子维度 [2]_3 = sin(2π/5)/sin(π/5) = φ（双占据的能量代价）"
+  },
+  "(4)_mass_dimensionless": {
+    "m_squared": "-sqrt(sqrt(5) + 5)/(4*sqrt(5 - sqrt(5))) + 1/2",
+    "assert_m2_equals_phi_inv2_over_4": true,
+    "m": "sqrt(-sqrt(sqrt(5) + 5) + 2*sqrt(5 - sqrt(5)))/(2*(5 - sqrt(5))**(1/4))",
+    "assert_m_equals_phi_inv_over_2": true,
+    "m_numeric": 0.30901699437494745,
+    "meaning": "单一质量的无量纲值 m = φ⁻¹/2 = 1/(2φ) ≈ 0.309，由互补守恒律唯一确定"
+  },
+  "(5)_self_consistency": {
+    "4m²+E": "2",
+    "assert_equals_2": true,
+    "meaning": "互补守恒律 4m²+E=2 自洽回验通过——m=φ⁻¹/2 是唯一解"
+  },
+  "conclusion": {
+    "chain": "黄金比 φ ⟹ δ_4=φ ⟹ E=φ（SU(2)₃ 量子维度）⟹ 4m²+E=2 ⟹ m=φ⁻¹/2（唯一）",
+    "mass_dimensionless_unique": "单一质量的无量纲值 m = φ⁻¹/2 ≈ 0.309，由「互补守恒律 + 模式容量 φ」唯一确定，不依赖外部标定——「绝对锚」从「数值」降到「单位」",
+    "anchor_downgraded": "有量纲质量 = m × Λ = (φ⁻¹/2)·Λ，无量纲值 φ⁻¹/2 唯一，量纲锚 Λ（单位）是观察层选的（最小标定定理）",
+    "honest_boundary": "这是「单一基本质量」（尺度破缺 2−δ_4 的 N=4 值）的无量纲值，不是「总质量」（史瓦西 M = 三代质量的和）；「总质量 = 缺陷总拓扑荷」的自洽方程仍没走通——但「单一质量的无量纲值唯一」这一步坐实了"
+  }
+}
