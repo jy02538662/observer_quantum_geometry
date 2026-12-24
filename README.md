@@ -453,7 +453,7 @@ py -m experiments.exp_step1_ontology_R
 
 每个脚本跑完写 `experiments/<name>_last_run.json`（数值快照）。
 
-## 完整脚本清单（分组摘要，非穷举；experiments/ 现有 687 个实验脚本，各批次见对应章节）
+## 完整脚本清单（分组摘要，非穷举；experiments/ 现有 729 个实验脚本，各批次见对应章节）
 
 > 本清单按批次分组摘要；每批次完整脚本列表见上方各章节「脚本清单」表。12-12 收口批（20 脚本）见「桥 C 收口 + 因果偏序组装 + 付费桥 2 最终 + 具身智能」节。
 
@@ -1874,3 +1874,35 @@ rigorous 脚本：`exp_step3_state_rho_rigorous`、`exp_step4_point_rigorous`、
 - **1.35-4 具身智能判据四件套：从可学习性聚类到档位冗余的三层梯度（推导+数据全记录）**——四个判据完整推导（光锥证明、Jacobian 四步、迹态唯一两情形、最小类空四情形）+ 全部实验数据（28 脚本；§五已吸收「行业短文」全部内容：问题叙事/gap 幂律/三层特征公式/弱强版本判据/工程含义 3 条，行业短文不单独发布）；
 - **1.35-5 桥C观察者层级重构：观察者截断与视界的对偶（三刀全记录）**——π^{3/2} 对偶全推导 + κ 反解 + 封口常数（3 脚本）。
 - 1.35 批次至此 5 篇（迹态唯一性 / 付费桥2破解 / 内容唯一性 / 具身智能四件套 / 桥C三刀）。
+
+## 2026-12-22 动力学缺口整轮：U 涌现链闭合（9 脚本，预印本 1.36）
+
+**结论**：付费桥 2 破解复查（site 对角判定未翻、V=0 解耦反转）→ Fierz 揭示 U 不缺（键序四费米子精确含 dimer 双占据，与 Hubbard U 矩阵逐元相等）→ d→0 由低能投影（=断裂=手征）+ 观察者粗粒化（「看得粗才能广」）→ K 强度性内生 U_QQ≈2 → 精确 β(dimer)=0 单圈 → Stoner 失稳（近临界）→ 51.3 两锚结构。
+
+**脚本**：`exp_bridge2_dynamics_recheck`（第一环：R(θ) site 对角全 0、‖J_global+iT_xT_y‖=8√2、磁 Bloch 基块对角、模流耦合对角 0）/ `exp_bridge2_siteU_fierz`（第二环：泡利 n²=n、Fierz 恒等式、Hubbard 逐元相等、[logρ,n] 对角 0）/ `exp_bridge2_d0_candidates`（第三环：零模 4 个 + P_A+P_B=I + trΓ=0、静态极化 Π(q)∝q）/ `exp_bridge2_coarse_broad`（观察者对应：范围=(N−1)×分辨率、λ=Λ/|ε|、16 胞 A/B 权重相等、ln207=λ_mod）/ `exp_bridge2_U_running_v2`（χ(Q)∝N、K 强度性）/ `exp_bridge2_dynamics_status`（U_QQ 完整通道、Π(Q,ω) 结构）/ `exp_bridge2_beta_exact`（P_A P_B 恒等式、无对数验证、U_c(MF) vs U_QQ）/ `exp_bridge2_mu_directions`（能隙方程 m(U)、QCD/QED 匹配标度）/ `exp_bridge2_final_checks`（热力学趋势 L=8/12/16、失稳图案 k=(0,π) 列状）。
+
+成文：预印本 1.36（vault `量子潮水理论/3.0/预印本1.36/`）+ 工作笔记 [[付费桥2破解后动力学缺口复查：site对角判定未翻，V=0解耦已反转]]。
+
+## 2026-12-22/24 高温超导材料对接：U 判据机与 λ=2/π（25 刀，预印本 1.37）
+
+**结论**：U 判据机（U_QQ 从键序刚度内生 + U_c 从自由能推导，四级梯度 0.37/0.49/0.87/>1，10 实验锚点 + AV₃Sb₅ 双峰结构级命中）+ 排斥-吸引同源三层闭合（气泡层 Π_pair=χ_percell/2 恒等 + 耦合层 U_QQ≡Hubbard U（Fierz 推论）+ 吸引 J=U_QQ²χ≈500 meV 交换符号）+ 破简并定量 μ_c≈0.29t（η→0 外推）+ 判据机两扩展（多轨道 Dalal、χ(Q) 通道）+ CDW SoD 态定性复现（第 7 簇轨道隔离 60-270 meV）+ λ=2/π 证否记录。
+
+**脚本（20）**：
+- 判据机七类格点：`exp_material_graphene` / `exp_material_variants` / `exp_material_kagome` / `exp_material_silicene` / `exp_material_lieb` / `exp_material_square` / `exp_material_ordering`（四级梯度 + 锚点 + 数值级对照）；
+- 数据库：`exp_supercon_stats`（分族画像 26,879 条）/ `exp_kagome_family`（kagome 扩充 20 条）/ `exp_av3sb5_family`（AV₃Sb₅ 双峰 78 条）——数据在 `data/supercon/`；
+- 两通道 + 审计：`exp_two_channel_criterion`（十三刀两通道）/ `exp_pairing_U_endogenous`（⚠️ 十五刀原构造已作废）/ `exp_audit_pairing_fierz`（L=2）+ `exp_audit_pairing_fierz_L4`（显式 Fock 空间 Fierz 顶点：正定无吸引）；
+- 破简并：`exp_doping_channel_winner`（十四刀原版）+ `exp_doping_channel_winner_L`（大 L 定量，L=8~32，η 正则化）+ `exp_doping_crossover`（交叉点 η→0 外推 μ_c≈0.29t）；
+- 三角 CDW 族 + 扩展：`exp_material_triangular_cd`（t′ 扫描 + 数值级两边界）/ `exp_material_multiorbital_tas2`（Dalal 三轨道+SOC）/ `exp_material_chi_Q`（χ(Q) 通道，3×3 嵌套）/ `exp_material_sod_cdw`（CDW SoD 簇，定性复现）；
+- 吸引侧 U 内生：`exp_attraction_endogenous`（J=U_QQ²χ≈500 meV、λ_d=5.04）+ `exp_attraction_formal`（严格版检验，对象澄清）；
+- 墙 5a + 工具化：`exp_cdw_phase_exact`（精确对角化 + 交错场磁化率）+ `exp_material_library`（TB 参数库 ↔ 判据机自动对接）。
+
+**数据包**：`data/tb_params/`（TB 参数文献包：CSV 机器表 + JSON 建议标度 + 13 PDF，5 族材料 + DOI——石墨烯/MgB₂/1T-TaS₂/1T-TiSe₂/2H-NbSe₂/2H-TaS₂/磷烯/魔角石墨烯/Bi₂Se₃/Bi₂Te₃）；`data/supercon/`（SuperCon MDR 26,879 条 + SuperCon2 40,324 条 + 分族 CSV）。
+
+成文：预印本 1.37（vault `量子潮水理论/3.0/预印本1.37/`）+ 工作笔记 [[高温超导材料对接：U判据机器与λ=2π统计（三刀推导全记录）]]。
+
+**依赖注**：本线数据脚本需 `pandas`（SuperCon CSV）+ `pymupdf`（TB 参数 PDF 提取）——已补进 requirements.txt。
+
+## 状态（2026-12-24）
+
+- 实验脚本总数 729 个（各批次脚本清单见对应章节；最新两批 = 12-22 动力学整轮 + 12-22/24 超导判据机线，见上）。
+- 12-23/24 超导线全部收口（25 刀），预印本 1.37 v1.3 完整版待发布。

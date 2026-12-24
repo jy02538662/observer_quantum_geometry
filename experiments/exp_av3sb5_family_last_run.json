@@ -1,0 +1,63 @@
+{
+  "0_count": {
+    "合并 kagome 总条数": 98,
+    "列名": [
+      "data_source",
+      "material_family",
+      "source",
+      "record_id",
+      "tc_K",
+      "tc_numeric",
+      "tc_unit",
+      "common_formula",
+      "chemical_formula",
+      "crystal_structure_type",
+      "structure_common_name",
+      "space_group",
+      "publication_year",
+      "journal",
+      "keyword",
+      "title",
+      "comments",
+      "doi",
+      "authors"
+    ]
+  },
+  "1_formulas": {
+    "CsV3Sb5": 20,
+    "CsV 3 Sb 5": 19,
+    "KV 3 Sb 5": 13,
+    "RbV 3 Sb 5": 10,
+    "AV 3 Sb 5": 6,
+    "AV3Sb5": 5,
+    "(La,Ce)Ru3Si2": 4,
+    "La(Ru,Fe)3Si2": 4,
+    "RbV3Sb5": 4,
+    "La(Ru,Ni)3Si2": 3,
+    "La(Ru,Cr)3Si2": 2,
+    "La(Ru,Cu)3Si2": 2,
+    "Ba0.67Pt3B2": 1,
+    "(La,Lu)Ru3Si2": 1,
+    "(La,Y)Ru3Si2": 1,
+    "LaRu3Si2": 1,
+    "Cu-BHT": 1,
+    "KV3Sb5": 1
+  },
+  "2_AV3Sb5_Tc": {
+    "AV₃Sb₅ 条目 Tc 数": 78,
+    "Tc min/median/max (K)": [
+      0.0,
+      2.5,
+      103.0
+    ],
+    "含义": "AV₃Sb₅ 族的超导 Tc 分布——框架判据对照用"
+  },
+  "3_other_kagome_Tc": {
+    "非 AV₃Sb₅ kagome Tc median (K)": 5.07
+  },
+  "4_framework_check": {
+    "框架判据": "kagome 平带/van Hove ⟹ 必序变 ⟹ CDW（78-103K）+ SC 共存、SC 低 Tc（1-3K）",
+    "数据检验点": "① AV₃Sb₅ 族 SC Tc 集中在 1-3K（低 Tc，序变压制）；② 与 MDR 的 LaRu₃Si₂ 族（2.5-7K）同量级——kagome 超导族整体低 Tc；③ CDW 温度（78-103K）需文献字段（若库内无 T_CDW，标注）",
+    "判定": "看 AV₃Sb₅ Tc 分布是否 1-3K 集中"
+  }
+}

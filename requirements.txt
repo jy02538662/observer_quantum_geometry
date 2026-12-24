@@ -1,3 +1,8 @@
 numpy>=1.24
 scipy>=1.10
 sympy>=1.12
+pandas>=2.0
+pymupdf>=1.24
+
+# 可选依赖（仅具身智能/图像数据集脚本需要，其他实验不需要）：
+# torch, torchvision, scikit-learn, datasets, imagecodecs, pillow

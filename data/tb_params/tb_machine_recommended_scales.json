@@ -1,0 +1,80 @@
+{
+  "notes": "Map literature to criterion-machine scripts (single isotropic t on triangular/square). See README_TB_literature_download.md.",
+  "materials": [
+    {
+      "id": "1T-TaS2_preCDW",
+      "lattice_for_machine": "triangular_multi_orbital_not_reduced",
+      "t_primary_eV": 0.16,
+      "t_source": "|t1| Dalal npj 2025 (also |t4|=0.42 eV largest inter-orbital)",
+      "doi": "10.1038/s41535-025-00747-6",
+      "pdf": "literature_pdfs/npj_2025_1T_TaS2_flatband_TB.pdf",
+      "experiment": "CDW Tc~550 K commensurate; not SC"
+    },
+    {
+      "id": "1T-TiSe2",
+      "lattice_for_machine": "triangular_2band_or_3orbital",
+      "t_primary_eV": 0.5,
+      "t_source": "t_f scale arXiv:1505.02207",
+      "doi": "10.48550/arXiv.1505.02207",
+      "pdf": "literature_pdfs/arxiv_1505.02207_1T_TiSe2_TB.pdf",
+      "experiment": "CDW ~200 K; 2D SC under pressure"
+    },
+    {
+      "id": "2H-NbSe2",
+      "lattice_for_machine": "triangular_1band_3NN",
+      "t_primary_eV": 0.0056,
+      "t2_over_t1": 2.125,
+      "t3_over_t1": 0.446,
+      "internal_note_0.37": "not from Colli set; closest NN-ratio is t3/t1≈0.45",
+      "doi": "10.48550/arXiv.1711.09269",
+      "pdf": "literature_pdfs/arxiv_1711.09269_2H_NbSe2_TB.pdf",
+      "experiment": "Tc≈7.2 K bulk; CDW coexisting"
+    },
+    {
+      "id": "2H-TaS2",
+      "lattice_for_machine": "triangular_2orbital_or_FLEX_ratio",
+      "t_primary_eV": null,
+      "t1_over_t2_FLEX": 0.16,
+      "doi_FLEX": "10.1103/PhysRevB.68.104510",
+      "pdf_FLEX": "literature_pdfs/HKU_extended_Hubbard_2H_TMD.pdf",
+      "doi_SC_model": "10.48550/arXiv.1406.6234",
+      "experiment": "Tc≈0.8 K bulk; enhanced in flakes"
+    },
+    {
+      "id": "phosphorene",
+      "lattice_for_machine": "anisotropic_square_4site",
+      "t1_eV": -1.22,
+      "t2_eV": 3.665,
+      "anisotropy_abs_t2_over_t1": 3.004,
+      "doi": "10.1103/PhysRevB.89.201408",
+      "pdf": "literature_pdfs/arxiv_1404.0618_phosphorene_TB.pdf"
+    },
+    {
+      "id": "magic_angle_TBG",
+      "lattice_for_machine": "Bistritzer_MacDonald_continuum_not_TB",
+      "w_eV": 0.11,
+      "theta_magic_deg": 1.05,
+      "alpha_magic": 0.605,
+      "vF_K_eV": 19.81,
+      "doi": "10.1073/pnas.1108174108",
+      "pdf": "literature_pdfs/Bistritzer_MacDonald_2011_moire.pdf",
+      "experiment": "flat band SC Tc~1.7 K @ ~1.1°"
+    },
+    {
+      "id": "Bi2Se3",
+      "lattice_for_machine": "kp_4band_Zhang",
+      "M_eV": 0.28,
+      "A1_eV_Ang": 2.2,
+      "A2_eV_Ang": 4.1,
+      "doi": "10.1126/science.1173299"
+    },
+    {
+      "id": "Bi2Te3",
+      "lattice_for_machine": "kp_4band_Liu_micro",
+      "A0_eV_Ang": 2.87,
+      "M0_eV": -0.3,
+      "doi": "10.1103/PhysRevB.82.045122",
+      "pdf": "literature_pdfs/arxiv_1005.1682_Bi2Se3_TI_model.pdf"
+    }
+  ]
+}

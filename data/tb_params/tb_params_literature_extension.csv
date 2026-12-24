@@ -1,0 +1,51 @@
+material,polymorph,lattice_type,model_name,energy_unit,param_key,param_value,param_units,notes,source_doi,source_pdf_local,status
+1T-TaS2,1T,triangular_3orbital_D3d,Dalal_Ruhman_Venderbos_2025_preCDW,eV,lattice_a_Ang,3.36,Angstrom,undistorted monolayer,10.1038/s41535-025-00747-6,literature_pdfs/npj_2025_1T_TaS2_flatband_TB.pdf,verified
+1T-TaS2,1T,triangular_3orbital_D3d,Dalal_Ruhman_Venderbos_2025_preCDW,eV, epsilon_0,1.24,eV,on-site d0,10.1038/s41535-025-00747-6,literature_pdfs/npj_2025_1T_TaS2_flatband_TB.pdf,verified
+1T-TaS2,1T,triangular_3orbital_D3d,Dalal_Ruhman_Venderbos_2025_preCDW,eV, epsilon_1,1.10,eV,on-site d±,10.1038/s41535-025-00747-6,literature_pdfs/npj_2025_1T_TaS2_flatband_TB.pdf,verified
+1T-TaS2,1T,triangular_3orbital_D3d,Dalal_Ruhman_Venderbos_2025_preCDW,eV, t1_d0d0,-0.16,eV,NN intra-orbital,10.1038/s41535-025-00747-6,literature_pdfs/npj_2025_1T_TaS2_flatband_TB.pdf,verified
+1T-TaS2,1T,triangular_3orbital_D3d,Dalal_Ruhman_Venderbos_2025_preCDW,eV, t2_d±d±,-0.14,eV,NN intra-orbital,10.1038/s41535-025-00747-6,literature_pdfs/npj_2025_1T_TaS2_flatband_TB.pdf,verified
+1T-TaS2,1T,triangular_3orbital_D3d,Dalal_Ruhman_Venderbos_2025_preCDW,eV, t3_d0d±,0.26,eV,NN inter-orbital,10.1038/s41535-025-00747-6,literature_pdfs/npj_2025_1T_TaS2_flatband_TB.pdf,verified
+1T-TaS2,1T,triangular_3orbital_D3d,Dalal_Ruhman_Venderbos_2025_preCDW,eV, t4_d±d∓,0.42,eV,NN inter-orbital,10.1038/s41535-025-00747-6,literature_pdfs/npj_2025_1T_TaS2_flatband_TB.pdf,verified
+1T-TaS2,1T,triangular_3orbital_D3d,Dalal_Ruhman_Venderbos_2025_preCDW,eV, lambda_SOC,0.52,eV,SOC strength,10.1038/s41535-025-00747-6,literature_pdfs/npj_2025_1T_TaS2_flatband_TB.pdf,verified
+1T-TaS2,1T,triangular_3orbital_Smith1985,effective_Ta_5d,eV, t0,-0.1046,eV,pre-CDW triangular (Table S1 arXiv:1803.00999),10.48550/arXiv.1803.00999,literature_pdfs/arxiv_1803.00999_1T_TaS2_TB.pdf,verified_alt
+1T-TaS2,1T,triangular_3orbital_Smith1985,effective_Ta_5d,eV, t2_hop,-0.3701,eV,pre-CDW,10.48550/arXiv.1803.00999,literature_pdfs/arxiv_1803.00999_1T_TaS2_TB.pdf,verified_alt
+1T-TiSe2,1T,triangular_2band_Watanabe,eV, t_scale,0.5,eV,t_f energy unit ≈0.5 eV (text arXiv:1505.02207),10.48550/arXiv.1505.02207,literature_pdfs/arxiv_1505.02207_1T_TiSe2_TB.pdf,verified
+1T-TiSe2,1T,triangular_2band_Watanabe,dimensionless,tf_tc_tp_tc_muc,"1.0;0.2;0.15;6.0",,Se-p and Ti-d hoppings in units of t_f,10.48550/arXiv.1505.02207,literature_pdfs/arxiv_1505.02207_1T_TiSe2_TB.pdf,verified
+1T-TiSe2,1T,triangular_3orbital_minimal,eV, epsilon_d,0.329,eV,ARPES-fit minimal model,10.48550/arXiv.2308.15541,literature_pdfs/arxiv_2308.15541_TiSe2_3orbital.pdf,verified
+1T-TiSe2,1T,triangular_3orbital_minimal,eV, epsilon_p,-2.016,eV,,10.48550/arXiv.2308.15541,literature_pdfs/arxiv_2308.15541_TiSe2_3orbital.pdf,verified
+1T-TiSe2,1T,triangular_3orbital_minimal,eV, t_dd_1,-0.017,eV,,10.48550/arXiv.2308.15541,literature_pdfs/arxiv_2308.15541_TiSe2_3orbital.pdf,verified
+1T-TiSe2,1T,triangular_3orbital_minimal,eV, t_dd_2,0.092,eV,,10.48550/arXiv.2308.15541,literature_pdfs/arxiv_2308.15541_TiSe2_3orbital.pdf,verified
+1T-TiSe2,1T,triangular_3orbital_minimal,eV, t_pp_sigma,-0.429,eV,,10.48550/arXiv.2308.15541,literature_pdfs/arxiv_2308.15541_TiSe2_3orbital.pdf,verified
+1T-TiSe2,1T,triangular_3orbital_minimal,eV, t_pp_pi,0.243,eV,,10.48550/arXiv.2308.15541,literature_pdfs/arxiv_2308.15541_TiSe2_3orbital.pdf,verified
+1T-TiSe2,1T,triangular_3orbital_minimal,eV, t_dp,0.1,eV,free parameter in fit,10.48550/arXiv.2308.15541,literature_pdfs/arxiv_2308.15541_TiSe2_3orbital.pdf,verified
+2H-NbSe2,2H,triangular_1band_3NN,Colli_et_al_SI_2H,eV, t1,0.0056,eV,=(5.6 meV) NN hop; a=3.45 Å,10.48550/arXiv.1711.09269,literature_pdfs/arxiv_1711.09269_2H_NbSe2_TB.pdf,verified
+2H-NbSe2,2H,triangular_1band_3NN,Colli_et_al_SI_2H,eV, t2,0.0119,eV,11.9 meV 2NN,10.48550/arXiv.1711.09269,literature_pdfs/arxiv_1711.09269_2H_NbSe2_TB.pdf,verified
+2H-NbSe2,2H,triangular_1band_3NN,Colli_et_al_SI_2H,eV, t3,0.0025,eV,2.5 meV 3NN,10.48550/arXiv.1711.09269,literature_pdfs/arxiv_1711.09269_2H_NbSe2_TB.pdf,verified
+2H-NbSe2,2H,triangular_1band_3NN,Colli_et_al_SI_2H,eV, mu,-0.0094,eV,-9.4 meV chem potential,10.48550/arXiv.1711.09269,literature_pdfs/arxiv_1711.09269_2H_NbSe2_TB.pdf,verified
+2H-NbSe2,2H,triangular_1band_3NN,Colli_et_al_SI_2H,dimensionless, t2_over_t1,2.125,,Inosov FS ratios; NOT 0.37,10.48550/arXiv.1711.09269,literature_pdfs/arxiv_1711.09269_2H_NbSe2_TB.pdf,verified
+2H-NbSe2,2H,triangular_1band_6NN,monolayer_fit,eV, t1,-0.0175,eV,6-NN meV table Ref.[42] in arXiv:2609.06752; bulk 2H use Colli set,10.48550/arXiv.2609.06752,,verified_alt
+2H-TaS2,2H,triangular_2orbital,fwave_SC_model,t2 units,t1_over_t2,0.16,,FLEX simplified dispersion HKU; t2=-1 unit,10.1103/PhysRevB.68.104510,,verified
+2H-TaS2,2H,triangular_2orbital,fwave_SC_model,t2 units,t3_over_t2,-0.068,,,10.1103/PhysRevB.68.104510,literature_pdfs/HKU_extended_Hubbard_2H_TMD.pdf,verified
+2H-TaS2,2H,triangular_2orbital,Guinea_Uchoa_2014,dimensionless, t_dd_sigma_to_pi,50,,t_ddσ=50·t_ddπ in 2d orbital model,10.48550/arXiv.1406.6234,literature_pdfs/arxiv_1406.6234_2H_TaS2_SC.pdf,verified
+2H-TaS2,2H,triangular_2orbital,Guinea_Uchoa_2014,dimensionless, delta_pairing_over_tddsigma,0.05,,triplet f-wave pairing amplitude,10.48550/arXiv.1406.6234,literature_pdfs/arxiv_1406.6234_2H_TaS2_SC.pdf,verified
+phosphorene,black_P,anisotropic_4site,Rudenko_Katsnelson_GW,eV, t1,-1.220,eV,in-chain NN (dominant),10.1103/PhysRevB.89.201408,literature_pdfs/arxiv_1404.0618_phosphorene_TB.pdf,verified
+phosphorene,black_P,anisotropic_4site,Rudenko_Katsnelson_GW,eV, t2,3.665,eV,out-of-plane NN (positive),10.1103/PhysRevB.89.201408,literature_pdfs/arxiv_1404.0618_phosphorene_TB.pdf,verified
+phosphorene,black_P,anisotropic_4site,Rudenko_Katsnelson_GW,eV, t3,-0.205,eV,,10.1103/PhysRevB.89.201408,literature_pdfs/arxiv_1404.0618_phosphorene_TB.pdf,verified
+phosphorene,black_P,anisotropic_4site,Rudenko_Katsnelson_GW,eV, t4,-0.105,eV,,10.1103/PhysRevB.89.201408,literature_pdfs/arxiv_1404.0618_phosphorene_TB.pdf,verified
+phosphorene,black_P,anisotropic_4site,Rudenko_Katsnelson_GW,eV, t5,-0.055,eV,,10.1103/PhysRevB.89.201408,literature_pdfs/arxiv_1404.0618_phosphorene_TB.pdf,verified
+phosphorene,black_P,anisotropic_4site,Rudenko_Katsnelson_GW,dimensionless, |t2_over_t1|,3.004,,anisotropy key for criterion machine,10.1103/PhysRevB.89.201408,literature_pdfs/arxiv_1404.0618_phosphorene_TB.pdf,verified
+magic_angle_graphene,TBG,continuum_BM,moire_Bistritzer_MacDonald_2011,eV, w_interlayer,0.110,eV,110 meV AB bilayer fit,10.1073/pnas.1108174108,literature_pdfs/Bistritzer_MacDonald_2011_moire.pdf,verified
+magic_angle_graphene,TBG,continuum_BM,moire_Bistritzer_MacDonald_2011,dimensionless, alpha_magic,0.605,,w/(v*k_theta) at 1st magic angle,10.1073/pnas.1108174108,literature_pdfs/Bistritzer_MacDonald_2011_moire.pdf,verified
+magic_angle_graphene,TBG,continuum_BM,moire_Bistritzer_MacDonald_2011,deg, theta_m1,1.05,degrees,Dirac velocity→0,10.1073/pnas.1108174108,literature_pdfs/Bistritzer_MacDonald_2011_moire.pdf,verified
+magic_angle_graphene,TBG,continuum_BM,moire_Bistritzer_MacDonald_2011,eV, vF_times_hbar_K,19.81,eV,vF|K| in band plots (OSTI convention),10.1073/pnas.1108174108,literature_pdfs/Bistritzer_MacDonald_2011_moire.pdf,verified
+magic_angle_graphene,TBG,continuum_BM,moire_Bistritzer_MacDonald_2011,nm, lattice_a_graphene,0.246,nm,BM moire period,10.1073/pnas.1108174108,literature_pdfs/Bistritzer_MacDonald_2011_moire.pdf,verified
+Bi2Se3,bulk,TI_4band_kp,Zhang_fitted_2009,eV, M,0.28,eV,Dirac mass fit (ab initio fit),10.1126/science.1173299,,verified
+Bi2Se3,bulk,TI_4band_kp,Zhang_fitted_2009,eV, A1,2.2,eV·Ang,velocity param,10.1126/science.1173299,,verified
+Bi2Se3,bulk,TI_4band_kp,Zhang_fitted_2009,eV, A2,4.1,eV·Ang,,10.1126/science.1173299,,verified
+Bi2Se3,bulk,TI_4band_kp,Zhang_fitted_2009,eV, B1,10,eV·Ang^2,,10.1126/science.1173299,,verified
+Bi2Se3,bulk,TI_4band_kp,Zhang_fitted_2009,eV, B2,56.6,eV·Ang^2,,10.1126/science.1173299,,verified
+Bi2Te3,bulk,TI_4band_kp,Liu_Qi_Zhang_micro_2010,eV·Ang, A0,2.87,eV·Ang,Table IV arXiv:1005.1682,10.1103/PhysRevB.82.045122,literature_pdfs/arxiv_1005.1682_Bi2Se3_TI_model.pdf,verified
+Bi2Te3,bulk,TI_4band_kp,Liu_Qi_Zhang_micro_2010,eV, M0,-0.30,eV,,10.1103/PhysRevB.82.045122,literature_pdfs/arxiv_1005.1682_Bi2Se3_TI_model.pdf,verified
+Bi2Se3,bulk,TI_4band_kp,Liu_Qi_Zhang_micro_2010,eV·Ang, A0,3.33,eV·Ang,microscopic k·p Table IV,10.1103/PhysRevB.82.045122,literature_pdfs/arxiv_1005.1682_Bi2Se3_TI_model.pdf,verified
+Bi2Se3,bulk,TI_4band_kp,Liu_Qi_Zhang_micro_2010,eV, M0,-0.28,eV,,10.1103/PhysRevB.82.045122,literature_pdfs/arxiv_1005.1682_Bi2Se3_TI_model.pdf,verified
+Bi2Se3,bulk,TI_4band_kp,Liu_Qi_Zhang_micro_2010,eV·Ang^2, M2,44.5,eV·Ang^2,,10.1103/PhysRevB.82.045122,literature_pdfs/arxiv_1005.1682_Bi2Se3_TI_model.pdf,verified

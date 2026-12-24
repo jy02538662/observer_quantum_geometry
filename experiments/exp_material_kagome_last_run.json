@@ -1,0 +1,29 @@
+{
+  "1_kagome_spectrum": {
+    "谱范围": [
+      -2.0,
+      4.0
+    ],
+    "平带（E=−2t）简并数": 37,
+    "平带/原胞数（=L²）": 36,
+    "assert_flat_band": true,
+    "E=0 附近 van Hove 态数（|ε|<0.15）": 15,
+    "含义": "kagome 双发散：平带（E=−2t，δ 函数型态密度）+ van Hove（E=0，M 点鞍点）——两个填充点都会 χ 发散。"
+  },
+  "2_chi_scan": {
+    "χ_percell(μ→−2t 上方 0.05，平带填完)": 45.1708,
+    "χ_percell(μ=0，van Hove)": "发散",
+    "assert_flatband_divergence": true,
+    "assert_vanhove_divergence": true,
+    "含义": "平带填充与 van Hove 填充两处 χ 都飙 ⟹ U_c(MF)=2/χ→0 ⟹ 比值远超 1 ⟹ 两处填充都必序变——框架预言 kagome 在平带/van Hove 填充处序变。"
+  },
+  "3_triangular_contrast": {
+    "三角格 χ(μ=0)": Infinity,
+    "三角格 χ(μ→2t)（van Hove 附近）": 1.167,
+    "含义": "三角格 van Hove 也有对数发散（弱），对照 kagome 平带的幂律/硬发散——平带是最强的发散。"
+  },
+  "verdict": {
+    "框架预言（真预言检验）": "kagome 平带填充处 χ 发散 ⟹ U_c→0 ⟹ 比值远超 1 ⟹ 必序变（CDW/超导/磁性）——与 AV₃Sb₅ 族（CsV₃Sb₅ 等）在 van Hove/平带填充处的 CDW 电荷序实验事实同向。",
+    "下一步（真实数据）": "慢速拉 AV₃Sb₅ 的 CDW 温度/填充数据，对照框架判据（分档：平带填充必序变）。"
+  }
+}

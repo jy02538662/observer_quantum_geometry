@@ -1,0 +1,68 @@
+{
+  "library_criterion_run": [
+    {
+      "id": "1T-TaS2_preCDW",
+      "lattice": "triangular_multi_orbital_not_reduced",
+      "t_primary_eV": 0.16,
+      "t2/t1": 3.54,
+      "U_QQ(t)": 5.022,
+      "U_c(MF)(t)": 9.628,
+      "比值": 0.522
+    },
+    {
+      "id": "1T-TiSe2",
+      "lattice": "triangular_2band_or_3orbital",
+      "t_primary_eV": 0.5,
+      "t2/t1": 0.0,
+      "U_QQ(t)": 1.825,
+      "U_c(MF)(t)": 6.357,
+      "比值": 0.287
+    },
+    {
+      "id": "2H-NbSe2",
+      "lattice": "triangular_1band_3NN",
+      "t_primary_eV": 0.0056,
+      "t2/t1": 2.125,
+      "U_QQ(t)": 2.114,
+      "U_c(MF)(t)": 10.225,
+      "比值": 0.207
+    },
+    {
+      "id": "2H-TaS2",
+      "lattice": "triangular_2orbital_or_FLEX_ratio",
+      "t_primary_eV": null,
+      "t2/t1": 6.25,
+      "U_QQ(t)": 6.216,
+      "U_c(MF)(t)": 13.47,
+      "比值": 0.461
+    },
+    {
+      "id": "phosphorene",
+      "lattice": "anisotropic_square_4site",
+      "t1/t2_eV": [
+        -1.22,
+        3.665
+      ],
+      "比值": 0.189
+    },
+    {
+      "id": "magic_angle_TBG",
+      "lattice": "Bistritzer_MacDonald_continuum_not_TB",
+      "note": "非格点判据机（k·p/BM 连续模型），方向级对照"
+    },
+    {
+      "id": "Bi2Se3",
+      "lattice": "kp_4band_Zhang",
+      "note": "非格点判据机（k·p/BM 连续模型），方向级对照"
+    },
+    {
+      "id": "Bi2Te3",
+      "lattice": "kp_4band_Liu_micro",
+      "note": "非格点判据机（k·p/BM 连续模型），方向级对照"
+    }
+  ],
+  "verdict": {
+    "工具化整合": "TB 参数库 JSON → 判据机自动对接（三角格 t′/t、各向异性 t₂/t₁）——「材料 → 参数 → 比值分档」机器表成型；k·p/BM 标注方向级",
+    "注意": "比值与能量标度无关（t 单位）；U_QQ/U_c 的 eV 值 = t 单位值 × t_primary"
+  }
+}

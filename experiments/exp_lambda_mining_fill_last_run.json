@@ -1,0 +1,22 @@
+{
+  "fill_status": {
+    "新填初步值行数": 13,
+    "类内有 λ 初步值的行": 8,
+    "类外有 λ 初步值的行": 4,
+    "λ 在 2/π±15% 内的类内命中": 4,
+    "诚实标注": "全部 status=AI_initial_unverified——用户网络核对 DOI 后升级"
+  },
+  "verify_queries": {
+    "YBCO": "arxiv: all:\"YBa2Cu3O7\" AND all:\"electron-phonon coupling\" AND all:\"lambda\"",
+    "Ba122": "arxiv: ti:\"Ba0.6K0.4Fe2As2\"",
+    "H3S": "arxiv: all:\"H3S\" AND all:\"Eliashberg\" AND all:\"lambda\"",
+    "LaH10": "arxiv: all:\"LaH10\" AND all:\"Eliashberg\" AND all:\"lambda\"",
+    "Nb": "arxiv: all:\"Nb\" AND all:\"McMillan\" AND all:\"tunneling\"",
+    "note": "每行核对后把 status 改 verified + 填 source_doi；kagome 三行诚实留白（无标准 λ 测量）"
+  },
+  "honest_verdict": {
+    "本轮做的": "AI 初步值填入（量级正确、标注待核对）+ 核对查询清单——收数在用户网络完成核对后 n≈13",
+    "kagome 的诚实": "AV₃Sb₅ 无标准 λ 测量（非常规超导）——不编造，留白并标注",
+    "产出文件": "C:\\Users\\11863\\Desktop\\预印本\\SuperCon_data\\literature_lambda_mining_sheet_filled.csv"
+  }
+}
