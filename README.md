@@ -1906,3 +1906,17 @@ rigorous 脚本：`exp_step3_state_rho_rigorous`、`exp_step4_point_rigorous`、
 
 - 实验脚本总数 729 个（各批次脚本清单见对应章节；最新两批 = 12-22 动力学整轮 + 12-22/24 超导判据机线，见上）。
 - 12-23/24 超导线全部收口（25 刀），预印本 1.37 v1.3 完整版待发布。
+
+## 状态（2026-12-26）
+
+- 实验脚本累计 ~750 个。
+- **12-25 新增**：强作用力四件（exp_strong_beta_unique / exp_strong_coupling_adjudication / exp_strong_confinement / exp_strong_hadron_structure）+ 超导矿脉 A–K（exp_veinA~exp_veinK 系列）+ 判据机 P0–P4（exp_sc25_stoner_gap / exp_sc25_prior_prediction / exp_sc25_L_scans / exp_sc25_borrow_window / exp_sc25_U_phi_pin / exp_sc25_nodal_diii_vortex 等）。
+- **12-26 新增（本轮会话）**：
+  - **墙 5 工具（双圈/β 对接）**：exp_two_loop_setting_sun（双圈试探，错版留教训）/ exp_loop_caliber_pin（口径钉死四件：传播子/维度/角向/截断）/ exp_two_loop_correct（两圈落日图 = Λ² = N⁴，三步解析+数值）
+  - **墙 5a/5b**：exp_overgap_3D（3D 出口方向，χ 正则化 4800 倍）/ exp_kagome_overgap_selfconsistent（完整 kagome 自洽间隙，3D 只降 12%）/ exp_mott_direction（E/m=2φ² + Mott 方向本质）
+  - **墙 1/2（A 唯一性）**：exp_algebraA_reality（实在性概念论证+数值坐实）/ exp_algebraA_reality_formal（Tomita–Takesaki 形式推演五环）/ exp_anomaly_cancellation（反常消除 6 恒等式=0，sympy 精确）
+  - **主线 3**：exp_cost_equals_capacity（代价=容量融合规则 d(1/2)²−d(0)=φ²−1=φ）
+  - **焊接**：exp_weld_exchange_superflow（超流=交换对称态相位流动，破坏对称 J_s 变负失稳）
+  - **Tc 换算（强耦合卡点破）**：exp_tc_frequency_skeleton（Tc=频率骨架）/ exp_tc_gap_discrete（Δ(λ_d) 线性）/ exp_tc_L_scan（L=8/12/16 稳定）/ exp_tc_lambda_caliber（Λ=m²J 候选）/ exp_tc_material_check（材料对照排序）/ exp_tc_dwave_gap（s/d 波对照）/ exp_tc_dwave_doped（路 A：掺杂费米面 d 波 + 双能标）/ exp_tc_analytic_gap（Δ 解析形式 cλ/2−1/(2cλ)，sympy 精确）
+
+对应 vault 笔记：[[墙5收口：动力学多体侧（2026-12-26）]] / [[A唯一性推导尝试：公设到Connes公理到分类定理]] §八 / [[超导推进（2026-12-25）：路线修正与当日执行记录]] §四 4.6 / [[框架版λ_d到Tc换算（2026-12-26）：强耦合卡点破]] / [[理论整体评估与推进计划（2026-12）]]。

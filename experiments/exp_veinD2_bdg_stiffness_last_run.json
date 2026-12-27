@@ -1,0 +1,37 @@
+{
+  "1_bdg_stiffness": {
+    "Delta_pair=0.0t": {
+      "rho_s(0)(t)": -2.94178,
+      "rho_s(0)(K)": -13655.8
+    },
+    "Delta_pair=0.02t": {
+      "rho_s(0)(t)": -2.89094,
+      "rho_s(0)(K)": -13419.7,
+      "min|E|": 0.00165
+    },
+    "Delta_pair=0.05t": {
+      "rho_s(0)(t)": -2.83581,
+      "rho_s(0)(K)": -13163.8,
+      "min|E|": 0.00264
+    },
+    "Delta_pair=0.1t": {
+      "rho_s(0)(t)": -2.79992,
+      "rho_s(0)(K)": -12997.2,
+      "min|E|": 0.0174
+    },
+    "正常态 Drude 权重 rho_normal(t)": -2.94178,
+    "对照 矿脉 D 的 J_s（未减 paramagnetic，高估源）": "0.88t 量级",
+    "读法": "rho_s(0) 与正常态 Drude 同量级（配对只是把 paramagnetic 项杀掉）；若 rho_s(0) ~ 0.1t 量级 => 刚度 ~ 数百 K，不是 1-4K 的瓶颈"
+  },
+  "2_Tc": {
+    "T_MF = 1.13 J_bond e^(-1/lambda_d)（K）": 1.74,
+    "rho_s(0)（t，Delta_pair=0.05）": -2.83581,
+    "T_BKT（K，rho_s(T)=2T/pi 数值解）": 0.0,
+    "实验": "1-4 K",
+    "读法": "T_BKT 与 T_MF 差多少 = 刚度涨落压制有多强；若 T_BKT ~ T_MF => 刚度不是瓶颈、胶才是"
+  },
+  "verdict": {
+    "矿脉 D-2 状态": "BdG 配对态超流刚度已算（p+ip，重构带 H0）——rho_s(0) 与 T_BKT 数在手；核心问题：瓶颈在胶（lambda_d，L 标度 -> 0）还是刚度（rho_s 小）——看数字说话",
+    "诚实边界": "p+ip 是配对对称性的一个候选（未论证唯一）；L=6；Delta(T) 用 BCS 插值；mu=0 固定"
+  }
+}

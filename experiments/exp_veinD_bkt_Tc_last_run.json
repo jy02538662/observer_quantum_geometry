@@ -1,0 +1,193 @@
+{
+  "omega_c=0.1t": {
+    "Delta=0.0": {
+      "n_s": 0.4167,
+      "J_s(t)": 0.8759,
+      "Tc=(pi/2)J_s(K)": 6386.5,
+      "chi_vQ": 0.0089,
+      "lambda_d": 0.134
+    },
+    "Delta=0.2": {
+      "n_s": 0.4167,
+      "J_s(t)": 0.8798,
+      "Tc=(pi/2)J_s(K)": 6415.0,
+      "chi_vQ": 0.0114,
+      "lambda_d": 0.172
+    },
+    "Delta=0.4": {
+      "n_s": 0.4167,
+      "J_s(t)": 0.8837,
+      "Tc=(pi/2)J_s(K)": 6444.0,
+      "chi_vQ": 0.0112,
+      "lambda_d": 0.169
+    },
+    "Delta=0.6": {
+      "n_s": 0.3333,
+      "J_s(t)": 0.678,
+      "Tc=(pi/2)J_s(K)": 4943.8,
+      "chi_vQ": 0.011,
+      "lambda_d": 0.166
+    },
+    "Delta=0.8": {
+      "n_s": 0.25,
+      "J_s(t)": 0.5088,
+      "Tc=(pi/2)J_s(K)": 3710.2,
+      "chi_vQ": 0.0108,
+      "lambda_d": 0.163
+    },
+    "Delta=1.0": {
+      "n_s": 0.1944,
+      "J_s(t)": 0.4332,
+      "Tc=(pi/2)J_s(K)": 3159.1,
+      "chi_vQ": 0.0105,
+      "lambda_d": 0.159
+    },
+    "Delta=1.5": {
+      "n_s": 0.1111,
+      "J_s(t)": 0.252,
+      "Tc=(pi/2)J_s(K)": 1837.2,
+      "chi_vQ": 0.0099,
+      "lambda_d": 0.15
+    },
+    "Delta=2.0": {
+      "n_s": 0.0556,
+      "J_s(t)": 0.1445,
+      "Tc=(pi/2)J_s(K)": 1053.6,
+      "chi_vQ": 0.0093,
+      "lambda_d": 0.14
+    }
+  },
+  "omega_c=0.3t": {
+    "Delta=0.0": {
+      "n_s": 0.4167,
+      "J_s(t)": 0.8759,
+      "Tc=(pi/2)J_s(K)": 6386.5,
+      "chi_vQ": 0.0089,
+      "lambda_d": 0.134
+    },
+    "Delta=0.2": {
+      "n_s": 0.4167,
+      "J_s(t)": 0.8798,
+      "Tc=(pi/2)J_s(K)": 6415.0,
+      "chi_vQ": 0.0114,
+      "lambda_d": 0.172
+    },
+    "Delta=0.4": {
+      "n_s": 0.4167,
+      "J_s(t)": 0.8837,
+      "Tc=(pi/2)J_s(K)": 6444.0,
+      "chi_vQ": 0.0112,
+      "lambda_d": 0.169
+    },
+    "Delta=0.6": {
+      "n_s": 0.4167,
+      "J_s(t)": 0.8877,
+      "Tc=(pi/2)J_s(K)": 6473.0,
+      "chi_vQ": 0.011,
+      "lambda_d": 0.166
+    },
+    "Delta=0.8": {
+      "n_s": 0.4167,
+      "J_s(t)": 0.8917,
+      "Tc=(pi/2)J_s(K)": 6502.0,
+      "chi_vQ": 0.0108,
+      "lambda_d": 0.163
+    },
+    "Delta=1.0": {
+      "n_s": 0.4167,
+      "J_s(t)": 0.8956,
+      "Tc=(pi/2)J_s(K)": 6530.5,
+      "chi_vQ": 0.0105,
+      "lambda_d": 0.159
+    },
+    "Delta=1.5": {
+      "n_s": 0.3889,
+      "J_s(t)": 0.8402,
+      "Tc=(pi/2)J_s(K)": 6126.6,
+      "chi_vQ": 0.0099,
+      "lambda_d": 0.15
+    },
+    "Delta=2.0": {
+      "n_s": 0.3056,
+      "J_s(t)": 0.6245,
+      "Tc=(pi/2)J_s(K)": 4553.5,
+      "chi_vQ": 0.0093,
+      "lambda_d": 0.14
+    }
+  },
+  "1_anchor": {
+    "U_QQ": 3.1204,
+    "对照（矿脉 A）": "lambda_d 在深重构态翻正（x<1），site 通道 x=2 恒等",
+    "实验": "AV3Sb5 SC 1-4K / CDW 75-105K（Cs 94K）"
+  },
+  "2_BCS_route_corrected": {
+    "Delta=0.0": {
+      "chi_vQ": 0.0089,
+      "J_bond=U_QQ^2 chi_vQ(t)": 0.0867,
+      "lambda_d": 0.134,
+      "Tc_BCS(omega=J_bond)(K)": 0.26,
+      "Tc_BCS(omega=0.3t)(K)": 0.89
+    },
+    "Delta=0.2": {
+      "chi_vQ": 0.0114,
+      "J_bond=U_QQ^2 chi_vQ(t)": 0.1109,
+      "lambda_d": 0.172,
+      "Tc_BCS(omega=J_bond)(K)": 1.76,
+      "Tc_BCS(omega=0.3t)(K)": 4.76
+    },
+    "Delta=0.4": {
+      "chi_vQ": 0.0112,
+      "J_bond=U_QQ^2 chi_vQ(t)": 0.109,
+      "lambda_d": 0.169,
+      "Tc_BCS(omega=J_bond)(K)": 1.56,
+      "Tc_BCS(omega=0.3t)(K)": 4.3
+    },
+    "Delta=0.6": {
+      "chi_vQ": 0.011,
+      "J_bond=U_QQ^2 chi_vQ(t)": 0.107,
+      "lambda_d": 0.166,
+      "Tc_BCS(omega=J_bond)(K)": 1.37,
+      "Tc_BCS(omega=0.3t)(K)": 3.83
+    },
+    "Delta=0.8": {
+      "chi_vQ": 0.0108,
+      "J_bond=U_QQ^2 chi_vQ(t)": 0.1049,
+      "lambda_d": 0.163,
+      "Tc_BCS(omega=J_bond)(K)": 1.18,
+      "Tc_BCS(omega=0.3t)(K)": 3.38
+    },
+    "Delta=1.0": {
+      "chi_vQ": 0.0105,
+      "J_bond=U_QQ^2 chi_vQ(t)": 0.1026,
+      "lambda_d": 0.159,
+      "Tc_BCS(omega=J_bond)(K)": 1.01,
+      "Tc_BCS(omega=0.3t)(K)": 2.94
+    },
+    "Delta=1.5": {
+      "chi_vQ": 0.0099,
+      "J_bond=U_QQ^2 chi_vQ(t)": 0.0968,
+      "lambda_d": 0.15,
+      "Tc_BCS(omega=J_bond)(K)": 0.64,
+      "Tc_BCS(omega=0.3t)(K)": 1.99
+    },
+    "Delta=2.0": {
+      "chi_vQ": 0.0093,
+      "J_bond=U_QQ^2 chi_vQ(t)": 0.0908,
+      "lambda_d": 0.14,
+      "Tc_BCS(omega=J_bond)(K)": 0.38,
+      "Tc_BCS(omega=0.3t)(K)": 1.26
+    },
+    "对照实验": "1-4 K（AV3Sb5）",
+    "读法": "键通道 lambda_d=0.13-0.17 是弱耦合（BCS 有效域），omega=J_bond 全框架派生——Tc 落 0.3-1.4K，与观测 1-4K 同量级（差 1-10 倍内）；omega=0.3t 上界口径给 0.9-4.4K。矿脉 A 用 2Delta_gap 做截止是口径错（CDW 能隙非配对胶标度），此处修正。"
+  },
+  "verdict": {
+    "矿脉 D 状态": "① BKT 刚度路（MF）：J_s(Delta) 全程 0.14-0.9t => Tc=(pi/2)J_s ~ 1000-6500K——高估 3 个量级（T=0 正常态 Drude 权重不是配对态刚度，MF 上界），此路在 MF 层判负；② 修正 BCS 路：键通道 lambda_d=0.13-0.17（弱耦合，BCS 有效域）+ omega=J_bond=U_QQ^2 chi_vQ（全框架派生）=> L=6 给 Tc ~ 0.3-1.8K（Delta=0.2 峰值 1.76K 与观测 1-4K 同量级）——但 L 标度核查（L=6/8/10）判为有限尺寸伪影：lambda_d 0.134->0.059->0.032 单调降、chi_vQ~1/L 稀释，热力学极限 lambda_d->0、Tc->0",
+    "L 标度核查（第 5 款纪律）": {
+      "L=6": "lambda_d=0.1337, Tc=0.26K",
+      "L=8": "lambda_d=0.0592, Tc~0",
+      "L=10": "lambda_d=0.0316, Tc~0"
+    },
+    "诚实边界": "omega 口径双候选（J_bond / 0.3t）；键通道 vs 自旋通道的通道依赖未解（自旋通道 vH 处 lambda_d=-6.75 排斥）；t=0.4eV 文献口径；今晚第二个被 L 标度杀掉的漂亮单点（第一个 = 矿脉 C 的 0.01855）",
+    "三档": "J_s/n_s/chi_vQ 曲线 = 结构层【坐实】；Tc 数值 =【判负】（BKT-MF 高估 3 量级；键通道 BCS 是有限尺寸伪影）；Tc 换算步 =【未收敛，路线已排除两条】"
+  }
+}
