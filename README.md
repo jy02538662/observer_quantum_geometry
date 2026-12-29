@@ -1920,3 +1920,95 @@ rigorous 脚本：`exp_step3_state_rho_rigorous`、`exp_step4_point_rigorous`、
   - **Tc 换算（强耦合卡点破）**：exp_tc_frequency_skeleton（Tc=频率骨架）/ exp_tc_gap_discrete（Δ(λ_d) 线性）/ exp_tc_L_scan（L=8/12/16 稳定）/ exp_tc_lambda_caliber（Λ=m²J 候选）/ exp_tc_material_check（材料对照排序）/ exp_tc_dwave_gap（s/d 波对照）/ exp_tc_dwave_doped（路 A：掺杂费米面 d 波 + 双能标）/ exp_tc_analytic_gap（Δ 解析形式 cλ/2−1/(2cλ)，sympy 精确）
 
 对应 vault 笔记：[[墙5收口：动力学多体侧（2026-12-26）]] / [[A唯一性推导尝试：公设到Connes公理到分类定理]] §八 / [[超导推进（2026-12-25）：路线修正与当日执行记录]] §四 4.6 / [[框架版λ_d到Tc换算（2026-12-26）：强耦合卡点破]] / [[理论整体评估与推进计划（2026-12）]]。
+
+---
+
+# 补录：历史未登记脚本（2026-12-29 批量补录，265 个）
+
+> 以下各批次是历次会话生成、但此前未进 README 的脚本。按时间/主题分组，每脚本一行简注（docstring 提炼）。**注**：`exp_av3sb5_family` / `exp_kagome_family` / `exp_lambda_mining_fill` / `verify_DIII_valley_parity` / `verify_fusion_diii_*` 5 个文件无独立 docstring（数据/复用脚本），见各批注。
+
+## 补录 A：味结构·模流相位一试 + 翻转轮（2026-12-28/29，29 脚本，预印本 1.39-1/2）
+
+对应 vault [[味结构·模流相位一试：t_p复相位=S₃回路相位的投影（2026-12-28）]]。主结论：相位侧 G1 从墙变候选-推导链——δ_CKM=4γ₃=2ln(m_t/m_b) mod 2π=66.62° 前向靶；PMNS δ=3λ_mod=197.1°；8 条定理级结构命题。
+
+- 12-28 二十轮（结构命题 + 数值候选 + 收口复核）：`exp_flavor_modular_phase`（主脚本：树无相位/回路有相位、S₃ Cayley 图回路不变量 3λ_mod=197.1°、两侧分配）/ `exp_flavor_ckm_relative_loop`（第二轮：先验候选族 A–H 全表，E=λ_mod mod 2π/3=65.7° 三版本命中，相对回路判负）/ `exp_flavor_amplitude_root`（第三轮：王超五洞见验算，模流复时间实部相位+虚部幅度）/ `exp_flavor_amplitude_bridge`（第四轮：虚部幅度→|t_p| 桥，微扰核=模流虚部权重 Jacobian 恒等）/ `exp_flavor_flood_gap`（泄洪因子×谱形状因子恒等式）/ `exp_flavor_lambdamix`（第六轮：λ_mix=3/2 正反合）/ `exp_flavor_winding_time`（第七轮：λ_mix=圈数=有向循环时间）/ `exp_flavor_experiment_test`（第八轮：预言 vs 实验 + 两 t_p 身份）/ `exp_flavor_theta23_dilution`（第九轮：θ₂₃=e^{−3/2}/λ_mod 命中 0.0002σ）/ `exp_flavor_theta13_square`（第十轮：θ₁₃=e^{−9/4}/λ_mod²）/ `exp_flavor_pmns_test`（第十一轮：PMNS 侧 2/4 通，轻子无色结构不同）/ `exp_flavor_phi_family`（第十二轮：PMNS φ 家族扫描，基线不对称卡点）/ `exp_flavor_reverse_winding`（λ_mod=3/2+π+ln2 绕数分解 + 稀释由代 3 触发）/ `exp_flavor_pmns_prior`（第十三轮：PMNS 先验检验三角度全失效，规则钉死夸克侧）/ `exp_flavor_jarlskog`（第十五轮：Jarlskog 组合约束 0.71σ 弱命中）/ `exp_flavor_tp_bridge`（谱基↔代基 t_p 块投影桥判负，真桥=隧穿层投影）/ `exp_flavor_wuzhiwu_E`（第十六轮：无之无 E 切割=Jones 投影）/ `exp_flavor_spectral_tower_basis`（第十七轮：隧穿层=ρ^n 谱层，定义级恒等）/ `exp_flavor_layer_matrix`（第十八轮：ρ^n 层间矩阵元 σ_t^{(n)}=(λ_i/λ_j)^{nz} + 47 循环性不可判定）/ `exp_flavor_fusion_tower`（第十九轮：S₃ 融合双重修正，DD 侧归位）/ `exp_flavor_final_review`（第二十轮：总收口复核，自由度记账 4−4=0）；
+- 12-29 翻转轮（燃料 1-9）：`exp_flavor_ckm_updown`（燃料 1：CKM 上下相对判负，J=0 到 1e-22）/ `exp_flavor_caliber2`（燃料 2：2 倍口径代数核对，谱匹配=Stoner 家族）/ `exp_flavor_F_fingerprint`（燃料 5：F=3.477 PSLQ 无整数关系，封存）/ `exp_flavor_continuous_phase`（燃料 6：翻转，连续侧周期候选 2π/λ_mod=67.47°）/ `exp_flavor_flip_openings`（燃料 7：三口子——Connes 余圈 2(γ₃−γ₂)=63.78° + 唯一性链条）/ `exp_flavor_cycle_phase`（燃料 8：4γ₃=2ln(m_t/m_b) mod 2π=66.62° 前向靶，三版全 1σ）/ `exp_flavor_close_identifications`（燃料 8 路 A：识别步 ① 时间↔角度、③ 转置 s²=e 和乐闭合）/ `exp_flavor_opposition_unity`（燃料 9：识别步 ② 观察者层=3=对立统一闭合）。
+
+## 补录 B：阶段一收尾 + 强作用力线（2026-12-25/26/28，5 脚本，预印本 1.38-1 / 1.39-3）
+
+- `exp_16x_log_audit`（阶段一第 1 件：16× 对数逐行审计，四行算术复现 + 2⁴ 三线索裁决 + 消解 ⟹ 890 GeV）；
+- 强作用力线 A–D：`exp_strong_confinement`（A：禁闭从论证升推导，外流单态唯一性=群论一步）/ `exp_strong_coupling_adjudication`（B：g² 两条口径裁决，参数 3→1）/ `exp_strong_beta_unique`（C：框架独有 β 修正三层定位——N 流 β_N=−2 精确幂律 + 有限 N 修正 c→1.51）/ `exp_strong_hadron_structure`（D：GMOR 结构比例 + GMO 表示论 + 红线清单）。
+
+## 补录 C：框架版 λ_d→Tc（2026-12-26，8 脚本，预印本 1.38-4）
+
+Tc 数值层从四条判负到框架版换算链（Tc/Δ_max=0.238 vs 0.29，差 17%）：`exp_tc_frequency_skeleton`（Tc=频率=Λ/λ_pair，KMS）/ `exp_tc_gap_discrete`（Δ(λ_d) 离散谱自洽，强耦合线性不饱和）/ `exp_tc_L_scan`（L=8/12/16 热力学稳定）/ `exp_tc_lambda_caliber`（Λ=m²J 候选，Λ/t=0.12）/ `exp_tc_material_check`（材料对照排序：铜氧化物 ✓/AV₃Sb₅ ✓/氢化物 N/A）/ `exp_tc_dwave_gap`（s/d 波口径）/ `exp_tc_dwave_doped`（路 A：掺杂费米面 d 波 + 双能标发现）/ `exp_tc_analytic_gap`（Δ=cλ/2−1/(2cλ) Dirac 态密度 BCS 解析解，sympy）。
+
+## 补录 D：超导矿脉线（2026-12-25/26，22 脚本）
+
+对应 [[超导矿脉推进（2026-12-25晚）]] + [[超导矿脉K推进（2026-12-26）]]。矿脉 K 关键点：过度间隙化根子在理想 van Hove 模型本身（M 型图案），不在掺杂。
+
+- 判据机 P0–P4：`exp_sc25_stoner_gap`（P0：U_c(MF) 符号方向钉死，Fierz 顶点+间隙方程）/ `exp_sc25_prior_prediction`（P2：先验预言协议落地）/ `exp_sc25_L_scans`（P3：单 L 峰值排查 + U_QQ 热力学趋势）/ `exp_sc25_borrow_window`（P4：借力窗口定量）/ `exp_sc25_tc_table`（McMillan 10 锚点 Tc 量级 + kagome λ_d 符号翻转）/ `exp_sc25_cuprate_doping`（P0 选题 1：铜氧化物最优掺杂交叉点检验，负结果入账）/ `exp_sc25_U_phi_pin`（主线 A：钉 U=φ O(1) 系数，精确计数+交叉检验）/ `exp_sc25_nodal_diii_vortex`（主线 B：节点 DIII 下涡旋芯 Majorana 计数仍成立）/ `exp_sc25_kagome_reconstructed`（矿脉 A：kagome 重构态 λ_d）；
+- 矿脉 B–K2：`exp_veinB_mott_Uphi`（U=φ → Mott 相图/Yukawa 跑动）/ `exp_veinC_breakT_phase`（破 T' 扇区 U_eff 相图扫描）/ `exp_veinD_bkt_Tc`（BKT 刚度路试推 Tc，AV₃Sb₅ 重构态）/ `exp_veinD2_bdg_stiffness`（BdG 配对态超流刚度）/ `exp_veinE_cdw_phase_stiffness`（CDW 相位刚度=超流刚度）/ `exp_veinF_two_temperatures`（T_SC=T_CDW²/T_MF 两温度推导）/ `exp_veinG_square_mechanism`（正确序参量重写 GL，平方机制）/ `exp_veinG2_band_decomposition`（按能带分解刚度：平带包袱 vs 分散带）/ `exp_veinH_cdw_MF_temperature`（键通道 CDW 的 T_MF，涨落修正第一步）/ `exp_veinI_TMF_vs_U`（过临界耦合有限 T_MF，第 2 步）/ `exp_veinJ_mu_scan`（部分隙化 μ 扫描，双 L 核查）/ `exp_veinK_Mpattern_partial_gap`（M 型图案部分隙化：根子在理想 van Hove 模型）/ `exp_veinK2_pocket_characterization`（残留口袋态 + 3-Q 图案重跑）。
+
+## 补录 E：超导判据机材料对接补录（2026-12-22/24 续，~25 脚本，预印本 1.37）
+
+- 材料七刀 + 扩展：`exp_material_graphene`（石墨烯蜂窝格点）/ `exp_material_variants`（MgB₂ 代理 + 应变石墨烯）/ `exp_material_kagome`（kagome 天然平带）/ `exp_material_silicene`（硅烯/锗烯 SOC 交错质量 + 硼烯）/ `exp_material_lieb`（Lieb 平带在 E=0）/ `exp_material_square`（平直方格 vs π 磁通比值）/ `exp_material_ordering`（序变温度量级 vs T_CDW/T_N）/ `exp_material_triangular_cd`（三角 CDW 族 + 次近邻 + 磷烯 + Bi₂Se₃）/ `exp_material_multiorbital_tas2`（1T-TaS₂ 三轨道 Dalal 2025）/ `exp_material_chi_Q`（2H-NbSe₂ 3×3 嵌套 χ(Q) 通道）/ `exp_material_sod_cdw`（SoD 畸变模型：畸变⟹平带下半段）/ `exp_material_library`（TB 参数库↔判据机自动对接工具化）；
+- 数据库：`exp_supercon_stats`（SuperCon 分族 Tc 画像）/ `exp_av3sb5_family`（AV₃Sb₅ 双峰，无 docstring 数据脚本）/ `exp_kagome_family`（kagome 扩充，无 docstring 数据脚本）；
+- 两通道/吸引侧/破简并：`exp_two_channel_criterion`（排斥-吸引同源：同一 D 两通道）/ `exp_attraction_endogenous`（吸引侧 U 内生，1.30 手放 U 用 U_QQ 替代）/ `exp_attraction_formal`（三条恒等显式验证，严格化）/ `exp_audit_pairing_fierz` + `exp_audit_pairing_fierz_L4`（配对通道 U 审计：Fierz 顶点正定无吸引，十五刀构造作废）/ `exp_pairing_U_endogenous`（配对 U 独立内生可选任务）/ `exp_doping_channel_winner` + `exp_doping_channel_winner_L`（十四刀破简并判据，CDW vs 配对通道）/ `exp_doping_crossover`（破简并交叉点 η→0 外推 μ_c≈0.29t）/ `exp_cdw_phase_exact`（墙 5a CDW 相图精确对角化 vs MF）/ `exp_mott_direction`（卡点 2：Mott 方向天然成立吗）/ `exp_weld_exchange_superflow`（焊接：交换不动点↔参照系等效=超流）。
+
+## 补录 F：墙 5 双圈 + 墙 1/2 A 唯一性（2026-12-26，9 脚本，预印本 1.38-2/3/5）
+
+- `exp_two_loop_setting_sun`（双圈落日图第一步：双圈/β 对接）/ `exp_loop_caliber_pin`（口径钉死四件：传播子/维度/角向/截断）/ `exp_two_loop_correct`（两圈落日图正确计算=Λ²=N⁴，三步解析）/ `exp_overgap_3D`（墙 5a 留口：过度间隙化 3D 出口）/ `exp_kagome_overgap_selfconsistent`（kagome 完整自洽 CDW 间隙 v2）/ `exp_algebraA_reality`（墙 1：实在性⟸无外部观察者）/ `exp_algebraA_reality_formal`（墙 1 形式推演五环：Tomita-Takesaki）/ `exp_anomaly_cancellation`（墙 2：反常消除 6 恒等式=0 显式坐实）/ `exp_cost_equals_capacity`（主线 3：代价=容量融合规则 d(1/2)²−d(0)=φ²−1=φ 代数推导）。
+
+## 补录 G：五环（2026-12-18/19，6 脚本）
+
+- `exp_fiverings_ring2_takesaki`（环二：E 由 ρ 生成，Takesaki 条件）/ `exp_fiverings_gap1_quantization_uniqueness`（缺口一严格化：切割唯一性=量子化定理 Chebyshev 零点，严格引理）/ `exp_fiverings_gap2_spectral_sum_identity`（第 2 步：Σ1/λ_k²=(N/2)(N/2+1) 严格证明 + 奇偶依赖）/ `exp_fiverings_gap3_beta_correction`（第 3 步：框架独有 β 修正=离散谱和 vs arcsine 连续积分）/ `exp_fiverings_gap4_construction`（缺口四：谱→P_k→E_ij→D=M_N 显式构造）/ `exp_fiverings_ring5_distinction`（环五：单块 vs 直和，先坐实第一稿的洞再验修正）。
+
+## 补录 H：内省方案 + 付费桥 2 基变换（2026-12-19/20，~22 脚本）
+
+- 内省十四脚本：`exp_introspection_trace_unique`（迹态唯一性验证：无之无偏好不是给族、是唯一确定塔）/ `exp_introspection_schwarzschild`（球对称真空 ⟹ 史瓦西，解→方程 gap 缩小到 M 标定）/ `exp_introspection_total_mass`（总质量=缺陷总拓扑荷自洽方程）/ `exp_introspection_mass_dimensionless`（单一质量无量纲值自洽方程）/ `exp_introspection_angular_coupling`（无之无偏好⟹总角动量=0）/ `exp_introspection_kerr_angular`（Kerr：总角动量=缺陷数×单一自旋）/ `exp_introspection_kerr_discrimination`（Kerr 判别力：两可观测量命中 π/5）/ `exp_introspection_cutoff_unique`（截断函数 f 唯一性⟹硬截断）/ `exp_introspection_modular_coupling`（无之无偏好→观察者-系统耦合内生，模流验证）/ `exp_introspection_modular_radial`（模流=径向耦合识别验证）/ `exp_introspection_n_radial_gradient`（∂_λ n=(1/λ)[log ρ,n] 最后一环）/ `exp_introspection_bridge2_full`（付费桥 2 最后一刀：径向×角向=完整 S² 场）/ `exp_introspection_bridge2_same_SU2`（断裂 SU(2)=动量 SU(2) 剩余卡点）/ `exp_introspection_R2_correction` + `exp_introspection_R2_observability`（桥 C 引力侧 R² 项 1/24 强度与可观测性）；
+- 基变换/点：`exp_bridge2_basis_transform`（动量→实空间基变换显式形式）/ `exp_bridge2_total_mass_equation`（总质量自洽方程，识别升推导）/ `exp_spectral_to_metric`（谱距离→3 维度规组装）/ `exp_R_spectrum_to_point`（R 谱→点第一步最小形式化）/ `exp_jones_projection_point`（思路 A 第一台阶：Jones 投影=点，从 E 涌现）/ `exp_jones_U_multibody`（第二台阶：Hubbard U 从哪来）/ `exp_jones_U_momentum_wall`（第三台阶：U 能否从涌现谷拼出）/ `exp_jones_index_nonintegrable`（E 的欠缺度能否是非可积比值）。
+
+## 补录 I：动力学缺口 U 涌现链（2026-12-22，10 脚本，预印本 1.36 补录）
+
+- `exp_bridge2_dynamics_recheck`（付费桥 2 破解×动力学缺口复查）/ `exp_bridge2_siteU_fierz`（site-U Fierz 结构：Hubbard U 已在 dimer 基）/ `exp_bridge2_d0_candidates`（d→0 两候选：低能投影/经典极限）/ `exp_bridge2_coarse_broad`（看得粗才能广数学判定）/ `exp_bridge2_beta_exact`（dimer 单圈顶点修正精确 β 系数）/ `exp_bridge2_U_running` + `exp_bridge2_U_running_v2`（键序通道 U 跑动：壳求和 b(Λ)+有限 N 标度 K(N)）/ `exp_bridge2_dynamics_status`（动力学收口三件套：U_QQ 完整通道）/ `exp_bridge2_mu_directions`（μ 来源三方向收口）/ `exp_bridge2_final_checks`（收尾：热力学趋势 L=8/12/16 + 失稳图案）。
+
+## 补录 J：缺口 11/15/3（2026-10-02，11 脚本）
+
+- 缺口 11：`exp_gap11_distinction_discretization`（区分=离散化三步链条）/ `exp_gap11_N128_convention`（共享小约定、不共享模式的精确对比）；
+- 缺口 15（N=128 形式化 8 段）：`exp_gap15_bisection`（区分=二分谱分解）/ `exp_gap15_observer_independence`（观察层独立=DD 自反信息层）/ `exp_gap15_observer_state`（观察者状态空间 2⁷：行为 vs 结果分界）/ `exp_gap15_result_space`（7 个可观察量结果空间维数=信息独立）/ `exp_gap15_step_c1`（步长 c=1：无绝对尺度→一次区分=一个独立操作）/ `exp_gap15_unified_convention`（三选择点合并成一个约定）/ `exp_gap15_lambda_min`（λ_min 选择点：尺度破缺 vs 边缘间隔）；
+- 缺口 3：`exp_gap3_N_dim_HF`（N=观察者参数=dim H_F=96，结构分解+群论纠错）/ `exp_gap3_defect_interaction`（缺陷-缺陷相互作用 ρG₀ρ）。
+
+## 补录 K：尺度锚 + 桥 C + 绝对锚（2026-12-11/20/21，~19 脚本）
+
+- 尺度锚内生线：`exp_scale_anchor_discrete_pp`（第一步：离散谱真空极化+跑动在 N 上）/ `exp_scale_anchor_inner_fluctuation`（B-1：完整内涨落圈图旋量迹+离散 F² 系数）/ `exp_scale_anchor_soft_cutoff`（B-2：f(0) 软截断方案+规范耦合装配比对）/ `exp_scale_anchor_N_mu_dictionary`（B-3：N↔μ 字典结构等式，先结构后数值）/ `exp_scale_anchor_B3_scaling_laws`（μ_obs 结构等式+框架尺度标度律）/ `exp_beta_4_origin`（β_N=4 的「4」：1 维核幂次 vs 4 维体积元）/ `exp_framework_beta_correction`（正面进攻：精确算跑动在 N 的 β_N vs 标准 β_μ）/ `exp_boundary_adjudication`（同一 F² 矩三种 f 选择统一+内容因子+数值裁决）；
+- 绝对锚收尾：`exp_close_absolute_anchor`（绝对锚+2.76% 重判收口）/ `exp_close_three_groups`（三群 β 系数+2.76% 旧判据作废）/ `exp_gauge_coupling_4D_loop`（4 维圈图重算规范耦合）/ `exp_gauge_coupling_three_groups`（判 2.76% 真预言还是巧合）/ `exp_solve_4D_loop`（绝对锚最后解决：4 维体积元→对数跑动→Λ 涌现）/ `exp_gravity_G_anchor`（引力 G 锚：N=96 推进到哪还差什么）/ `exp_solar_system_anchor`（太阳系作量纲锚的因果结构检查）/ `exp_binding_bondorder`（键序规模与束缚条件 u=M/M_P）/ `exp_spectral_match_binding`（谱匹配⟹束缚）/ `exp_bridgeC_v15_probe`（桥 C 推进：三条 H₀ 路线合流+标度链精确化）。
+
+## 补录 L：翻转线（缺陷局域观察者，2026-12-19，~29 脚本，预印本 1.34-5）
+
+- 缺陷方向：`exp_defect_direction`（物质缺陷唯一确定局域有向区分方向）/ `exp_defect_types`（不同缺陷类型给不同方向且唯一）/ `exp_defect_kramers`（缺陷束缚态是 Kramers 对 T²=−1，可观测预言）/ `exp_defect_measurement`（缺陷方向能否变测量投影/塌缩）/ `exp_piflux_defect_direction`（π-flux 缺陷在 Dirac 点给唯一方向）/ `exp_piflux_local_defect`（实空间局域缺陷束缚态=局域观察者）/ `exp_observer_count`（观察者数量=缺陷数量=拓扑荷可数）/ `exp_vortex_observer`（涡旋绕数 n→观察者数量=n）/ `exp_observer_field` + `exp_observer_field_loop`（观察者态空间标量场+相互作用+物理签名）；
+- 集合化/混沌/后继：`exp_point_inclusion`（点与包含之间隔了什么：两层断裂精确坐实）/ `exp_setification_projection`（投影 E 离散性+Jones 基本构造=自然数层次）/ `exp_E_is_fourier`（观察切割 E=Fourier 反演）/ `exp_E_chaos`（E 产生混沌还是规则合并）/ `exp_E_R_interaction_chaos`（E 与 R/D 动力学互动能否产生混沌）/ `exp_unequal_E_D`（E 不同/D 不同能否产生非可积）/ `exp_chaos_scale_invariance`（混沌能级排斥是比值判据非绝对值判据）/ `exp_bifurcation_order_chaos`（混沌从有序分岔产生，逻辑斯蒂映射坐实）/ `exp_successor_internal`（后继 S=×D 内自指）/ `exp_successor_selfref`（加法/自然数能否从乘法 Z₂ 长出）/ `exp_selfref_fusion_category_S3`（DD 自反 fusion category=Rep(S₃)，N 角色=3 代）/ `exp_selfref_loop_jones_index`（观察自指=Jones 塔，比值=Jones index）；
+- 用户思路判生死：`exp_DD_disorder`（D 视角局域，无序是框架内在）/ `exp_spin_topology_force`（自旋拓扑缺陷旋冲力）/ `exp_confinement_1D`（涌现规范场能否给禁闭力 V~r）/ `exp_coherence_point`（波的相干→点能否破动量→实空间墙）/ `exp_valley_in_MDS`（位置是涌现的 MDS）/ `exp_resonance_alignment_coupling` + `exp_resonance_spacetime`（共振对齐/失配能否预测耦合与度规）/ `exp_negative_energy`（公设是否禁止负能量密度）/ `exp_boundstate_J`（束缚态 σ_z↔有向区分 J 精确对应）。
+
+## 补录 M：超导验证线（2026-10，~40 脚本，verify_*）
+
+对应预印本 1.30 四篇 + 相关。**已废弃/已修正标注**：`verify_fm_s_wave` / `verify_fm_s_wave_precise`（废弃，2026-10-17 对称性修正）；`verify_sc_phase_diagram` / `verify_spin_fluctuation_channel`（已修正 U=−1/K）。
+
+- DIII 拓扑超导：`verify_DIII_bdg`（完整 BdG：π-flux+交错质量+配对）/ `verify_DIII_pairing`（测候选配对谁满足 [T',H_BdG]=0）/ `verify_DIII_J_structure`（从 J 结构挖局域谷奇 DIII）/ `verify_DIII_local_pairing`（构造局域实反对称 DIII 配对）/ `verify_DIII_valley_parity`（无 docstring）/ `verify_fusion_diii_final` / `verify_fusion_diii_spinfluctuation` / `verify_fusion_diii_sympy`（DIII 融合系列，无独立 docstring）；
+- 自旋涨落高温（AFM d 波 100–315K）：`verify_spin_fluctuation`（π-flux 自旋极化率 Lindhard 在 Q=(π,π) 发散）/ `verify_spin_fluctuation_gap`（RPA 配对核+d 波 Tc）/ `verify_spin_fluctuation_full_gap`（带间 Lindhard+完整 gap 方程）/ `verify_spin_fluctuation_strong`（强耦合修正+频率依赖，751K→真实 Tc）/ `verify_spin_fluctuation_Tc`（自旋涨落能标 J 与 Tc 估算）/ `verify_staggered_mass_cdw`（交错质量开隙→抑制 Peierls）/ `verify_staggered_mass_kramers`（交错质量下 Kramers T²=−1 存活：全偶重数）/ `verify_staggered_mass_kramers_strict`（显式构造 Kramers 算符 J，严格 T²=−1 + [H,T']=0）；
+- 其他：`verify_haldane_cdw`（Haldane 阻挫能否抑 CDW 保吸引）/ `verify_peierls_doping`（δD 快子真物理+掺杂怎么变）/ `verify_piflux_rho_offdiag`（半填充 π 磁通基态密度矩阵非对角元 ~1/N）/ `verify_bond_stiffness`（δD 质量 μ=键序刚度 K=δ²E/δD² 谱）/ `verify_bond_order_modulation`（内生无序路径三：确定性键序反馈）/ `verify_deficiency_scale_ratio`（欠缺→两个 D 尺度比 ln(λ_c/λ_min) 落到 DD 自反）/ `verify_from_D_explicit`（ψ、δφ 从 D 显式推出，标准结果≠框架结论）/ `verify_gauge_physical`（规范自由度=物理自由度？）/ `verify_modular_flow_hopf`（尺度方向当第三维：模流紧化+相位差绕→非平凡 Hopf）/ `verify_multilevel_effective_potential`（多级 D-D 自反嵌套映射）/ `verify_real_space_S2_field`（实空间 S² 场完整构造：E 位置×SU(2) 方向+Hopf 荷）/ `verify_scale_direction_3rd_dim`（尺度方向能否当 Hopf 第三维）/ `verify_soler_bond_order`（1.0 NLDE Soler 模型↔3.0 键序四费米子）/ `verify_two_D_phase_winding`（两个连续 U(1) 相位是否绕圈）/ `verify_two_D_sin_type`（从 D 推出 sin 型：两个 D 的相位差精确命中）/ `verify_vanhove_doping` + `verify_vanhove_precise`（范霍夫奇点掺杂能否把 λ 抬到 0.58，钉死三 caveat）。
+
+## 补录 N：三合一 + 定理严格化（2026-10-18，12 脚本）
+
+- 三合一（光滑=质量=黎曼=2−δ_N）：`exp_trinity_structure`（精确数学 sympy 程序验证）/ `exp_trinity_defect_angle`（伸缩子=尺度破缺：角亏 δ 函数强度 vs 2−δ_N）/ `exp_trinity_mass`（质量=尺度破缺谱理论路：质量=Dirac 能隙）/ `exp_trinity_mass2`（质量=能隙² 识别往前推到 m²=(2−δ_N)/4 结构）/ `exp_trinity_riemann`（黎曼=伸缩子：共形度规独立算 Christoffel→Ricci）；
+- 定理严格化（真·证明）：`exp_step3_state_rho_rigorous`（ρ(cλ)=c⁻¹ρ(λ) 唯一解 ρ=C/λ 真证明）/ `exp_step4_point_rigorous`（点=态 ω_λ 衔接定理真证明）/ `exp_step5_metric_rigorous`（Connes 距离=|s₁−s₂| 真证明）/ `exp_theorem_A_rigorous`（ρ=C/λ⟹度规平直真证明）/ `exp_theorem_B_general`（一般 2D 度规弱场标量曲率，统一 Q1 与 Liouville）/ `exp_theorem_B_nonlinear`（2D 共形度规 g=e^{2φ}δ 精确标量曲率完整符号推导）/ `exp_theorem_C_rigorous`（自指⟺模流自同构真证明）/ `exp_theorem_D_rigorous`（δ_N=2cos(π/(N+1)) + 尺度破缺=π²/(N+1)² 真证明）。
+
+## 补录 O：其他零散（~15 脚本）
+
+- `exp_matter_spectral_action` + `exp_matter_fermion`（完整物质场谱作用量两步：完整 Dirac 算子结构 + 费米子动能导出）/ `exp_matter_Tmunu_gauge` + `exp_matter_Tmunu_full`（物质源 T_μν 完整接入两步：规范场变分导出+Noether + 希格斯费米子完整整合）/ `exp_eh_chain` + `exp_eh_palatini`（变分→EH 完整链整合+8πG 匹配 / Palatini 恒等式符号验证）/ `exp_R_complete_D_deficient`（R 完满 D 欠缺公式化+程序验证）/ `exp_C1_crosscheck_preprints`（C-1 五篇预印本交叉验证）/ `exp_crosscheck_derivations`（独立重算关键公式）/ `exp_crosscheck_embodied_math`（具身智能三篇文档交叉验证）/ `exp_reference_citations`（严格证明补全：引用标准定理清单）/ `exp_lambda_mining_fill`（无 docstring，数据填充脚本）/ `check_2p5_structure`（框架里有没有 ≈2.5 的结构量诚实核查）/ `exp_residual1_anisotropic`（缺陷诱导共形 vs 各向异性度规标量曲率）/ `exp_mass_jones_quantum`（质量谱动力学最后一步：Jones 完全量子值↔阶）/ `exp_route_Bp_winding_generation`（拓扑绕数=代 S₃ 阶，观察者视角点/云两面）。
+
+## 状态（2026-12-29 补录后）
+
+- 实验脚本总数：**~802 个**（experiments/ 全部 .py 减 __init__/_common；本次补录 265 个历史未登记脚本，覆盖 2026-10-02 ~ 2026-12-29 全部批次）。
+- 本轮会话（12-28/29）新增 = 味结构翻转轮 29 脚本（补录 A）+ 阶段一 16× 审计（补录 B）——成文预印本 1.39（vault `量子潮水理论/3.0/预印本1.39/` 三篇）。
+- 全部批次（1.0–1.39）脚本登记齐备：README「脚本 ↔ 路线图对应」表 + 各批次章节 + 补录 A–O 覆盖全部 802 个。

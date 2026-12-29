@@ -1,0 +1,104 @@
+{
+  "P1_period": {
+    "t* = 2π/λ_mod（rad）": 1.177625,
+    "t*（deg）": 67.473,
+    "结构理由（算前）": "t* 是模流 σ_t 在代空间作用的周期（t*·λ_mod = 2π 一圈）——连续流的唯一闭包点；不在整数绕数族 {n·λ_mod mod 2π} 内（n=2π/λ_mod²=0.2207 非整数）。框架读法：δ = 模流走一整圈的角度 = 「时间=自指循环」（J 的 2π 周期）在模流上的对应。",
+    "与离散族关系": "n·λ_mod mod 2π 族（n 整数）给 305.7/251.4/197.1/142.8/…——t* 是该族的『对偶点』（λ_mod × (2π/λ_mod) = 2π），离散族给不出"
+  },
+  "candidate_table": {
+    "数据": {
+      "δ13 PDG2022": "68.8°±4.5°",
+      "γ CKMfitter2021": "65.9°±3.5°",
+      "γ LHCb2023": "63.8°±3.4°",
+      "δ_CP PMNS NuFIT": "197.0°±25.0°"
+    },
+    "对照": [
+      {
+        "候选": "P1 模流周期 2π/λ_mod",
+        "值(deg)": 67.47,
+        "vs δ13 PDG2022 差(deg)": 1.33,
+        "vs δ13 PDG2022 差/σ": 0.29,
+        "δ13 PDG2022 1σ内": true,
+        "vs γ CKMfitter2021 差(deg)": 1.57,
+        "vs γ CKMfitter2021 差/σ": 0.45,
+        "γ CKMfitter2021 1σ内": true,
+        "vs γ LHCb2023 差(deg)": 3.67,
+        "vs γ LHCb2023 差/σ": 1.08,
+        "γ LHCb2023 1σ内": false,
+        "vs δ_CP PMNS NuFIT 差(deg)": 129.53,
+        "vs δ_CP PMNS NuFIT 差/σ": 5.18,
+        "δ_CP PMNS NuFIT 1σ内": false
+      },
+      {
+        "候选": "P2a E 候选 λ_mod mod 2π/3（内容侧离散）",
+        "值(deg)": 65.7,
+        "vs δ13 PDG2022 差(deg)": 3.1,
+        "vs δ13 PDG2022 差/σ": 0.69,
+        "δ13 PDG2022 1σ内": true,
+        "vs γ CKMfitter2021 差(deg)": 0.2,
+        "vs γ CKMfitter2021 差/σ": 0.06,
+        "γ CKMfitter2021 1σ内": true,
+        "vs γ LHCb2023 差(deg)": 1.9,
+        "vs γ LHCb2023 差/σ": 0.56,
+        "γ LHCb2023 1σ内": true,
+        "vs δ_CP PMNS NuFIT 差(deg)": 131.3,
+        "vs δ_CP PMNS NuFIT 差/σ": 5.25,
+        "δ_CP PMNS NuFIT 1σ内": false
+      },
+      {
+        "候选": "P2b 跨度回路 3λ_mod mod 2π",
+        "值(deg)": 197.1,
+        "vs δ13 PDG2022 差(deg)": 128.3,
+        "vs δ13 PDG2022 差/σ": 28.51,
+        "δ13 PDG2022 1σ内": false,
+        "vs γ CKMfitter2021 差(deg)": 131.2,
+        "vs γ CKMfitter2021 差/σ": 37.49,
+        "γ CKMfitter2021 1σ内": false,
+        "vs γ LHCb2023 差(deg)": 133.3,
+        "vs γ LHCb2023 差/σ": 39.21,
+        "γ LHCb2023 1σ内": false,
+        "vs δ_CP PMNS NuFIT 差(deg)": 0.1,
+        "vs δ_CP PMNS NuFIT 差/σ": 0.0,
+        "δ_CP PMNS NuFIT 1σ内": true
+      },
+      {
+        "候选": "P2c 链边 λ_mod mod 2π",
+        "值(deg)": 305.7,
+        "vs δ13 PDG2022 差(deg)": 123.1,
+        "vs δ13 PDG2022 差/σ": 27.36,
+        "δ13 PDG2022 1σ内": false,
+        "vs γ CKMfitter2021 差(deg)": 120.2,
+        "vs γ CKMfitter2021 差/σ": 34.34,
+        "γ CKMfitter2021 1σ内": false,
+        "vs γ LHCb2023 差(deg)": 118.1,
+        "vs γ LHCb2023 差/σ": 34.74,
+        "γ LHCb2023 1σ内": false,
+        "vs δ_CP PMNS NuFIT 差(deg)": 108.7,
+        "vs δ_CP PMNS NuFIT 差/σ": 4.35,
+        "δ_CP PMNS NuFIT 1σ内": false
+      },
+      {
+        "候选": "P3 三代×周期 3·(2π/λ_mod) mod 2π",
+        "值(deg)": 202.42,
+        "vs δ13 PDG2022 差(deg)": 133.62,
+        "vs δ13 PDG2022 差/σ": 29.69,
+        "δ13 PDG2022 1σ内": false,
+        "vs γ CKMfitter2021 差(deg)": 136.52,
+        "vs γ CKMfitter2021 差/σ": 39.01,
+        "γ CKMfitter2021 1σ内": false,
+        "vs γ LHCb2023 差(deg)": 138.62,
+        "vs γ LHCb2023 差/σ": 40.77,
+        "γ LHCb2023 1σ内": false,
+        "vs δ_CP PMNS NuFIT 差(deg)": 5.42,
+        "vs δ_CP PMNS NuFIT 差/σ": 0.22,
+        "δ_CP PMNS NuFIT 1σ内": true
+      }
+    ]
+  },
+  "honest_accounting": {
+    "后验性": "候选由翻转结构先推出（周期=闭包点），但『是否命中』的对照是后验单点——诚实标注",
+    "自由度": "连续圆 [0,2π) 有无穷多点，但 t* 是唯一闭包点（结构独特点），不是任意点；仍缺第二预言（PMNS 带 25° 无判别力；Jarlskog 未重算）",
+    "与旧 E 候选关系": "P1（2π/λ_mod）vs E（λ_mod mod 2π/3）：P1 对 δ13 更近（1.3° vs 3.1°）、E 对 γ 更近（0.2° vs 1.6°）——两候选竞争，都单点后验，不裁决",
+    "翻转的方法论意义（主产出）": "G1 的形状变了：不再是『从离散 S₃ 推离散规则』，而是『连续模流承载相位，缺陷识别（ρ^n/Jones 投影）投影选点』——墙从离散组合学搬到连续模流投影，这是 D→R 翻转在味结构的同款应用"
+  }
+}
