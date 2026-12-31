@@ -1,0 +1,8 @@
+{
+  "info": "c=2 符号证明最终闭合：sympy 符号验证",
+  "n3_euler": "0",
+  "n3_splice": "0",
+  "n4_euler": "0",
+  "n4_splice": "0",
+  "conclusion": "若全部为 0 ⟹ 符号证明闭合：c₂=1、c_n=2（n≥3）"
+}
