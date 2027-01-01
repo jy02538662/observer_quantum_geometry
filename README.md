@@ -1,6 +1,8 @@
 # Quantum Tide Theory 3.0 Main Code Repository
 
 > Corresponding vault notes: `量子潮水理论/3.0/00_对齐页_新会话先读.md` (entry point) + `量子潮水理论行动指南 v10` (asset inventory + dissemination mainline) + `v15` (gap list · theory push). Preprints 1.0–1.40 in vault `量子潮水理论/3.0/预印本1.x/`.
+>
+> **Entry point**: the full map of the theory — all 93 Zenodo records and the six code repositories — is the [Quantum Tide Theory 3.0 Preprint Navigation Guide](https://doi.org/10.5281/zenodo.25871357) (DOI 10.5281/zenodo.25871357).
 
 ## Goals
 
