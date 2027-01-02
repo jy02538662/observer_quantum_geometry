@@ -1,6 +1,6 @@
-# Quantum Tide Theory 3.0 Main Code Repository
+﻿# Quantum Tide Theory 3.0 Main Code Repository
 
-> Corresponding vault notes: `量子潮水理论/3.0/00_对齐页_新会话先读.md` (entry point) + `量子潮水理论行动指南 v10` (asset inventory + dissemination mainline) + `v15` (gap list · theory push). Preprints 1.0–1.40 in vault `量子潮水理论/3.0/预印本1.x/`.
+> The main repository of Quantum Tide Theory 3.0. The full Chinese README is at `README.zh.md`.
 >
 > **Entry point**: the full map of the theory — all 93 Zenodo records and the six code repositories — is the [Quantum Tide Theory 3.0 Preprint Navigation Guide](https://doi.org/10.5281/zenodo.25871357) (DOI 10.5281/zenodo.25871357).
 
@@ -13,7 +13,7 @@ The main code repository of Quantum Tide Theory 3.0 — starting from one axiom 
 3. **Scale readout and cosmological structure**: the hierarchy problem $10^{122}$ solved, neutrino 40.7 meV (seesaw derivation), area-law dark energy ($c=\sqrt{2/3}$ coefficient comparison);
 4. **Superconducting paradigm flip + matter-side wall**: superconducting Tc from correlation stiffness ($J_s=g\mu/16\pi$, $T_{BKT}=\mu/32$, $n\propto\mu^2$ interface established) + matter = defect = topology, the long-range⟂bending wall broken at two layers (final wall = fracture→doping cross-dimensional mapping);
 5. **Superconductivity-unique symmetry + geometric origin of repulsion**: emergent Kramers $T^2=-1$ → DIII-class pairing (valley-triplet d-vector, unreachable by standard spinless) + repulsion = centrifugal/angular momentum (geometric origin, not Coulomb) + duality-derived BKT (log-cancellation, MC-verified universal jump);
-6. **Discrete→continuous closure (2026-10-03)**: seven-step standard-result assembly (P4 metric needs no compact D / P3 difference equation→analytic→tangent space / P1 state→character→point / global compatibility Hopf S² / conformal→Riemannian dilaton = $2-\delta_N$ / why 3+1D / product vs fiber bundle) → the trinity (smoothness = mass = Riemannian = $2-\delta_N$) + physical-space three-dimensional derivation (1+2=3). Written up in vault "Discrete→Continuous: The Complete Argument from Reflexivity D to a 3+1D Riemannian Manifold (Written Up)" + closure "Discrete→Continuous Closure (Complete Version: Seven-Step Chain + Recognition Rigorization + Positioning Clarification)". 7 scripts: `exp_connes_no_compact` / `exp_chebyshev_p3` / `exp_chebyshev_smooth` / `exp_p1_global` / `exp_conformal_riemann` / `exp_why_3p1d` / `exp_product_vs_bundle`.
+6. **Discrete→continuous closure (2026-10-03)**: seven-step standard-result assembly (P4 metric needs no compact D / P3 difference equation→analytic→tangent space / P1 state→character→point / global compatibility Hopf S² / conformal→Riemannian dilaton = $2-\delta_N$ / why 3+1D / product vs fiber bundle) → the trinity (smoothness = mass = Riemannian = $2-\delta_N$) + physical-space three-dimensional derivation (1+2=3). Written up in the companion derivation notes + closure "Discrete→Continuous Closure (Complete Version: Seven-Step Chain + Recognition Rigorization + Positioning Clarification)". 7 scripts: `exp_connes_no_compact` / `exp_chebyshev_p3` / `exp_chebyshev_smooth` / `exp_p1_global` / `exp_conformal_riemann` / `exp_why_3p1d` / `exp_product_vs_bundle`.
 
 ## The Triple and the Axioms
 
@@ -220,7 +220,7 @@ $$
 
 ## Mass-Spectrum Audit + N=128 Directed-Distinction Derivation Chain (2026-10-01, 22 scripts)
 
-> This round is an independent audit of the mass-spectrum numerical layer: it established that "no free parameters yield 207" fails (three choice points: λ_min chosen as π², step c=1, N=2⁷=128 post-hoc alignment + a group-theoretic counting error). Eight negative paths re-deriving N all hit "7=2³−1 is the state count of 3 qubits, not 7 qubits"; but the continuous face of the "directed distinction" axiom (directed→cos θ) breaks the deadlock, giving a candidate derivation chain for N=128. See vault notes "The Origin of N=128: From Directed Distinction to Chebyshev (Candidate Derivation Chain)" + "Mass-Spectrum Audit Closure Summary (Three-Layer Status + Four Choice Points + Four Paths)".
+> This round is an independent audit of the mass-spectrum numerical layer: it established that "no free parameters yield 207" fails (three choice points: λ_min chosen as π², step c=1, N=2⁷=128 post-hoc alignment + a group-theoretic counting error). Eight negative paths re-deriving N all hit "7=2³−1 is the state count of 3 qubits, not 7 qubits"; but the continuous face of the "directed distinction" axiom (directed→cos θ) breaks the deadlock, giving a candidate derivation chain for N=128. See companion derivation notess "The Origin of N=128: From Directed Distinction to Chebyshev (Candidate Derivation Chain)" + "Mass-Spectrum Audit Closure Summary (Three-Layer Status + Four Choice Points + Four Paths)".
 
 ### Audit Four Paths (N=128 post-hoc alignment established)
 
@@ -262,7 +262,7 @@ $$
 
 ## 29.2 Structural-Route Probing (2026-10-02, 5 scripts)
 
-> Gap 3 "first→second generation 29.2": structure first, numbers later (no back-derivation); all four candidates excluded. See vault "Family Dimension: Generalizing the Lepton λ_c Mechanism to Quarks (First Cut: Color-Three = Generation-Three as Two Faces of S₃)" 26th cut (26.1–26.9).
+> Gap 3 "first→second generation 29.2": structure first, numbers later (no back-derivation); all four candidates excluded. see the companion derivation notes 26th cut (26.1–26.9).
 
 | Script | Content | Verification |
 | --- | --- | --- |
@@ -276,7 +276,7 @@ $$
 
 ## Mass-Spectrum Dynamics Probing (2026-10-03, 13 scripts)
 
-> From the "29.2 specific number" back to the "mass-spectrum dynamics" program, hitting an almost-closed chain. See vault "Mass Spectrum: Time + Observer Truncation + Signature Rotation (Precisified)" §13 + "Four-Fermion Interaction: Integrating Out the δD Boson Field and Correlation-Stiffness Soft Mode (Mass-Spectrum Dynamics Probing)" + "Paid Bridge 2 Precisified: The π-Flux SU(2) Lives in Momentum Space (Irreducible Decomposition)".
+> From the "29.2 specific number" back to the "mass-spectrum dynamics" program, hitting an almost-closed chain. see the companion derivation notes §13 + "Four-Fermion Interaction: Integrating Out the δD Boson Field and Correlation-Stiffness Soft Mode (Mass-Spectrum Dynamics Probing)" + "Paid Bridge 2 Precisified: The π-Flux SU(2) Lives in Momentum Space (Irreducible Decomposition)".
 
 ### The Complete Derivation Chain + Formulas (core of mass-spectrum dynamics)
 
@@ -334,7 +334,7 @@ $$\underbrace{\text{Axiom "observation = one directed distinction"}}_{\text{dist
 
 ### Winding = Generation = Linking Number = Order, Program-Verified (4 scripts)
 
-> Upgrades "winding = generation" from "identity recognition" to "program verification" — group theory + exact Jones computations. See vault "Mass Spectrum: Time + Observer Truncation + Signature Rotation (Precisified)" §13.
+> Upgrades "winding = generation" from "identity recognition" to "program verification" — group theory + exact Jones computations. see the companion derivation notes §13.
 
 | Script | Content | Verification |
 | --- | --- | --- |
@@ -345,7 +345,7 @@ $$\underbrace{\text{Axiom "observation = one directed distinction"}}_{\text{dist
 
 ### Axiom→Finite→Pauli+Truncation, Program-Verified (2 scripts)
 
-> Upgrades "axiom→finiteness" from "interpretation bridge" to "mathematics" — see vault "Mass Spectrum: Time + Observer Truncation + Signature Rotation (Precisified)" §13.
+> Upgrades "axiom→finiteness" from "interpretation bridge" to "mathematics" — see the companion derivation notes §13.
 
 | Script | Content | Verification |
 | --- | --- | --- |
@@ -370,11 +370,11 @@ $$\underbrace{\text{Axiom "observation = one directed distinction"}}_{\text{dist
 | --- | --- | --- |
 | `exp_gap11_Ynu_dynamics.py` | exact boundary: 【strict】 $m=\Lambda_{\text{eff}}\lambda_{\min}^{1/2}$ (energy gap) + seesaw square $m_D^2/M_R$ (matrix diagonalization); 【candidate】 "distinction count = number k of Z₂ → $\lambda_{\min}^{k/2}$" is a relativization-pattern hypothesis, not an axiom derivation | sym |
 
-**Conclusion**: "one-gives-two" precisified from "a reasoned guess" to "a candidate chain"; the core step (distinction count→λ_min power) is 【unproven/to-be-derived】 tier, not 【falsified】. Same "candidate chain" pattern as the N=128 derivation chain of Gap 15. See vault "Scale Readout and Cosmological Prediction: Complete Derivation of the f Source" §9.8.
+**Conclusion**: "one-gives-two" precisified from "a reasoned guess" to "a candidate chain"; the core step (distinction count→λ_min power) is 【unproven/to-be-derived】 tier, not 【falsified】. Same "candidate chain" pattern as the N=128 derivation chain of Gap 15. see the companion derivation notes §9.8.
 
 ## Superconducting Tc Line + Color-Confinement Line (2026-10-02, 27 scripts)
 
-> Digging through the "2.5 fractional dimension" three anchor points, pushing to the unified superconducting-Tc formula + four layers of color confinement. See vault "2.5 Fractional-Dimension Clue Closure: Three Anchor Points Dug Through and Benchmarking Failure" + "The Temperature Source of Superconducting Tc: KMS Condition and Modular-Flow Frequency (From N=128 to 112K)" + "Phonon = Collective Mode of the Defect Network: The BCS ω_D and the Gap in the Universal Tc Formula" + "The D-Spectrum Encodes Electrons, Not Atomic Nuclei: The Ontological Boundary Between Superconductivity and Nuclear Mass" + "Color Confinement = Corollary of No External Observer: The Framework's Unique Angle".
+> Digging through the "2.5 fractional dimension" three anchor points, pushing to the unified superconducting-Tc formula + four layers of color confinement. see the companion derivation notes + "The Temperature Source of Superconducting Tc: KMS Condition and Modular-Flow Frequency (From N=128 to 112K)" + "Phonon = Collective Mode of the Defect Network: The BCS ω_D and the Gap in the Universal Tc Formula" + "The D-Spectrum Encodes Electrons, Not Atomic Nuclei: The Ontological Boundary Between Superconductivity and Nuclear Mass" + "Color Confinement = Corollary of No External Observer: The Framework's Unique Angle".
 
 ### Superconducting Tc Line (15 scripts, `exp_sctc_*`)
 
@@ -410,7 +410,7 @@ $$\underbrace{\text{Axiom "observation = one directed distinction"}}_{\text{dist
 
 **Color-confinement line supplement (2026-10-05, Λ_QCD relative calibration judged negative, 1 script)**:
 
-> Continuing the confinement line's "Λ_QCD absolute scale stuck on the beta function", adding the "relative calibration" angle: the framework's "no absolute scale" can only give ratios, not absolute values; ask whether powers/exponentials/logs of λ_min=π²/N² can give M_P/Λ_QCD≈10¹⁹. **All three candidates "back-solve to hit" but the parameters have no source**: power α≈6.14 (α=6=|S₃| off by 2.9×, and "number before structure" number-watching + "order 6 vs power 6" different objects), exponential c≈0.027 (no source), log β≈−0.53 (back-solved fit). **Conclusion**: Λ_QCD's absolute scale (stuck on the beta function) + relative ratio (stuck on sourceless λ_min powers) **both judged negative at two layers** — Λ_QCD is "needs a beta function + a μ source", two unsolved structural problems; λ_min powers are not a shortcut. See vault "Color Confinement = Corollary of No External Observer: The Framework's Unique Angle" §④.
+> Continuing the confinement line's "Λ_QCD absolute scale stuck on the beta function", adding the "relative calibration" angle: the framework's "no absolute scale" can only give ratios, not absolute values; ask whether powers/exponentials/logs of λ_min=π²/N² can give M_P/Λ_QCD≈10¹⁹. **All three candidates "back-solve to hit" but the parameters have no source**: power α≈6.14 (α=6=|S₃| off by 2.9×, and "number before structure" number-watching + "order 6 vs power 6" different objects), exponential c≈0.027 (no source), log β≈−0.53 (back-solved fit). **Conclusion**: Λ_QCD's absolute scale (stuck on the beta function) + relative ratio (stuck on sourceless λ_min powers) **both judged negative at two layers** — Λ_QCD is "needs a beta function + a μ source", two unsolved structural problems; λ_min powers are not a shortcut. see the companion derivation notes §④.
 
 | Script | Verified content | Type |
 | --- | --- | --- |
@@ -428,7 +428,7 @@ $$\underbrace{\text{Axiom "observation = one directed distinction"}}_{\text{dist
 
 ### π-Flux Pairing (13 scripts, `exp_pi_flux_*` + `exp_bdg_*`, interface not unique, migrated 2026-09-24)
 
-> Migrated from `pi_flux_pairing/` (2026-10-02). Pushes "π flux → pairing symmetry"; conclusion "**interface not unique**" (superconductivity is standard condensed matter, not a unique prediction). See vault "π-Flux Pairing Derivation: Valley-Odd Pairing and Chiral p+ip Topological Superconductivity (Interface Not Unique)" + preprint 1.17.
+> Migrated from `pi_flux_pairing/` (2026-10-02). Pushes "π flux → pairing symmetry"; conclusion "**interface not unique**" (superconductivity is standard condensed matter, not a unique prediction). see the companion derivation notes + preprint 1.17.
 
 | Script | Content | Verification |
 | --- | --- | --- |
@@ -494,19 +494,19 @@ Each script writes `experiments/<name>_last_run.json` (numerical snapshot) when 
 - [x] Steps 1–8 all code-verified (numerical + symbolic)
 - [x] Theorems A–E all code-verified
 - [x] Strict proofs completed (rigorous scripts: symbolic verification + standard-theorem citations, 7 in total)
-- [x] Vault roadmap notes summarized and updated
-- [x] **Long-range line 2 scale readout fully closed (2026-09-27)**: moment-correspondence correction (cosmological constant = ∫f·u du) + gauge field F²=0 (goes through inner fluctuations) + β abandoned + ρ_Λ structural prediction + hierarchy problem (two Ns + seesaw + one-gives-two) → **neutrino mass 40.7 meV (seesaw 1/2 bug fixed, $Y_\nu=1$)** + **area-law dark energy ($c=\sqrt{2/3}$, π factor = area-unit convention)**. Gaps 1/5/6 fully pushed (seesaw bug / w(z) double negative result / exact c value). See vault note "Scale Readout and Cosmological Prediction: Complete Derivation of the f Source" §7~§9.
-- [x] **Gap 2 "up-type asymmetry divide by 3" narrowed to a naming convention (2026-09-27)**: all five angles tried (including Higgs H vs H̃, `exp_gap2_higgs`) localizing to the fermion side; the "embracing the negative against the positive" intuition (`exp_gap2_yinyang`) establishes up-type/down-type = two spectral projections of the same directed J; §22.4 supplemented with explicit form (`exp_gap2_orientation`): distinction↔I₃ trace 3, identity↔P_singlet trace 1; positive/negative assignment is convention (same as "left-handed = +i"). See vault note "Family Dimension: Generalizing the Lepton λ_c Mechanism to Quarks (First Cut: Color-Three = Generation-Three as Two Faces of S₃)" cuts 23–25.
-- [x] **Superconducting paradigm flip + matter-side wall (2026-09-29)**: superconducting interface established ($J_s/T_{BKT}/n$ three-step verification, catching 3 hand-derived factor errors); "doping = observer finiteness" gives a fixed Tc (stuck point, left open). The matter-side wall pushed to the bottom (matter = defect = topology, long-range⟂bending broken at two layers, three bridges, attention unification); final wall = fracture (binary)→doping (continuous) cross-dimensional mapping (open, needs new dynamics). See vault preprints 1.17 / 1.18.
-- [x] **Geometry→matter bridge fully closed (2026-09-30)**: bond order $K_{ij}=\delta E/\delta D_{ij}=\rho_{ij}$ (Hellmann-Feynman) → complete $T_{\mu\nu}$ (Noether derivation + conservation law) → coarse-graining → angle deficit (geometry) → Einstein (scalar + tensor, six-step closure). Key clarifications: "scalar→tensor" is a false wall (bond order rank-2 directly complete), Weyl≠T_μν (geometry≠matter), the bridge = bond order not Weyl, f(C)∝C² a false assumption, the spin-connection separation wall dissolved at the quantum layer (SU(2)_k). See vault note "Geometry→Matter Bridge Complete Derivation: Bond Order→T_μν→Einstein→Curvature (Six-Step Closure + Program Verification)".
+- [x] Roadmap-notes summary updated
+- [x] **Long-range line 2 scale readout fully closed (2026-09-27)**: moment-correspondence correction (cosmological constant = ∫f·u du) + gauge field F²=0 (goes through inner fluctuations) + β abandoned + ρ_Λ structural prediction + hierarchy problem (two Ns + seesaw + one-gives-two) → **neutrino mass 40.7 meV (seesaw 1/2 bug fixed, $Y_\nu=1$)** + **area-law dark energy ($c=\sqrt{2/3}$, π factor = area-unit convention)**. Gaps 1/5/6 fully pushed (seesaw bug / w(z) double negative result / exact c value). See companion derivation notes "Scale Readout and Cosmological Prediction: Complete Derivation of the f Source" §7~§9.
+- [x] **Gap 2 "up-type asymmetry divide by 3" narrowed to a naming convention (2026-09-27)**: all five angles tried (including Higgs H vs H̃, `exp_gap2_higgs`) localizing to the fermion side; the "embracing the negative against the positive" intuition (`exp_gap2_yinyang`) establishes up-type/down-type = two spectral projections of the same directed J; §22.4 supplemented with explicit form (`exp_gap2_orientation`): distinction↔I₃ trace 3, identity↔P_singlet trace 1; positive/negative assignment is convention (same as "left-handed = +i"). See companion derivation notes "Family Dimension: Generalizing the Lepton λ_c Mechanism to Quarks (First Cut: Color-Three = Generation-Three as Two Faces of S₃)" cuts 23–25.
+- [x] **Superconducting paradigm flip + matter-side wall (2026-09-29)**: superconducting interface established ($J_s/T_{BKT}/n$ three-step verification, catching 3 hand-derived factor errors); "doping = observer finiteness" gives a fixed Tc (stuck point, left open). The matter-side wall pushed to the bottom (matter = defect = topology, long-range⟂bending broken at two layers, three bridges, attention unification); final wall = fracture (binary)→doping (continuous) cross-dimensional mapping (open, needs new dynamics). See preprints 1.17 / 1.18.
+- [x] **Geometry→matter bridge fully closed (2026-09-30)**: bond order $K_{ij}=\delta E/\delta D_{ij}=\rho_{ij}$ (Hellmann-Feynman) → complete $T_{\mu\nu}$ (Noether derivation + conservation law) → coarse-graining → angle deficit (geometry) → Einstein (scalar + tensor, six-step closure). Key clarifications: "scalar→tensor" is a false wall (bond order rank-2 directly complete), Weyl≠T_μν (geometry≠matter), the bridge = bond order not Weyl, f(C)∝C² a false assumption, the spin-connection separation wall dissolved at the quantum layer (SU(2)_k). See companion derivation notes "Geometry→Matter Bridge Complete Derivation: Bond Order→T_μν→Einstein→Curvature (Six-Step Closure + Program Verification)".
 - [x] **Correction: conformal-curvature formula coefficient (2026-09-30)**: in `exp_power_law_curvature.py` the conformal scalar-curvature formula $R=-2(d-1)e^{-2\phi}[\nabla^2\phi+(d-2)|\nabla\phi|^2]$ has the $|\nabla\phi|^2$ coefficient wrong (2× too large); correct is $(d-2)/2$ (Wald appendix D standard conformal-transformation formula). Independent sympy verification (directly computing the Ricci scalar of the metric $g=r^{2a}\delta$, d=3): the true value $-2a(a+2)$ matches the correct formula $-(d-1)(d-2)a(a+2)$, not the old $-2(d-1)(d-2)a(a+1)$. Preprint 1.18 §2.2/§9.4 + this README + the script all corrected in sync. **The qualitative conclusion (long-range power law $r^{-2\alpha-2}$) unchanged; only the prefactor was wrong**. Lesson: symbolic verification only guarantees "notes and code are self-consistent", not "the formula itself is right" — independent verification (computing the Ricci scalar from the metric directly) is required to catch self-consistent-but-wrong.
-- [x] **Mass-spectrum audit + N=128 directed-distinction derivation chain (2026-10-01)**: the audit establishes "no free parameters yield 207" fails (three choice points + the N=2⁷ group-theoretic counting error); eight negative paths re-deriving N all hit "7 is the state count of 3 qubits"; the continuous face of the "directed distinction" axiom breaks the deadlock, giving a candidate N=128 derivation chain (10 segments all program-verified, no new axioms). See vault "The Origin of N=128: From Directed Distinction to Chebyshev (Candidate Derivation Chain)" + "Mass-Spectrum Audit Closure Summary (Three-Layer Status + Four Choice Points + Four Paths)". Honest positioning: a candidate derivation chain (each step mathematically verified), not a strict proof.
-- [x] **29.2 structural-route probing (2026-10-02)**: gap 3 "first→second generation 29.2" structure first, numbers later; all four candidates symbolically excluded (27=3³ no ternary recursion / 32=2⁵ mixed ternary objects / transposition projection-dimension ratios {3/1,3/2,2/1} / defect levels = 3 generations, spectrum has no 3-fold multiplicity). The 29.2 structural route cannot in principle deliver it; needs a dynamical mechanism (Yukawa running / RG); mainline switched to CKM/PMNS. 5 scripts: `exp_gap3_29p2` / `exp_gap3_signature_rotation` / `exp_gap3_transpose_factor` / `exp_gap3_power_source` / `exp_gap3_s3_binary` (+ reusing `exp_generation_3_probe`). See vault "Family Dimension: Generalizing the Lepton λ_c Mechanism to Quarks (First Cut: Color-Three = Generation-Three as Two Faces of S₃)" 26th cut.
+- [x] **Mass-spectrum audit + N=128 directed-distinction derivation chain (2026-10-01)**: the audit establishes "no free parameters yield 207" fails (three choice points + the N=2⁷ group-theoretic counting error); eight negative paths re-deriving N all hit "7 is the state count of 3 qubits"; the continuous face of the "directed distinction" axiom breaks the deadlock, giving a candidate N=128 derivation chain (10 segments all program-verified, no new axioms). see the companion derivation notes + "Mass-Spectrum Audit Closure Summary (Three-Layer Status + Four Choice Points + Four Paths)". Honest positioning: a candidate derivation chain (each step mathematically verified), not a strict proof.
+- [x] **29.2 structural-route probing (2026-10-02)**: gap 3 "first→second generation 29.2" structure first, numbers later; all four candidates symbolically excluded (27=3³ no ternary recursion / 32=2⁵ mixed ternary objects / transposition projection-dimension ratios {3/1,3/2,2/1} / defect levels = 3 generations, spectrum has no 3-fold multiplicity). The 29.2 structural route cannot in principle deliver it; needs a dynamical mechanism (Yukawa running / RG); mainline switched to CKM/PMNS. 5 scripts: `exp_gap3_29p2` / `exp_gap3_signature_rotation` / `exp_gap3_transpose_factor` / `exp_gap3_power_source` / `exp_gap3_s3_binary` (+ reusing `exp_generation_3_probe`). see the companion derivation notes 26th cut.
 - [x] **Gap 8 eight-cut verification + Gap 11 one-gives-two formalization (2026-10-02)**: gap 8 "the 8 of $v\sim M_P/N_{\text{int}}^8$" verification = coincidence (post-hoc alignment, $\log_{128}=7.92$ not 8, three candidates all excluded, "group order 8≠exponent 8" a wrong-object error); gap 11 "one-gives-two" precisified from "a reasoned guess" to "a candidate chain" (【strict】 energy gap + seesaw square; 【candidate】 distinction count→λ_min power, not an axiom derivation). 2 scripts: `exp_gap8_badao` / `exp_gap11_Ynu_dynamics`.
-- [x] **Superconducting Tc line + color-confinement line (2026-10-02)**: digging through the "2.5 fractional dimension" three anchor points, pushing to the unified superconducting-Tc formula + four layers of color confinement. **① Superconducting Tc**: λ_mod correction (Tc=Λ/64 too large 3.3× → λ_mod=5.32 off 1.2×) + KMS condition rigorized (temperature T=Λ/λ_mod, λ_mod = largest eigenvalue of the log ρ spectrum, exact, difference = 0) + phonon ω_D=Λ/16π=381K + the user's insight "duality 1 splits into 2" (distinction separable = the N=128 small convention → independent phonon) → **λ_BCS=2/π** (BKT jump constant = BCS coupling constant; structural source = vortex energy πJ_s ln ↔ vortex entropy 2 ln duality balance, 2/π = dimension/π). Unified formula $T_c\approx54\,\Lambda(\text{eV})$ K, benchmarked against cuprates (strong coupling, 2-3 layers) off 0.81~0.97×; weak coupling (Nb, λ≠2/π) fails 60×. **② Color confinement**: no external observer → no isolated quark (physical intuition, first principles) + SU(3)_k quantum dimension $[3]_q=3-4\sin^2\frac{\pi}{k+3}$ (k=2 gives φ) + D-D reflexivity gives the dimensional quantity (Λ_QCD = closed↔open spectral difference). **Stuck point**: Λ_QCD absolute scale = the color beta function (running coupling → low-energy divergence); the framework's beta function has only been done for gravitational G, not the color charge g_color. See vault "The Temperature Source of Superconducting Tc: KMS Condition and Modular-Flow Frequency (From N=128 to 112K)" + "Phonon = Collective Mode of the Defect Network: The BCS ω_D and the Gap in the Universal Tc Formula" + "The D-Spectrum Encodes Electrons, Not Atomic Nuclei: The Ontological Boundary Between Superconductivity and Nuclear Mass" + "Color Confinement = Corollary of No External Observer: The Framework's Unique Angle". 27 scripts in `experiments/` (`exp_sctc_*` 15 + `exp_confinement_*` 7 + `exp_2p5_*` 5); see the "Superconducting Tc Line + Color-Confinement Line (27 scripts)" list below.
+- [x] **Superconducting Tc line + color-confinement line (2026-10-02)**: digging through the "2.5 fractional dimension" three anchor points, pushing to the unified superconducting-Tc formula + four layers of color confinement. **① Superconducting Tc**: λ_mod correction (Tc=Λ/64 too large 3.3× → λ_mod=5.32 off 1.2×) + KMS condition rigorized (temperature T=Λ/λ_mod, λ_mod = largest eigenvalue of the log ρ spectrum, exact, difference = 0) + phonon ω_D=Λ/16π=381K + the user's insight "duality 1 splits into 2" (distinction separable = the N=128 small convention → independent phonon) → **λ_BCS=2/π** (BKT jump constant = BCS coupling constant; structural source = vortex energy πJ_s ln ↔ vortex entropy 2 ln duality balance, 2/π = dimension/π). Unified formula $T_c\approx54\,\Lambda(\text{eV})$ K, benchmarked against cuprates (strong coupling, 2-3 layers) off 0.81~0.97×; weak coupling (Nb, λ≠2/π) fails 60×. **② Color confinement**: no external observer → no isolated quark (physical intuition, first principles) + SU(3)_k quantum dimension $[3]_q=3-4\sin^2\frac{\pi}{k+3}$ (k=2 gives φ) + D-D reflexivity gives the dimensional quantity (Λ_QCD = closed↔open spectral difference). **Stuck point**: Λ_QCD absolute scale = the color beta function (running coupling → low-energy divergence); the framework's beta function has only been done for gravitational G, not the color charge g_color. see the companion derivation notes + "Phonon = Collective Mode of the Defect Network: The BCS ω_D and the Gap in the Universal Tc Formula" + "The D-Spectrum Encodes Electrons, Not Atomic Nuclei: The Ontological Boundary Between Superconductivity and Nuclear Mass" + "Color Confinement = Corollary of No External Observer: The Framework's Unique Angle". 27 scripts in `experiments/` (`exp_sctc_*` 15 + `exp_confinement_*` 7 + `exp_2p5_*` 5); see the "Superconducting Tc Line + Color-Confinement Line (27 scripts)" list below.
 - [x] **π-flux pairing migration (2026-10-02)**: the 13 scripts of the original `pi_flux_pairing/` directory (`exp_pi_flux_*` 12 + `exp_bdg_pairing_parity` 1) migrated into this repository's `experiments/`; the original directory deleted. Pushes "π flux → pairing symmetry"; conclusion "**interface not unique**" (superconductivity is standard condensed matter, not a unique prediction; see "π-Flux Pairing Derivation: Valley-Odd Pairing and Chiral p+ip Topological Superconductivity (Interface Not Unique)" + preprint 1.17). All superconducting-line scripts (π-flux pairing + superconducting Tc + color confinement + 2.5 fractional dimension = 40) now unified in one repository.
-- [x] **Mass-spectrum dynamics probing + caliber plan B + λ_min withdrawal + preprint 1.3 erratum (2026-10-03)**: probing whether "the dynamics missing from the mass spectrum" can be endogenous; complete derivation in vault "Four-Fermion Interaction: Integrating Out the δD Boson Field and Correlation-Stiffness Soft Mode (Mass-Spectrum Dynamics Probing)". Five net outputs: ① caliber set to plan B (modular flow vs directed distinction = two faces of time: modular flow gives the time dimension, directed distinction gives the signature direction; alignment page #186 updated + yin-yang diagram annotation + this README); ② λ_min choice point ① withdrawn (`exp_lambda_min_precision.py`: λ_min=π²/N² is the leading order of 2−δ_N; 2−δ_N=2−2cos(π/(N+1))≈π²/(N+1)² differing at O(1/N³); structural source = the trinity "mass = scale breaking = 2−δ_N"); ③ Yukawa coupling endogenous ($S_F=\langle\psi|D|\psi\rangle\to S_{\text{int}}=\sum\delta D\,\psi^\dagger\psi$, = bond-order Hellmann-Feynman); ④ four-fermion = integrating out δD ($S_{\text{eff}}=\rho K^{-1}\rho$, soft-mode phase-type = correlation stiffness = repulsion-attraction duality unification, connecting to the superconducting Tc line; `exp_interaction_vertex.py` + `exp_interaction_vertex_true_min.py`); ⑤ preprint 1.3 erratum ("metric has mass ≈2e-2" withdrawn — D* is a saddle with 8 negative eigenvalues; +2e-2 is the lowest positive eigenvalue, not a metric mass; the core "short-range contact gravity" unaffected). **Honest boundary**: four-fermion (fermion-fermion) ≠ Yukawa (fermion-Higgs); does not touch the 29.2 missing from the mass spectrum (Yukawa running across generations; supplement ten already judged the structural route undeliverable). All 3 scripts self-contained (inlining the original gauge_emergence's `toroidal_D`/`basis_matrices`/`simple_hessian`).
-- [x] **Mass-spectrum dynamics program closed (2026-10-03 cont.)**: from the "29.2 specific number" back to the "mass-spectrum dynamics" program, hitting an almost-closed chain. ① 29.2 four structural/dynamical routes all judged dead (`exp_gap3_generation_mapping` 2−δ_N generation components / `exp_gap3_color_triadic` color ternary / `exp_gap3_vacuum_propagator` background propagator G₀ diagonal = 0 + π-flux zero modes = doping structure side / `exp_gap3_vacuum_correlation` + `exp_gap3_density_correlation` vacuum correlations G₀~1/r^1.6, χ=-|G₀|²~1/r^3.2 repulsion); ② attacking Paid Bridge 2, three routes judged negative (`exp_bridge2_local_U` defect-local SU(2) δ-function-like non-overlap / `exp_route_A_scale` / `exp_route_B_valley` / `exp_route_C_sw`) — "the framework gives nonlocal, cannot give local U" = Paid Bridge 2; ③ mass-spectrum dynamics foundation (`exp_mass_principle_once`): axiom "once" = finiteness→Pauli+truncation; ④ independent derivation of λ_mod (`exp_mass_lambda_mod_structure`): IR dominant (7.41) + UV subleading (2.09)→λ_mod=5.32; ⑤ winding = generation = quantized integer (`exp_mass_winding_generation`) closes: axiom "once"→Pauli+truncation→tunneling→λ_mod→mass exponential e^{λ·n} (n = winding = generation order). **✅ The last link "two Z₂ linking numbers = S₃ orders 1,2,3" established** (group theory two Z₂→S₃→orders 1,2,3 + classical-limit cycle count = n−order+1 + Jones quantum lowest d-power = n−order; `exp_mass_winding_verify` / `exp_mass_link_order` / `exp_mass_jones_order` / `exp_mass_jones_order_quantum`). **✅ Axiom→finite→Pauli+truncation also established** (distinction = dichotomy J²=−I→±i→2 values→finite is mathematics, `exp_mass_once_axiom`; finite→Pauli+truncation is the 2-value isomorphism, `exp_mass_once_axiom2`). **Still labeled ontological/analogy** (essentially non-programmable): tunneling = finiteness, why 2 values are occupation/scale, repulsion-attraction duality. See vault "Mass Spectrum: Time + Observer Truncation + Signature Rotation (Precisified)" §13.
+- [x] **Mass-spectrum dynamics probing + caliber plan B + λ_min withdrawal + preprint 1.3 erratum (2026-10-03)**: probing whether "the dynamics missing from the mass spectrum" can be endogenous; complete derivation in the companion derivation notes. Five net outputs: ① caliber set to plan B (modular flow vs directed distinction = two faces of time: modular flow gives the time dimension, directed distinction gives the signature direction; alignment page #186 updated + yin-yang diagram annotation + this README); ② λ_min choice point ① withdrawn (`exp_lambda_min_precision.py`: λ_min=π²/N² is the leading order of 2−δ_N; 2−δ_N=2−2cos(π/(N+1))≈π²/(N+1)² differing at O(1/N³); structural source = the trinity "mass = scale breaking = 2−δ_N"); ③ Yukawa coupling endogenous ($S_F=\langle\psi|D|\psi\rangle\to S_{\text{int}}=\sum\delta D\,\psi^\dagger\psi$, = bond-order Hellmann-Feynman); ④ four-fermion = integrating out δD ($S_{\text{eff}}=\rho K^{-1}\rho$, soft-mode phase-type = correlation stiffness = repulsion-attraction duality unification, connecting to the superconducting Tc line; `exp_interaction_vertex.py` + `exp_interaction_vertex_true_min.py`); ⑤ preprint 1.3 erratum ("metric has mass ≈2e-2" withdrawn — D* is a saddle with 8 negative eigenvalues; +2e-2 is the lowest positive eigenvalue, not a metric mass; the core "short-range contact gravity" unaffected). **Honest boundary**: four-fermion (fermion-fermion) ≠ Yukawa (fermion-Higgs); does not touch the 29.2 missing from the mass spectrum (Yukawa running across generations; supplement ten already judged the structural route undeliverable). All 3 scripts self-contained (inlining the original gauge_emergence's `toroidal_D`/`basis_matrices`/`simple_hessian`).
+- [x] **Mass-spectrum dynamics program closed (2026-10-03 cont.)**: from the "29.2 specific number" back to the "mass-spectrum dynamics" program, hitting an almost-closed chain. ① 29.2 four structural/dynamical routes all judged dead (`exp_gap3_generation_mapping` 2−δ_N generation components / `exp_gap3_color_triadic` color ternary / `exp_gap3_vacuum_propagator` background propagator G₀ diagonal = 0 + π-flux zero modes = doping structure side / `exp_gap3_vacuum_correlation` + `exp_gap3_density_correlation` vacuum correlations G₀~1/r^1.6, χ=-|G₀|²~1/r^3.2 repulsion); ② attacking Paid Bridge 2, three routes judged negative (`exp_bridge2_local_U` defect-local SU(2) δ-function-like non-overlap / `exp_route_A_scale` / `exp_route_B_valley` / `exp_route_C_sw`) — "the framework gives nonlocal, cannot give local U" = Paid Bridge 2; ③ mass-spectrum dynamics foundation (`exp_mass_principle_once`): axiom "once" = finiteness→Pauli+truncation; ④ independent derivation of λ_mod (`exp_mass_lambda_mod_structure`): IR dominant (7.41) + UV subleading (2.09)→λ_mod=5.32; ⑤ winding = generation = quantized integer (`exp_mass_winding_generation`) closes: axiom "once"→Pauli+truncation→tunneling→λ_mod→mass exponential e^{λ·n} (n = winding = generation order). **✅ The last link "two Z₂ linking numbers = S₃ orders 1,2,3" established** (group theory two Z₂→S₃→orders 1,2,3 + classical-limit cycle count = n−order+1 + Jones quantum lowest d-power = n−order; `exp_mass_winding_verify` / `exp_mass_link_order` / `exp_mass_jones_order` / `exp_mass_jones_order_quantum`). **✅ Axiom→finite→Pauli+truncation also established** (distinction = dichotomy J²=−I→±i→2 values→finite is mathematics, `exp_mass_once_axiom`; finite→Pauli+truncation is the 2-value isomorphism, `exp_mass_once_axiom2`). **Still labeled ontological/analogy** (essentially non-programmable): tunneling = finiteness, why 2 values are occupation/scale, repulsion-attraction duality. see the companion derivation notes §13.
 
 ## Route 1 Eigenvalue Flow + Route 2 Eigenstate Decoupling (2026-10-04, 3 scripts)
 
@@ -601,7 +601,7 @@ The seed planted by Route 2 = "generation conservation forbids transitions; flav
 
 ### Status
 
-- [x] **Route 3 flavor-structure exploration (2026-10-04)**: five directions converge to "mixing angle = exponential of the order difference" — **qualitative hit** (hierarchy + signature≫rotation), **quantitative stuck** (λ_mix sourceless, the "product=8" duality a coincidence). Consistent with the audit's dynamical gap (29.2 / strong correlation / color confinement, same root). See vault "Route 3: Flavor Structure (Generation Conservation vs Flavor Mixing, Round-A Reconnaissance)".
+- [x] **Route 3 flavor-structure exploration (2026-10-04)**: five directions converge to "mixing angle = exponential of the order difference" — **qualitative hit** (hierarchy + signature≫rotation), **quantitative stuck** (λ_mix sourceless, the "product=8" duality a coincidence). Consistent with the audit's dynamical gap (29.2 / strong correlation / color confinement, same root). see the companion derivation notes.
 
 ## Attacking the Dynamical Gap: Momentum Space→Real Space (2026-10-04, 5 scripts)
 
@@ -645,7 +645,7 @@ The framework gives "link / momentum space / off-diagonal", not "site / real spa
 
 ### Status
 
-- [x] **Attacking the dynamical gap in three directions + follow-up push (2026-10-04)**: method 1 (Fourier) precisifies "link vs site", method 1.5 (modular flow) decoheres to 0, direction 3 (link language) has site emerging from link but ≠ site-U. **Follow-up push**: no absolute scale ⟹ no running (G constant; holds only for gravitational G) + correcting the F²=0 misunderstanding (the gauge field goes through inner fluctuations; the F² term already in B2). **Push direction = gauge-field running (asymptotic freedom) = inner-fluctuation loops**, computable as the lattice one-loop β. See vault "Attacking the Dynamical Gap: Momentum Space→Real Space (Method 1 Fourier Transform)".
+- [x] **Attacking the dynamical gap in three directions + follow-up push (2026-10-04)**: method 1 (Fourier) precisifies "link vs site", method 1.5 (modular flow) decoheres to 0, direction 3 (link language) has site emerging from link but ≠ site-U. **Follow-up push**: no absolute scale ⟹ no running (G constant; holds only for gravitational G) + correcting the F²=0 misunderstanding (the gauge field goes through inner fluctuations; the F² term already in B2). **Push direction = gauge-field running (asymptotic freedom) = inner-fluctuation loops**, computable as the lattice one-loop β. see the companion derivation notes.
 
 ## D-D Reflexivity: The Many-Body Entrance (2026-10-04, 8 scripts)
 
@@ -687,11 +687,11 @@ $V$ eigenvalues $\{0,0,\pm1\}$; $e^{-t_p V}$ eigenvalues $e^{\mp t_p}$; **coupli
 
 ### Status
 
-- [x] **D-D reflexivity many-body entrance + follow-up convergence (2026-10-04)**: V unique (particle transfer) + coupling frequency $t_p$ emerges + U source (adjacent vs same site) + self-reference basis (site diagonal = 0 basis-independent) + route B (link phase-type) + vibration spectrum vs running. **Final convergence: the framework's natural language is link/phase/relation; the interaction form (phase-type) exists, but "running" (beta function / loop diagrams) is a structural boundary**. See vault "D-D Reflexivity: The Many-Body Entrance (V Unique + Coupling Frequency)".
+- [x] **D-D reflexivity many-body entrance + follow-up convergence (2026-10-04)**: V unique (particle transfer) + coupling frequency $t_p$ emerges + U source (adjacent vs same site) + self-reference basis (site diagonal = 0 basis-independent) + route B (link phase-type) + vibration spectrum vs running. **Final convergence: the framework's natural language is link/phase/relation; the interaction form (phase-type) exists, but "running" (beta function / loop diagrams) is a structural boundary**. see the companion derivation notes.
 
 ## Running and Scale-Readout Closure (2026-10-04, 16 scripts)
 
-> Continuing the "running = dynamical gap" problem from "Attacking the Dynamical Gap" + "D-D Reflexivity", frontally investigating how the framework's "no absolute scale" reproduces experimental running (α, α_s, sin²θ_W); closed after a dozen-plus rounds of corrections. Complete derivation in vault "Running and Scale Readout: Beta Functions, the Source of μ, and No Absolute Scale (Complete Derivation)". Core conclusions: ① "no absolute scale ⟹ no running" is wrong (only forbids absolute running g(μ); allows relative running g(N)); ② the coupling has a definition (inner-fluctuation route a₄ ⊃ −(1/24π²)∫tr(F²) ⟹ bare g²=6π²); ③ the one-particle D has no running (free-theory fixed point v_F→2, local flux response N⁰); ④ running = the standard QED beta function β(e)=e³/(12π²)ΣQ_f²=2e³/(3π²) (ΣQ_f²=8, 3 generations); ⑤ the framework gives no β correction (4D; Chern-Simons is a 2+1D topological term); ⑥ μ is a ratio ln(μ/μ₀); the N↔μ mapping is an 【open problem】.
+> Continuing the "running = dynamical gap" problem from "Attacking the Dynamical Gap" + "D-D Reflexivity", frontally investigating how the framework's "no absolute scale" reproduces experimental running (α, α_s, sin²θ_W); closed after a dozen-plus rounds of corrections. Complete derivation in the companion derivation notes. Core conclusions: ① "no absolute scale ⟹ no running" is wrong (only forbids absolute running g(μ); allows relative running g(N)); ② the coupling has a definition (inner-fluctuation route a₄ ⊃ −(1/24π²)∫tr(F²) ⟹ bare g²=6π²); ③ the one-particle D has no running (free-theory fixed point v_F→2, local flux response N⁰); ④ running = the standard QED beta function β(e)=e³/(12π²)ΣQ_f²=2e³/(3π²) (ΣQ_f²=8, 3 generations); ⑤ the framework gives no β correction (4D; Chern-Simons is a 2+1D topological term); ⑥ μ is a ratio ln(μ/μ₀); the N↔μ mapping is an 【open problem】.
 
 ### Script List
 
@@ -716,11 +716,11 @@ $V$ eigenvalues $\{0,0,\pm1\}$; $e^{-t_p V}$ eigenvalues $e^{\mp t_p}$; **coupli
 
 ### Status
 
-- [x] **Running and scale-readout closure (2026-10-04)**: closed after a dozen-plus rounds of corrections — "no absolute scale" doesn't forbid running (only forbids absolute running g(μ)); the one-particle D is a free-theory fixed point (no running); running = the standard QED beta function β(e)=e³/(12π²)ΣQ_f² (the framework contributes ΣQ_f²=8); μ is a ratio; the N↔μ mapping is an 【unsolved structural problem (open problem)】. See vault "Running and Scale Readout: Beta Functions, the Source of μ, and No Absolute Scale (Complete Derivation)".
+- [x] **Running and scale-readout closure (2026-10-04)**: closed after a dozen-plus rounds of corrections — "no absolute scale" doesn't forbid running (only forbids absolute running g(μ)); the one-particle D is a free-theory fixed point (no running); running = the standard QED beta function β(e)=e³/(12π²)ΣQ_f² (the framework contributes ΣQ_f²=8); μ is a ratio; the N↔μ mapping is an 【unsolved structural problem (open problem)】. see the companion derivation notes.
 
 ## Mass-Spectrum Closure: Three Strict + Two Boundaries (2026-10-04, 7 scripts)
 
-> Continuing the "three choice points" audit of the mass spectrum (supplement seven / supplement twenty); after one round of "monist flip" (inverse-solving N from the observed mass ratios), closed as "three strict + two boundaries". Complete derivation in vault "Mass-Spectrum Closure: Three Strict + Two Boundaries (Monist Flip and Recognition Closure)".
+> Continuing the "three choice points" audit of the mass spectrum (supplement seven / supplement twenty); after one round of "monist flip" (inverse-solving N from the observed mass ratios), closed as "three strict + two boundaries". Complete derivation in the companion derivation notes.
 
 ### Conclusions
 
@@ -742,11 +742,11 @@ $V$ eigenvalues $\{0,0,\pm1\}$; $e^{-t_p V}$ eigenvalues $e^{\mp t_p}$; **coupli
 
 ### Status
 
-- [x] **Mass-spectrum closure (2026-10-04)**: three strict (λ_min, c=1, 2π factor) + two boundaries (recognition ① zero count = power set, number collision; recognition ② (2π−1) number-watching). See vault "Mass-Spectrum Closure: Three Strict + Two Boundaries (Monist Flip and Recognition Closure)".
+- [x] **Mass-spectrum closure (2026-10-04)**: three strict (λ_min, c=1, 2π factor) + two boundaries (recognition ① zero count = power set, number collision; recognition ② (2π−1) number-watching). see the companion derivation notes.
 
 ## Mixing-Angle Direction Probing (2026-10-04, 11 scripts)
 
-> After the mass-spectrum closure, probing "the continuous-parameter source of mixing angles (layer 3)"; multiple rounds converge to "source/hierarchy structure clear, numerical value depends on the L↔N mapping = the master wall". Complete derivation in vault "Mass-Spectrum Closure: Three Strict + Two Boundaries (Monist Flip and Recognition Closure)" §8.
+> After the mass-spectrum closure, probing "the continuous-parameter source of mixing angles (layer 3)"; multiple rounds converge to "source/hierarchy structure clear, numerical value depends on the L↔N mapping = the master wall". Complete derivation in the companion derivation notes §8.
 
 ### Conclusions
 
@@ -782,11 +782,11 @@ $V$ eigenvalues $\{0,0,\pm1\}$; $e^{-t_p V}$ eigenvalues $e^{\mp t_p}$; **coupli
 
 ### Status
 
-- [x] **Mixing-angle direction probing (2026-10-04)**: source/hierarchy structure clear; the numerical value depends on the L↔N mapping = the master-wall projection. The two Ns = a mathematical 2cos coincidence + a physically undefined L≠N. Three directional verdicts withdrawn. See vault "Mass-Spectrum Closure: Three Strict + Two Boundaries (Monist Flip and Recognition Closure)" §8.
+- [x] **Mixing-angle direction probing (2026-10-04)**: source/hierarchy structure clear; the numerical value depends on the L↔N mapping = the master-wall projection. The two Ns = a mathematical 2cos coincidence + a physically undefined L≠N. Three directional verdicts withdrawn. see the companion derivation notes §8.
 
 ## Paid Bridge 2 Exploration (2026-10-04, 6 scripts + 1 conceptual analysis)
 
-> Continuing the mixing-angle direction, probing the precise shape of "Paid Bridge 2 = momentum SU(2) → real-space S² field". Complete derivation in vault "Mass-Spectrum Closure: Three Strict + Two Boundaries (Monist Flip and Recognition Closure)" §9.
+> Continuing the mixing-angle direction, probing the precise shape of "Paid Bridge 2 = momentum SU(2) → real-space S² field". Complete derivation in the companion derivation notes §9.
 
 ### Conclusions
 
@@ -809,11 +809,11 @@ $V$ eigenvalues $\{0,0,\pm1\}$; $e^{-t_p V}$ eigenvalues $e^{\mp t_p}$; **coupli
 
 ### Status
 
-- [x] **Paid Bridge 2 exploration (2026-10-04)**: five false routes excluded (string-net condensation / 6-vertex / winding needles / space+time / simultaneous diagonalization); Paid Bridge 2 precisified back to "separation inseparable (section six) → quantization bypass (section seven)". See vault "Mass-Spectrum Closure: Three Strict + Two Boundaries (Monist Flip and Recognition Closure)" §9.
+- [x] **Paid Bridge 2 exploration (2026-10-04)**: five false routes excluded (string-net condensation / 6-vertex / winding needles / space+time / simultaneous diagonalization); Paid Bridge 2 precisified back to "separation inseparable (section six) → quantization bypass (section seven)". see the companion derivation notes §9.
 
 ## Paid Bridge 2 Follow-Up: Screening / β Correction / Link-Language S² (2026-10-04, 6 scripts)
 
-> Continuing the Paid Bridge 2 exploration, probing "screening", "β correction", "the S² field in link language". Complete derivation in vault "Mass-Spectrum Closure: Three Strict + Two Boundaries (Monist Flip and Recognition Closure)" §10.
+> Continuing the Paid Bridge 2 exploration, probing "screening", "β correction", "the S² field in link language". Complete derivation in the companion derivation notes §10.
 
 ### Conclusions
 
@@ -837,11 +837,11 @@ $V$ eigenvalues $\{0,0,\pm1\}$; $e^{-t_p V}$ eigenvalues $e^{\mp t_p}$; **coupli
 
 ### Status
 
-- [x] **Paid Bridge 2 follow-up (2026-10-04)**: screening = the dynamical gap; β correction = O(λ_min) subleading order; link-language S² downgraded to "8 vertices" (discrete Z_2³, possibly = S²_q). See vault "Mass-Spectrum Closure: Three Strict + Two Boundaries (Monist Flip and Recognition Closure)" §10.
+- [x] **Paid Bridge 2 follow-up (2026-10-04)**: screening = the dynamical gap; β correction = O(λ_min) subleading order; link-language S² downgraded to "8 vertices" (discrete Z_2³, possibly = S²_q). see the companion derivation notes §10.
 
 ## Paid Bridge 2 Follow-Up Exploration (§10·8–§10·23, 2026-10-04, 16 scripts)
 
-> Continuing §10·7's "8 vertices possibly = S²_q", pushing all the way to "internal Hopf free of charge + E×SU2 assembly + uniqueness check + mechanism review"; the Paid Bridge 2 line fully closed. Complete derivation in vault "Mass-Spectrum Closure: Three Strict + Two Boundaries (Monist Flip and Recognition Closure)" §10·8–§10·23. **Core conclusion chain**: ① 8 vertices ≠ S²_q (wrong object: commutative vs noncommutative); ② outward V is free input (lattice discreteness) / in-principle V=0 / R constrains only the independent variable; ③ the Green function gives "smoothness" (long-range d^{-0.46}) but direction Z₂→S¹→S² (momentum space); ④ momentum/real-space Hopfions not equivalent (energy couplings differ); ⑤ **internal Hopf free of charge** (breaking→binary→SU(2)≅S³→S², Q=1, an axiom corollary); ⑥ E×SU2 = the S² field (position bypasses the real-space locality wall via E); ⑦ the uniqueness check fails (position dependence needs a spin connection = gauge degrees of freedom) + mechanism review (S² = relational emergence; space is emergent, not a precondition).
+> Continuing §10·7's "8 vertices possibly = S²_q", pushing all the way to "internal Hopf free of charge + E×SU2 assembly + uniqueness check + mechanism review"; the Paid Bridge 2 line fully closed. Complete derivation in the companion derivation notes §10·8–§10·23. **Core conclusion chain**: ① 8 vertices ≠ S²_q (wrong object: commutative vs noncommutative); ② outward V is free input (lattice discreteness) / in-principle V=0 / R constrains only the independent variable; ③ the Green function gives "smoothness" (long-range d^{-0.46}) but direction Z₂→S¹→S² (momentum space); ④ momentum/real-space Hopfions not equivalent (energy couplings differ); ⑤ **internal Hopf free of charge** (breaking→binary→SU(2)≅S³→S², Q=1, an axiom corollary); ⑥ E×SU2 = the S² field (position bypasses the real-space locality wall via E); ⑦ the uniqueness check fails (position dependence needs a spin connection = gauge degrees of freedom) + mechanism review (S² = relational emergence; space is emergent, not a precondition).
 
 ### Script List
 
@@ -866,11 +866,11 @@ $V$ eigenvalues $\{0,0,\pm1\}$; $e^{-t_p V}$ eigenvalues $e^{\mp t_p}$; **coupli
 
 ### Status
 
-- [x] **Paid Bridge 2 follow-up exploration (§10·8–§10·23, 2026-10-04)**: the Paid Bridge 2 line fully closed. **Core mechanism conclusion** (mathematical shell stripped): the S² direction (Hopf charge) is a **direct emergence** of "observation = directed distinction" (breaking→binary→SU(2)≅S³→S²; Hopf free of charge, Q=1), independent of any specific space (momentum/real space are later emergences, not preconditions). Two tool blind spots: "separation inseparable" frames the emergence mechanism as a wall (in fact the "phase→direction" emergence is exactly the Hopf fibration); "real-space locality" presupposes a pre-existing space (in fact "points don't exist", "position comes from observation"). **Uniqueness check**: uniquely deriving n(i) from the D structure fails (position dependence needs a spin connection = gauge degrees of freedom). See vault "Mass-Spectrum Closure: Three Strict + Two Boundaries (Monist Flip and Recognition Closure)" §10·8–§10·23 + "00 Alignment Page (New-Session Start)" supplements 31–46.
+- [x] **Paid Bridge 2 follow-up exploration (§10·8–§10·23, 2026-10-04)**: the Paid Bridge 2 line fully closed. **Core mechanism conclusion** (mathematical shell stripped): the S² direction (Hopf charge) is a **direct emergence** of "observation = directed distinction" (breaking→binary→SU(2)≅S³→S²; Hopf free of charge, Q=1), independent of any specific space (momentum/real space are later emergences, not preconditions). Two tool blind spots: "separation inseparable" frames the emergence mechanism as a wall (in fact the "phase→direction" emergence is exactly the Hopf fibration); "real-space locality" presupposes a pre-existing space (in fact "points don't exist", "position comes from observation"). **Uniqueness check**: uniquely deriving n(i) from the D structure fails (position dependence needs a spin connection = gauge degrees of freedom). see the companion derivation notes §10·8–§10·23 + "00 Alignment Page (New-Session Start)" supplements 31–46.
 
 ## Path 3: Modular-Flow Structural Rotation Direction (2026-10-05, 2 scripts)
 
-> Continuing the open point of the Paid Bridge 2 closure (§10·23): "uniquely deriving n(i) from the D structure fails (position dependence = gauge degrees of freedom)". §10·23 only checked **U_i rotations (gauge degrees of freedom)** as a position-dependence source; Path 3 checks the **structural** source, the modular flow **σ_t = ρ^{it}** — result: the modular flow gives unique position dependence, no U_i needed. **The §10·23 "uniqueness check" conclusion is incomplete (missed the modular-flow structural route).** Complete derivation in vault "Mass-Spectrum Closure: Three Strict + Two Boundaries (Monist Flip and Recognition Closure)" §10·24 + "00 Alignment Page (New-Session Start)" supplement 47.
+> Continuing the open point of the Paid Bridge 2 closure (§10·23): "uniquely deriving n(i) from the D structure fails (position dependence = gauge degrees of freedom)". §10·23 only checked **U_i rotations (gauge degrees of freedom)** as a position-dependence source; Path 3 checks the **structural** source, the modular flow **σ_t = ρ^{it}** — result: the modular flow gives unique position dependence, no U_i needed. **The §10·23 "uniqueness check" conclusion is incomplete (missed the modular-flow structural route).** Complete derivation in the companion derivation notes §10·24 + "00 Alignment Page (New-Session Start)" supplement 47.
 
 ### Core Derivation (symbolic + numerical established)
 
@@ -909,11 +909,11 @@ The modular flow gives the "time direction" (S¹), not the "real-space position 
 
 ### Status
 
-- [x] **Path 3 (2026-10-05)**: the modular flow σ_t=ρ^{it} structurally rotates the signature direction J, giving unique, position-dependent n(t) (the S¹ great circle); the structural equation comes first (Tomita–Takesaki). **Corrects §10·23's "uniqueness check" — it missed the modular-flow structural source** (not just gauge freedom U_i). Honest boundary: gives the "time direction", not "real-space position"; not the end of Paid Bridge 2. See vault "Mass-Spectrum Closure: Three Strict + Two Boundaries (Monist Flip and Recognition Closure)" §10·24.
+- [x] **Path 3 (2026-10-05)**: the modular flow σ_t=ρ^{it} structurally rotates the signature direction J, giving unique, position-dependent n(t) (the S¹ great circle); the structural equation comes first (Tomita–Takesaki). **Corrects §10·23's "uniqueness check" — it missed the modular-flow structural source** (not just gauge freedom U_i). Honest boundary: gives the "time direction", not "real-space position"; not the end of Paid Bridge 2. see the companion derivation notes §10·24.
 
 ## t_p Source Closure: 7 Candidates All Judged Negative + Mixing Angle = Mechanism Vacancy (2026-10-05, 2 scripts)
 
-> Continuing Path 3, frontally checking "the source of t_p (DD reflexive coupling strength)" — earlier "minimizations" all gave t_p=0; this subsection checks whether "proportionality relations" can give t_p≠0. Complete derivation in vault "Mass-Spectrum Closure: Three Strict + Two Boundaries (Monist Flip and Recognition Closure)" §8·5 + "00 Alignment Page (New-Session Start)" supplement 48.
+> Continuing Path 3, frontally checking "the source of t_p (DD reflexive coupling strength)" — earlier "minimizations" all gave t_p=0; this subsection checks whether "proportionality relations" can give t_p≠0. Complete derivation in the companion derivation notes §8·5 + "00 Alignment Page (New-Session Start)" supplement 48.
 
 ### Anchor
 
@@ -951,11 +951,11 @@ How does the purely discrete topological group S₃ spontaneously pull out conti
 
 ### Status
 
-- [x] **t_p source closure (2026-10-05)**: 7 candidates (①~⑦) all judged negative; t_p≈47 is a back-solved calibration value, not a natural magnitude — t_p unconstrained by the framework (free input). Two-layer structure: the observer-state layer doesn't vary with generation (candidates ②③⑥); the D energy-spectrum layer magnitude wrong (candidates ①④⑤⑦). **Mixing angle = mechanism vacancy (needs new NCQFT perturbation mathematics), honestly admitted**. See vault "Mass-Spectrum Closure: Three Strict + Two Boundaries (Monist Flip and Recognition Closure)" §8·5.
+- [x] **t_p source closure (2026-10-05)**: 7 candidates (①~⑦) all judged negative; t_p≈47 is a back-solved calibration value, not a natural magnitude — t_p unconstrained by the framework (free input). Two-layer structure: the observer-state layer doesn't vary with generation (candidates ②③⑥); the D energy-spectrum layer magnitude wrong (candidates ①④⑤⑦). **Mixing angle = mechanism vacancy (needs new NCQFT perturbation mathematics), honestly admitted**. see the companion derivation notes §8·5.
 
 ## Direction 2: Generalizing D-D Reflexivity to the Renormalization Scale μ₂ (2026-10-05, 8 scripts)
 
-> Continuing "the four μ₂-source candidates judged negative" from "Running and Scale-Readout Closure", attempting to generalize the D-D reflexivity insight "μ is a relative relation" to the renormalization scale μ₂. Complete derivation in vault "Generalizing D-D Reflexivity to the Renormalization Scale: Exploring the Source of μ₂ (The Resolution Picture)". **Qualitative closure (μ = resolution picture holds); quantitative negative verdict (logarithmic growth hits the master wall)**.
+> Continuing "the four μ₂-source candidates judged negative" from "Running and Scale-Readout Closure", attempting to generalize the D-D reflexivity insight "μ is a relative relation" to the renormalization scale μ₂. Complete derivation in the companion derivation notes. **Qualitative closure (μ = resolution picture holds); quantitative negative verdict (logarithmic growth hits the master wall)**.
 
 ### Complete Derivation Chain
 
@@ -989,11 +989,11 @@ How does the purely discrete topological group S₃ spontaneously pull out conti
 
 ### Status
 
-- [x] **Direction 2 exploration (2026-10-05)**: qualitative closure (μ = resolution, mismatch = running, high resolution→weak coupling); quantitative negative verdict (logarithmic growth hits the master wall: 2D Dirac has no 1/E singularity). See vault "Generalizing D-D Reflexivity to the Renormalization Scale: Exploring the Source of μ₂ (The Resolution Picture)".
+- [x] **Direction 2 exploration (2026-10-05)**: qualitative closure (μ = resolution, mismatch = running, high resolution→weak coupling); quantitative negative verdict (logarithmic growth hits the master wall: 2D Dirac has no 1/E singularity). see the companion derivation notes.
 
 ## R Complete, D Deficient + Resonance Judged Negative + Six Rounds of Idea-Switching Against the Strong-Correlation Wall (2026-10-15, 10 scripts)
 
-> Continuing "Direction 2 (μ₂)", switching to the "observer internalization" line: conceptual clarification "R complete, D deficient" (no new axioms) + resonance judged negative + six rounds of idea-switching attacking "where does strong-correlation U come from". Complete in vault "R Complete, D Deficient, and Resonance (Conceptual Clarification + Computable Formulas + Open Problems)" + code note `notes/R完满D欠缺_公式与验证.md`.
+> Continuing "Direction 2 (μ₂)", switching to the "observer internalization" line: conceptual clarification "R complete, D deficient" (no new axioms) + resonance judged negative + six rounds of idea-switching attacking "where does strong-correlation U come from". Complete in the companion derivation notes.
 
 ### Core Conclusions
 
@@ -1024,7 +1024,7 @@ How does the purely discrete topological group S₃ spontaneously pull out conti
 
 ### Status
 
-- [x] **R complete, D deficient + resonance judged negative + six rounds of idea-switching (2026-10-15)**: conceptual clarification (R complete, D deficient; no new axioms) + three deficiency-degree formulas + resonance judged negative (= a restatement of the spectral gap / Fermi-level difference) + idea-A three steps (point = Jones projection ✅; U not assemblable ❌) + positive result (point = wave coherence = E's projection) + six rounds of idea-switching; the wall reduced to "a free theory missing interaction". See vault "R Complete, D Deficient, and Resonance (Conceptual Clarification + Computable Formulas + Open Problems)".
+- [x] **R complete, D deficient + resonance judged negative + six rounds of idea-switching (2026-10-15)**: conceptual clarification (R complete, D deficient; no new axioms) + three deficiency-degree formulas + resonance judged negative (= a restatement of the spectral gap / Fermi-level difference) + idea-A three steps (point = Jones projection ✅; U not assemblable ❌) + positive result (point = wave coherence = E's projection) + six rounds of idea-switching; the wall reduced to "a free theory missing interaction". see the companion derivation notes.
 
 ## Confinement Force + Spin-Thrust Force (Electron Fractionalization, 2026-10-15, 2 scripts)
 
@@ -1041,7 +1041,7 @@ How does the purely discrete topological group S₃ spontaneously pull out conti
 
 ## Endogenous-Disorder Four Paths + Route Switch + Deriving Hopf from D + DIII Topological Superconductivity + Paid Bridge 2 Flip (Bond-Order Feedback, 2026-10-16, 24 scripts)
 
-> Continuing "strong correlation = range boundary" from "Confinement Force + Spin-Thrust Force", the user proposed the "maximum-likelihood path" (bond-order feedback + random defect combinations → Anderson localization → U); after item-by-item checks, all four "endogenous disorder" paths (multiple-D tiling / modular-flow fluctuations / bond-order feedback / multilevel reflexivity + R entering) were adjudicated, and the line finally **switched routes**: the disorder line closed, the question changed to "where does interaction come from". Then a continuous push of "uniqueness three cuts → sin-type = phase difference → 3D Hopf third dimension = modular-flow time → derived from D", **fully closed, no residue**. See vault "Strong-Correlation U Route Switch: Disorder-Line Closure and the Three Exits of the Interaction Line (Adjudication of the Four Endogenous-Disorder Paths)".
+> Continuing "strong correlation = range boundary" from "Confinement Force + Spin-Thrust Force", the user proposed the "maximum-likelihood path" (bond-order feedback + random defect combinations → Anderson localization → U); after item-by-item checks, all four "endogenous disorder" paths (multiple-D tiling / modular-flow fluctuations / bond-order feedback / multilevel reflexivity + R entering) were adjudicated, and the line finally **switched routes**: the disorder line closed, the question changed to "where does interaction come from". Then a continuous push of "uniqueness three cuts → sin-type = phase difference → 3D Hopf third dimension = modular-flow time → derived from D", **fully closed, no residue**. see the companion derivation notes.
 
 | Script | Content | Type |
 | --- | --- | --- |
@@ -1116,7 +1116,7 @@ How does the purely discrete topological group S₃ spontaneously pull out conti
 
 **DIII pairing symmetry (⚠️ 2026-10-17 symmetry correction) + Paid Bridge 2 flip**:
 - **Symmetry correction (valley-odd = DIII, previously reversed)**: DIII pairing = **valley-odd (valley triplet τz, connecting Kramers pairs k↔k+(π,π)) = T'-even**; valley-even (valley singlet τI) = T'-odd = D. In the emergent $J=\sigma_x\otimes J_0$: $J_0\tau_z J_0^{-1}=-\tau_z$ (valley sign flip) × sublattice $i\sigma_y$ sign flip = T'-even = DIII. Physics: DIII is Kramers-pair pairing, needs intervalley connection. Δ=J (intervalley Kramers) → DIII (2e-15), but J intrinsically nonlocal → local DIII pairing doesn't exist = Paid Bridge 2.
-- **Paid Bridge 2 flip** (see vault "Paid Bridge 2 Flip: Position Emerges from E and the Seven-Brick Assembly (No New Mathematics Needed)"): Paid Bridge 2 (momentum→real space) is not a "new-mathematics wall" but a "wrong framework" (presupposing real space). The flip = position emerges from E + S² emerges from observation (same monist flip as discrete→continuous). All seven bricks are existing mathematics; assembling the sixth step establishes "real-space S² field existence" (Q=−½, `verify_real_space_S2_field`).
+- **Paid Bridge 2 flip** (see the companion derivation notes): Paid Bridge 2 (momentum→real space) is not a "new-mathematics wall" but a "wrong framework" (presupposing real space). The flip = position emerges from E + S² emerges from observation (same monist flip as discrete→continuous). All seven bricks are existing mathematics; assembling the sixth step establishes "real-space S² field existence" (Q=−½, `verify_real_space_S2_field`).
 - **Convergence point of the whole arc**: the topological assets (S²/Hopf/DIII) are all in momentum space; real-space localization = Paid Bridge 2 (the only true wall, an open problem); the flip solution = recognition (not strict derivation).
 
 **van Hove doping judged negative (high-Tc superconducting route A excluded)**: the van Hove singularity (E=−2) high DOS and strong Peierls are the same point — high DOS canceled by strong Peierls (repulsion \|U\|=1/\|K\| shrinks), λ_vh≈0.0004 (far below 77K's 0.58), Tc≈0.
@@ -1126,11 +1126,11 @@ How does the purely discrete topological group S₃ spontaneously pull out conti
 **Spin-fluctuation line complete conclusion (⚠️ 2026-10-17 symmetry correction: AFM d-wave is DIII in momentum space)**:
 - **Strong-coupling correction** (`verify_spin_fluctuation_strong`): the weak-coupling BCS 751 K is an overestimate (λ_d≈0.65, not weak coupling); the real d-wave Tc ≈ 100–315 K (strong-coupling saturation 0.09J + McMillan 100 K).
 - **Symmetry correction (the "AFM exclusion" withdrawn)** (`verify_spin_fluctuation_channel` + `verify_fusion_diii_sympy`/`_final` + `verify_DIII_valley_parity`): the earlier "valley-even = T'-even = DIII, valley-odd = T'-odd = D" was reversed. Correct: valley-odd (τz) = DIII, valley-even (τI) = D. Hence **the AFM spin-fluctuation d-wave (valley-odd) is a DIII high-temperature pairing in momentum space**; "high temperature + DIII mutually exclusive under AFM" withdrawn. λ_s<0 (valley-even repulsive), λ_d>0 (valley-odd attractive) numerically unchanged; only the T' symmetry labels flipped.
-- **The only obstacle = Paid Bridge 2 (real-space localization)**: DIII pairing (Δ=J intervalley Kramers) intrinsically nonlocal; localizing it to bond pairing (even with staggered factors) breaks T' (`verify_DIII_valley_parity`, N=8/12). **The "FM s-wave valley-even = DIII holy grail" retired** (valley-even is actually D). The corrected conclusion is in the preprint 1.30 trio (`预印本1.30/`).
+- **The only obstacle = Paid Bridge 2 (real-space localization)**: DIII pairing (Δ=J intervalley Kramers) intrinsically nonlocal; localizing it to bond pairing (even with staggered factors) breaks T' (`verify_DIII_valley_parity`, N=8/12). **The "FM s-wave valley-even = DIII holy grail" retired** (valley-even is actually D). The corrected conclusion is in the preprint 1.30 trio (the preprint 1.30 folder).
 
 ## Counting-Gap Probing: From E to the Master-Wall Projection (Six Rounds of Convergence, 2026-10-18, 4 scripts)
 
-> Starting from "can E produce disorder/chaos", six rounds of probing converge to "the framework lacks 'counting' (natural numbers / successor S), and the counting gap = two projections of the 'discrete→continuous' master wall". Complete derivation in vault "Counting-Gap Probing: From E to the Master-Wall Projection (Six Rounds of Convergence)". **Constructive conclusion: treat "counting" as the touchstone of whether the master wall is broken; don't attack it alone.**
+> Starting from "can E produce disorder/chaos", six rounds of probing converge to "the framework lacks 'counting' (natural numbers / successor S), and the counting gap = two projections of the 'discrete→continuous' master wall". Complete derivation in the companion derivation notes. **Constructive conclusion: treat "counting" as the touchstone of whether the master wall is broken; don't attack it alone.**
 
 ### Six-Round Derivation Chain
 
@@ -1206,11 +1206,11 @@ Continuing the "source of chaos" stuck point, four rounds of closure:
 
 ### Status
 
-- [x] **Counting-gap probing (2026-10-18)**: six rounds converge to "the counting gap = the master-wall projection"; seventh-round supplement "successor S=×D endogenous + break ① four layers". E is decoherence/regularization (not chaotization); chaos = non-integrable Hamiltonians (missing dynamics); dynamics = successor S = natural numbers; successor S=×D endogenous (user's "inner self-reference" contribution, breaks the index circularity); natural numbers = power-chain order type; but the emergence of natural numbers still needs the master wall broken (infinite R + discretization). **Constructive conclusion: treat "counting" as the master-wall touchstone, don't attack it alone; if you urgently need a count, hand-place the "counting" axiom (labeled not-forward-derived).** See vault "Counting-Gap Probing: From E to the Master-Wall Projection (Six Rounds of Convergence)".
+- [x] **Counting-gap probing (2026-10-18)**: six rounds converge to "the counting gap = the master-wall projection"; seventh-round supplement "successor S=×D endogenous + break ① four layers". E is decoherence/regularization (not chaotization); chaos = non-integrable Hamiltonians (missing dynamics); dynamics = successor S = natural numbers; successor S=×D endogenous (user's "inner self-reference" contribution, breaks the index circularity); natural numbers = power-chain order type; but the emergence of natural numbers still needs the master wall broken (infinite R + discretization). **Constructive conclusion: treat "counting" as the master-wall touchstone, don't attack it alone; if you urgently need a count, hand-place the "counting" axiom (labeled not-forward-derived).** see the companion derivation notes.
 
 ## The Local-Observer Illusion: Matter Defects Fix the Gauge (2026-10-18, 1 script)
 
-> Continuing "E different / D different gives no chaos" from the chaos-source convergence → the user asked "can the no-external-observer interior produce the illusion of external observation". Answer: **yes** — matter defects (staggered mass σ_z) fix a local gauge, producing a "local direction" (directed distinction J_i), and J_i is uniquely determined by the defect structure (not gauge freedom). See vault "The Local-Observer Illusion: Matter Defects Fix the Gauge (J_i Not Gauge-Free)".
+> Continuing "E different / D different gives no chaos" from the chaos-source convergence → the user asked "can the no-external-observer interior produce the illusion of external observation". Answer: **yes** — matter defects (staggered mass σ_z) fix a local gauge, producing a "local direction" (directed distinction J_i), and J_i is uniquely determined by the defect structure (not gauge freedom). see the companion derivation notes.
 
 - **Core verification (`exp_defect_direction`)**: the staggered mass (defect) uniquely determines the direction σ_z=(0,0,1) (set by the A/B sublattice ±); [σ_z,J]=2σ_x≠0 (noncommuting, gauge fixed); a hand-placed U (gauge rotation) rotates σ_z to any direction (not unique).
 - **Cracking supplement 46**: the U_i of J_i=U_iJU_i† was once "gauge freedom"; now the defect (staggered mass) gives the physical source of U_i → J_i not gauge-free.
@@ -1231,7 +1231,7 @@ Continuing the "source of chaos" stuck point, four rounds of closure:
 
 ## Trinity Structure Derivation: Smoothness/Mass/Riemannian Grown Out of Scale Breaking (2026-10-18, 2 scripts)
 
-> Cracking hole ① (the trinity is a "recognition", not a "derivation"). See vault "Trinity Structure Derivation: Smoothness, Mass, Riemannian Grown Out of Scale Breaking".
+> Cracking hole ① (the trinity is a "recognition", not a "derivation"). see the companion derivation notes.
 
 - **`exp_trinity_structure`**: sympy establishes ① the exact form of scale breaking $2-\delta_N=4\sin^2\frac{\pi}{2(N+1)}$ (trigonometric identity); ② the smooth second-order structure $\Delta^2\lambda=-(2-\delta_N)\lambda$ (Chebyshev second-order ODE, independently re-derived). Honest boundary: "mass = $2-\delta_N$" and "dilaton = $2-\delta_N$" are 【recognitions】 (naming); programs cannot establish "grown structurally".
 - **`exp_trinity_riemann`**: from $g=e^{2\phi}\delta$ independently computing Christoffel→Ricci, scalar curvature $R=-e^{-2\phi}[2(d-1)\nabla^2\phi+(d-1)(d-2)|\nabla\phi|^2]$; checked against Wald appendix D, **coefficients error-free** (independent verification after the AGENTS "conformal-curvature coefficient 2× error" lesson). Establishes the **structural equation** of "Riemannian = dilaton" ($R=f[\phi]$), upgraded from "recognition" to "structural equation".
@@ -1254,7 +1254,7 @@ rigorous scripts: `exp_step3_state_rho_rigorous`, `exp_step4_point_rigorous`,
 
 ## Final Convergence of Mass and Tc + U=-1/K Meta-Analysis (2026-10-19, 7 scripts)
 
-> From "pushing Tc" all the way to "dimensional mass cannot be made", converging to "Paid Bridge 2 = separating the radial (scale)/angular (angle) out of the spectral action", then digging "breaking V=0" and "squeezing out quantitative" both negative results, finally doing the U=-1/K meta-analysis (exclusionary verification + no new predictions). Complete in vault "Final Convergence of Mass and Tc: The Missing Spatial Scaling = Paid Bridge 2 (Including Chronology)" + "Meta-Analysis of the U=-1overK Screening Criterion (Exclusionary Verification + Honest Boundary)" + "00 Alignment Page (New-Session Start)" supplement 58.
+> From "pushing Tc" all the way to "dimensional mass cannot be made", converging to "Paid Bridge 2 = separating the radial (scale)/angular (angle) out of the spectral action", then digging "breaking V=0" and "squeezing out quantitative" both negative results, finally doing the U=-1/K meta-analysis (exclusionary verification + no new predictions). Complete in the companion derivation notes + "Meta-Analysis of the U=-1overK Screening Criterion (Exclusionary Verification + Honest Boundary)" + "00 Alignment Page (New-Session Start)" supplement 58.
 
 ### Complete Convergence Chain
 
@@ -1335,7 +1335,7 @@ The final batch of Bridge C exploration + an extension of the user's "observer =
 
 ### Background
 
-Complete program verification of the "double D-D reflexive scale key" derivation record (t_p·(N+1)² = 3π²√(5/7) ≈ 25.02), then pushing three lines (minimal-calibration theorem / N-role adjudication / ratio audit), dissecting the essence of the absolute-scale wall, turning structural-constraint ratios into predictions, and advancing "3Y parity = chirality" from recognition to a five-ring derivation chain. Complete derivation and conclusions in vault note "Double-D Reflexive Scale Key: Program Verification of the Spectral-Matching Condition (c≈34.31 Precisified)" §1~§21.
+Complete program verification of the "double D-D reflexive scale key" derivation record (t_p·(N+1)² = 3π²√(5/7) ≈ 25.02), then pushing three lines (minimal-calibration theorem / N-role adjudication / ratio audit), dissecting the essence of the absolute-scale wall, turning structural-constraint ratios into predictions, and advancing "3Y parity = chirality" from recognition to a five-ring derivation chain. Complete derivation and conclusions in companion derivation notes "Double-D Reflexive Scale Key: Program Verification of the Spectral-Matching Condition (c≈34.31 Precisified)" §1~§21.
 
 ### Derivation Chain and Key Conclusions
 
@@ -1556,7 +1556,7 @@ Dependencies: datasets / torchvision / scikit-learn (CPU). Data sources: HF `flw
 
 ## C-1 Series: Five-Ring Audit + Content Uniqueness + Three-Generation Derivation (2026-12-18, 8 scripts)
 
-> Continuing the nine-step rigorization of the "From R to D" five-ring closure: executing the C-1 loop risk sweep (N=96 downgrade, N=128 three anchors) + the flavor factor 8 continued attack (one-generation content enumeration uniqueness + the ρ color-spectrum minimal winding) + why three generations = S₃ conjugacy classes + the volume-element coefficient made precise. Full derivation in the vault note §12.5–12.7.
+> Continuing the nine-step rigorization of the "From R to D" five-ring closure: executing the C-1 loop risk sweep (N=96 downgrade, N=128 three anchors) + the flavor factor 8 continued attack (one-generation content enumeration uniqueness + the ρ color-spectrum minimal winding) + why three generations = S₃ conjugacy classes + the volume-element coefficient made precise. Full derivation in the companion derivation notes §12.5–12.7.
 
 ### Key conclusions
 
@@ -1579,7 +1579,7 @@ Dependencies: datasets / torchvision / scikit-learn (CPU). Data sources: HF `flw
 
 ## The Flip Line: Defect-Localized Observers (early 2026-12-19, 21 scripts)
 
-> The landing execution of the fourth flip "external observer = a localized defect structure inside the no-external" — the three form–number–principle layers (form = the defect-localized Kramers pair; number = independent bisection units; principle = bisection recursion) closed along the whole chain. Full derivation in the vault notes.
+> The landing execution of the fourth flip "external observer = a localized defect structure inside the no-external" — the three form–number–principle layers (form = the defect-localized Kramers pair; number = independent bisection units; principle = bisection recursion) closed along the whole chain. Full derivation in the companion derivation notess.
 
 ### Key conclusions
 
@@ -1616,7 +1616,7 @@ Dependencies: datasets / torchvision / scikit-learn (CPU). Data sources: HF `flw
 
 ## The Three-Generation Spectrum: Fock Mass Operator + Three Big Gaps + Non-Coincidence Closure (2026-12-19, 32 scripts)
 
-> This batch = the whole-day three-generation-spectrum main line of 12-19: the 29.2 formula correction → recognition compression/dissolution → quark-spectrum assembly → the Fock mass operator (the unified operator) → the three big gaps (independent audit / U power form / unified operator) → the non-coincidence complementary-conservation-law closure. The full A/B/C/D/E five-tier layering is in the vault note §9.
+> This batch = the whole-day three-generation-spectrum main line of 12-19: the 29.2 formula correction → recognition compression/dissolution → quark-spectrum assembly → the Fock mass operator (the unified operator) → the three big gaps (independent audit / U power form / unified operator) → the non-coincidence complementary-conservation-law closure. The full A/B/C/D/E five-tier layering is in the companion derivation notes §9.
 
 ### Core results (tiered)
 
@@ -1663,7 +1663,7 @@ Dependencies: datasets / torchvision / scikit-learn (CPU). Data sources: HF `flw
 
 ### Status
 
-- [x] **The three-generation-spectrum main line (2026-12-19)**: the 29.2 formula typo corrected ((n−1)Δ→θ(n−2)); recognition ① fully dissolved (the {Γ,J}=0 algebra), recognition ② both routes established (the θ line); the quark spectrum assembled (ε+R chain); **the unified mass operator M=e^{λ_mod·N+βU+γS} stands** (three generators, β explicit, γ_n from the 29.2 chain, spectrum hits 0.30/0.39/0.58%); the U power form established (projection expansion); non-coincidence closure (the complementary conservation law + the golden-ratio realization, two identities). All three big gaps (independent audit / U power / unified operator) completed; remaining = "why E=[2]_q is energy" (a reading tier) + the "why" of γ_n (= the same question as the 29.2 chain). See the vault note §9.
+- [x] **The three-generation-spectrum main line (2026-12-19)**: the 29.2 formula typo corrected ((n−1)Δ→θ(n−2)); recognition ① fully dissolved (the {Γ,J}=0 algebra), recognition ② both routes established (the θ line); the quark spectrum assembled (ε+R chain); **the unified mass operator M=e^{λ_mod·N+βU+γS} stands** (three generators, β explicit, γ_n from the 29.2 chain, spectrum hits 0.30/0.39/0.58%); the U power form established (projection expansion); non-coincidence closure (the complementary conservation law + the golden-ratio realization, two identities). All three big gaps (independent audit / U power / unified operator) completed; remaining = "why E=[2]_q is energy" (a reading tier) + the "why" of γ_n (= the same question as the 29.2 chain). See the companion derivation notes §9.
 
 ## The T′-Breaking Sector + the First-Principles U-Formula Correction (2026-12-19 end, 8 scripts)
 
@@ -1794,7 +1794,7 @@ The 2410.18647 Pour Water 32 environment-object pairs (UMI zarr: a single zarr r
 
 ### Background
 
-The root of the cosmology sticking points (the H₀ loop, κ's two-N bridge) = observer levels assigned to the horizon layer (an empty layer) — reconstructed to the local gravity layer (Earth/Sun/black holes; D-D reflexivity does not apply there, it is an asymmetric source coupling). Three cuts probed (full record in the vault note):
+The root of the cosmology sticking points (the H₀ loop, κ's two-N bridge) = observer levels assigned to the horizon layer (an empty layer) — reconstructed to the local gravity layer (Earth/Sun/black holes; D-D reflexivity does not apply there, it is an asymmetric source coupling). Three cuts probed (Full record in the companion derivation notes):
 
 ### Script list (3)
 
@@ -1826,7 +1826,7 @@ The root of the cosmology sticking points (the H₀ loop, κ's two-N bridge) = o
 
 ### Background
 
-Starting from "no-absolute-scale of no-existence splits into the has/no-has two branches under observation", attempting to force out the "evolution equation of the observer level N" (the dynamical version of the dimensional-anchor gap). Full record in the vault note.
+Starting from "no-absolute-scale of no-existence splits into the has/no-has two branches under observation", attempting to force out the "evolution equation of the observer level N" (the dynamical version of the dimensional-anchor gap). Full record in the companion derivation notes.
 
 ### Script list (3)
 
@@ -1850,7 +1850,7 @@ Starting from "no-absolute-scale of no-existence splits into the has/no-has two 
 
 ### Background
 
-Translating the axiom into the Connes spectral-triple axioms (reality + first-order condition + KO-dimension 6), then citing the classification theorem ⟹ A=ℂ⊕ℍ⊕M₃ derived from the axiom, no longer relying on enumeration constraints. Full record in the vault note.
+Translating the axiom into the Connes spectral-triple axioms (reality + first-order condition + KO-dimension 6), then citing the classification theorem ⟹ A=ℂ⊕ℍ⊕M₃ derived from the axiom, no longer relying on enumeration constraints. Full record in the companion derivation notes.
 
 ### Script list (4)
 
@@ -1871,7 +1871,7 @@ Translating the axiom into the Connes spectral-triple axioms (reality + first-or
 
 - [ ] **One cut remaining (2026-12-20)**: reality ⟸ no external observer (the A-side) derivation; after closure, check whether anomaly cancellation (wall 2) follows automatically. Of the five walls, the only one "pushed to the last cut".
 
-## New Preprints (2026-12-20, vault `量子潮水理论/3.0/预印本1.35/`)
+## New Preprints (2026-12-20, the preprint folders)
 
 - **1.35-4 The embodied-intelligence criterion set of four**: the complete derivations of four criteria (the light-cone proof, the Jacobian four steps, trace uniqueness two cases, minimal-spacelike four cases) + all experiment data (28 scripts; §5 has absorbed the full content of the "industry short article": problem narrative / gap power law / three-layer feature formulas / weak-strong version criteria / 3 engineering implications; the short article is not published separately);
 - **1.35-5 Bridge C observer-level reconstruction: the duality of observer cutoff and horizon (three cuts, full record)** — the full π^{3/2} duality derivation + the κ inverse solution + the closure constants (3 scripts).
@@ -1883,7 +1883,7 @@ Translating the axiom into the Connes spectral-triple axioms (reality + first-or
 
 **Scripts**: `exp_bridge2_dynamics_recheck` (ring 1: R(θ) site diagonal all 0, ‖J_global+iT_xT_y‖=8√2, magnetic-Bloch basis block-diagonal, modular-flow coupling diagonal 0) / `exp_bridge2_siteU_fierz` (ring 2: Pauli n²=n, the Fierz identity, Hubbard element-wise equality, [logρ,n] diagonal 0) / `exp_bridge2_d0_candidates` (ring 3: 4 zero modes + P_A+P_B=I + trΓ=0, static polarizability Π(q)∝q) / `exp_bridge2_coarse_broad` (the observer correspondence: range=(N−1)×resolution, λ=Λ/|ε|, 16-cell A/B equal weights, ln207=λ_mod) / `exp_bridge2_U_running_v2` (χ(Q)∝N, the K-strength property) / `exp_bridge2_dynamics_status` (the U_QQ complete channel, the Π(Q,ω) structure) / `exp_bridge2_beta_exact` (the P_A P_B identity, no-logarithm verification, U_c(MF) vs U_QQ) / `exp_bridge2_mu_directions` (the gap equation m(U), QCD/QED matching scales) / `exp_bridge2_final_checks` (thermodynamic trends L=8/12/16, the instability pattern k=(0,π) columnar).
 
-Written up: preprint 1.36 (vault `量子潮水理论/3.0/预印本1.36/`) + the working note.
+Written up: preprint 1.36 (the preprint folders) + the working note.
 
 ## The 2026-12-22/24 High-Tc Material Interface: the U Criterion Machine and λ=2/π (25 cuts, preprint 1.37)
 
@@ -1900,7 +1900,7 @@ Written up: preprint 1.36 (vault `量子潮水理论/3.0/预印本1.36/`) + the 
 
 **Data packages**: `data/tb_params/` (the TB-parameter literature package: CSV machine table + JSON suggested scales + 13 PDFs, 5 material families + DOIs — graphene/MgB₂/1T-TaS₂/1T-TiSe₂/2H-NbSe₂/2H-TaS₂/phosphorene/magic-angle graphene/Bi₂Se₃/Bi₂Te₃); `data/supercon/` (SuperCon MDR 26,879 entries + SuperCon2 40,324 entries + family CSVs).
 
-Written up: preprint 1.37 (vault `量子潮水理论/3.0/预印本1.37/`) + the working note.
+Written up: preprint 1.37 (the preprint folders) + the working note.
 
 Dependency note: this line's data scripts need `pandas` (SuperCon CSV) + `pymupdf` (TB-parameter PDF extraction) — added to requirements.txt.
 
@@ -1921,7 +1921,7 @@ Dependency note: this line's data scripts need `pandas` (SuperCon CSV) + `pymupd
   - **Welding**: exp_weld_exchange_superflow (superfluidity = the phase flow of the exchange-symmetric state; breaking the symmetry makes J_s negative, unstable)
   - **Tc conversion (the strong-coupling sticking point broken)**: exp_tc_frequency_skeleton (the Tc = frequency skeleton) / exp_tc_gap_discrete (Δ(λ_d) linear) / exp_tc_L_scan (L=8/12/16 stable) / exp_tc_lambda_caliber (the Λ=m²J candidate) / exp_tc_material_check (material comparison ordering) / exp_tc_dwave_gap (s/d-wave comparison) / exp_tc_dwave_doped (route A: the doped Fermi-surface d-wave + the two energy scales) / exp_tc_analytic_gap (the analytic Δ form cλ/2−1/(2cλ), sympy exact)
 
-Corresponding vault notes: wall-5 closure / the A-uniqueness derivation attempt §8 / the superconductivity advance §4 4.6 / the framework λ_d→Tc conversion / the overall theory evaluation and advance plan (2026-12).
+Corresponding derivation notes: wall-5 closure / the A-uniqueness derivation attempt §8 / the superconductivity advance §4 4.6 / the framework λ_d→Tc conversion / the overall theory evaluation and advance plan (2026-12).
 
 ---
 
@@ -1931,7 +1931,7 @@ Corresponding vault notes: wall-5 closure / the A-uniqueness derivation attempt 
 
 ## Backlog A: Flavor Structure · Modular-Flow Phase First Attempt + the Flip Round (2026-12-28/29, 29 scripts, preprints 1.39-1/2)
 
-Corresponding vault note. Main conclusion: the phase side G1 goes from a wall to a candidate-derivation chain — the forward target δ_CKM=4γ₃=2ln(m_t/m_b) mod 2π=66.62°; PMNS δ=3λ_mod=197.1°; 8 theorem-level structural propositions.
+Corresponding derivation note. Main conclusion: the phase side G1 goes from a wall to a candidate-derivation chain — the forward target δ_CKM=4γ₃=2ln(m_t/m_b) mod 2π=66.62°; PMNS δ=3λ_mod=197.1°; 8 theorem-level structural propositions.
 
 - 12-28 twenty rounds (structural propositions + numerical candidates + closure re-check): `exp_flavor_modular_phase` (main script: no phase on trees / phases on loops, the S₃ Cayley-graph loop invariant 3λ_mod=197.1°, two-side assignment) / `exp_flavor_ckm_relative_loop` (round 2: the prior candidate family A–H full table, E=λ_mod mod 2π/3=65.7° three-version hits, the relative loop judged negative) / `exp_flavor_amplitude_root` (round 3: the user's five insights checked; the modular-flow complex time — real part phase, imaginary part amplitude) / `exp_flavor_amplitude_bridge` (round 4: the imaginary-amplitude → |t_p| bridge, the perturbation kernel = the modular-flow imaginary-weight Jacobian identity) / `exp_flavor_flood_gap` (the flood-factor × spectral-shape-factor identity) / `exp_flavor_lambdamix` (round 6: λ_mix=3/2 the synthesis) / `exp_flavor_winding_time` (round 7: λ_mix = winding count = directed-cycle time) / `exp_flavor_experiment_test` (round 8: prediction vs experiment + the two t_p identities) / `exp_flavor_theta23_dilution` (round 9: θ₂₃=e^{−3/2}/λ_mod hit at 0.0002σ) / `exp_flavor_theta13_square` (round 10: θ₁₃=e^{−9/4}/λ_mod²) / `exp_flavor_pmns_test` (round 11: the PMNS side 2/4 pass, the colorless lepton structure differs) / `exp_flavor_phi_family` (round 12: the PMNS φ family scan, the baseline-asymmetry sticking point) / `exp_flavor_reverse_winding` (λ_mod=3/2+π+ln2 winding decomposition + dilution triggered by generation 3) / `exp_flavor_pmns_prior` (round 13: the PMNS prior test all three angles fail, the rule pinned to the quark side) / `exp_flavor_jarlskog` (round 15: the Jarlskog combination constraint 0.71σ weak hit) / `exp_flavor_tp_bridge` (the spectrum-basis↔generation-basis t_p block-projection bridge judged negative, the true bridge = tunneling-layer projection) / `exp_flavor_wuzhiwu_E` (round 16: the no-of-no E cut = the Jones projection) / `exp_flavor_spectral_tower_basis` (round 17: the tunneling layer = the ρ^n spectrum layer, a definition-level identity) / `exp_flavor_layer_matrix` (round 18: the ρ^n inter-layer matrix elements σ_t^{(n)}=(λ_i/λ_j)^{nz} + the 47-cyclicity undecidable) / `exp_flavor_fusion_tower` (round 19: the S₃ fusion double correction, the DD side repatriated) / `exp_flavor_final_review` (round 20: the overall closure re-check, degree-of-freedom accounting 4−4=0);
 - 12-29 flip round (fuels 1-9): `exp_flavor_ckm_updown` (fuel 1: the CKM up-down relative judged negative, J=0 to 1e-22) / `exp_flavor_caliber2` (fuel 2: the 2× convention algebra check, spectral matching = the Stoner family) / `exp_flavor_F_fingerprint` (fuel 5: F=3.477 no PSLQ integer relation, frozen) / `exp_flavor_continuous_phase` (fuel 6: the flip, the continuous-side period candidate 2π/λ_mod=67.47°) / `exp_flavor_flip_openings` (fuel 7: three openings — the Connes cocycle 2(γ₃−γ₂)=63.78° + the uniqueness chain) / `exp_flavor_cycle_phase` (fuel 8: the forward target 4γ₃=2ln(m_t/m_b) mod 2π=66.62°, all three versions within 1σ) / `exp_flavor_close_identifications` (fuel 8 route A: identification steps ① time↔angle, ③ transpose s²=e holonomy closure) / `exp_flavor_opposition_unity` (fuel 9: identification step ② observer layer = 3 = the unity of opposites closed).
@@ -2011,7 +2011,7 @@ Corresponding to the preprint 1.30 four papers and related. **Retired/corrected 
 
 ## The Spectral-Reading Loss Line: the Cut-Discarded Relation = Matter (2026-12-30/31, 10 scripts, preprint 1.40-4)
 
-> Continuing the upper half (statics) of the abelianization / matter-side wall. Starting from "what is a point" and "what does the observer lose when cutting the spectrum", turning "the cut-discarded relation = matter" from a philosophical intuition into a computable proposition. **Core conclusion: the full expansion of the reading loss $L=S(\rho_{diag})-S(\rho)$ (the diagonalization entropy increase = the information lost to decoherence = the relative-entropy coherence measure, non-negative, a standard object) is a "divided-difference tower of the logarithm" — each-order loop-diagram coefficient = (1/n)×(directed term count: direction × starting point)×the divided difference of ln, with $c_2=1$, $c_n=2$ (n≥3), the sign proof closed (splicing + the Euler homogeneity theorem, sympy symbolic verification). The weight = the modular-flow frequency × the spectral-matching kernel (a product of two framework-existing objects). Loss minimization ⟹ Φ=π (the π flux), a double lock with the spontaneous π-flux selection of Tr(D⁴) (two independent variational principles, same form, different sources, both select π).** Full derivation in the vault working note + the written-up version (preprint 1.40-4, candidate-proposition tier; v2 = a letter version, ready at any time). Lean side: this theorem = roadmap M21 (the divided-difference tower: the algebraic part already symbolically closed, the real-analysis rigorization 2–4 weeks).
+> Continuing the upper half (statics) of the abelianization / matter-side wall. Starting from "what is a point" and "what does the observer lose when cutting the spectrum", turning "the cut-discarded relation = matter" from a philosophical intuition into a computable proposition. **Core conclusion: the full expansion of the reading loss $L=S(\rho_{diag})-S(\rho)$ (the diagonalization entropy increase = the information lost to decoherence = the relative-entropy coherence measure, non-negative, a standard object) is a "divided-difference tower of the logarithm" — each-order loop-diagram coefficient = (1/n)×(directed term count: direction × starting point)×the divided difference of ln, with $c_2=1$, $c_n=2$ (n≥3), the sign proof closed (splicing + the Euler homogeneity theorem, sympy symbolic verification). The weight = the modular-flow frequency × the spectral-matching kernel (a product of two framework-existing objects). Loss minimization ⟹ Φ=π (the π flux), a double lock with the spontaneous π-flux selection of Tr(D⁴) (two independent variational principles, same form, different sources, both select π).** Full derivation in the companion derivation notes + the written-up version (preprint 1.40-4, candidate-proposition tier; v2 = a letter version, ready at any time). Lean side: this theorem = roadmap M21 (the divided-difference tower: the algebraic part already symbolically closed, the real-analysis rigorization 2–4 weeks).
 
 ### The seven-step establishment chain
 
