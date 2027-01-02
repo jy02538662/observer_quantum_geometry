@@ -2046,6 +2046,16 @@ Corresponding to the preprint 1.30 four papers and related. **Retired/corrected 
 - The latest batch (12-30/31) = the spectral-reading-loss line 10 scripts (above) — written up as preprint 1.40-4 (v1 archival version, uploaded to Zenodo for the timestamp; v2 = a letter version ready at any time).
 - All batches (1.0–1.40) scripts fully registered: this README's script↔roadmap table + the per-batch sections + backlogs A–O + the spectral-reading-loss line cover all 812.
 
+---
+
+## Related
+
+- **Core papers of this repository**: *Observer Quantum Geometry (OQG): Reconstructing Geometry and Einstein's Equations under the "Continuous Ontology" Postulate* — DOI [10.5281/zenodo.22994506](https://doi.org/10.5281/zenodo.22994506); *From R to D: Five-ring closure* — DOI [10.5281/zenodo.25417480](https://doi.org/10.5281/zenodo.25417480); *The Sourced Einstein Equation: Ten-Ring Closure from the Postulate to Gμν = 8πG Tμν* — DOI [10.5281/zenodo.25418766](https://doi.org/10.5281/zenodo.25418766)
+- **Entry documents**: *The Quantum Tide Theory Prediction Ledger (2026-12-29 edition)* — DOI [10.5281/zenodo.25836152](https://doi.org/10.5281/zenodo.25836152); *Experimental Proposal Set: Six Testable Proposals* — DOI [10.5281/zenodo.25836338](https://doi.org/10.5281/zenodo.25836338)
+- All other preprints of the batches above (preprints 1.14–1.40) are reachable through the [Quantum Tide Theory 3.0 Preprint Navigation Guide](https://doi.org/10.5281/zenodo.25871357) (DOI 10.5281/zenodo.25871357)
+- Archived copy of this repository: [10.5281/zenodo.25835605](https://doi.org/10.5281/zenodo.25835605)
+- The full Chinese README with the complete per-batch experiment tables: `README.zh.md`
+
 
 
 
